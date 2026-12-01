@@ -2,7 +2,7 @@
   "title": "구로디지털단지 구내식당 메뉴정보",
   "area_name": "구로디지털단지",
   "date_label": "2026년 12월 1일 화요일",
-  "updated_at": "2026-12-01 09:03:30",
+  "updated_at": "2026-12-01 09:13:10",
   "notice": "공개 카카오 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -71,22 +71,22 @@
       "status": "ready",
       "preview_image": "./images/byucksan-theirum.png",
       "menu": [
+        "반/자고보",
         "백미밥/잡곡밥",
-        "그라",
-        "꽃게된장찌개",
-        "2 프 사겨 ㅅ 그",
-        "2 60 632 번==ㅇ 구의",
-        "바삭 치킨텐더&감자튀김",
-        "모듬한식잡채",
-        "Soo = 이무침",
-        "포기김치",
-        "후식/단호박식혜&소라형스넥",
-        "시 느",
-        "숭늉/탄산음료",
-        "i 국산 / HHAZYA (WHA DE7RSBA)",
+        "참치김치찌개",
+        "ㅇ상견스즈보으",
+        "우 ㅁㅁ 숙주볶 ㅁ 4",
+        "단호박고로케&케잡",
+        "때 (=)",
+        "시금치나물무침",
+        "꼬들무말랭이무침",
+        "배추겉절이",
+        "후식/매실차&일새우칩",
+        "숭등/탄산음료",
+        "Mf: 국산 / 배추김치(배주,고촛가루:중국산)",
         "기타 원산지 표시는 카운터에 부착되어 있습니다"
       ],
-      "message": "최신 공개 식단 이미지의 텍스트입니다. 날짜는 원본 이미지를 확인해 주세요."
+      "message": ""
     },
     {
       "name": "윤쉐프 코오롱",
@@ -117,35 +117,35 @@
       "items": 10,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-01 09:03:20"
+      "source_fetched_at": "2026-12-01 09:13:00"
     },
     {
       "name": "자연푸드 구내식당",
       "items": 0,
       "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2026-12-01 09:03:22"
+      "source_fetched_at": "2026-12-01 09:13:01"
     },
     {
       "name": "더이츠푸드",
       "items": 12,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-01 09:03:24"
+      "source_fetched_at": "2026-12-01 09:13:04"
     },
     {
       "name": "벽산더이룸",
       "items": 14,
       "updated": true,
-      "today_marker": false,
-      "source_fetched_at": "2026-12-01 09:03:25"
+      "today_marker": true,
+      "source_fetched_at": "2026-12-01 09:13:05"
     },
     {
       "name": "윤쉐프 코오롱",
       "items": 10,
       "updated": true,
       "today_marker": false,
-      "source_fetched_at": "2026-12-01 09:03:27"
+      "source_fetched_at": "2026-12-01 09:13:07"
     }
   ]
 }
