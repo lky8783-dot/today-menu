@@ -4,10 +4,10 @@
       "name": "아이밀",
       "page_url": "https://pf.kakao.com/_vygYn",
       "detail_url": "https://pf.kakao.com/_vygYn",
-      "image_url": "https://k.kakaocdn.net/dn/XBlbU/dJMcah04mxP/NzjnUfFzfUxdFVlmk1ysek/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/TeGqy/dJMcafWHGZB/4gEiZQDQCOJwOO1cvgBiKk/img.jpg",
       "output": "menu-today/images/imeal.png",
       "status": "updated",
-      "fetched_at": "2026-12-03 11:46:36"
+      "fetched_at": "2026-12-04 09:02:12"
     },
     {
       "name": "다시 봄",
@@ -16,34 +16,34 @@
       "image_url": "https://k.kakaocdn.net/dn/bn2oH0/dJMcadEc4T2/MKUk0mQyW3PgOw57NByku1/img.jpg",
       "output": "menu-today/images/dasibom.png",
       "status": "updated",
-      "fetched_at": "2026-12-03 11:46:38"
+      "fetched_at": "2026-12-04 09:02:14"
     },
     {
       "name": "밥(온) 구내식당",
       "page_url": "https://pf.kakao.com/_mYxfen",
       "detail_url": "https://pf.kakao.com/_mYxfen",
-      "image_url": "https://k.kakaocdn.net/dn/O47E7/dJMcaagKKe8/24gO99r9dWhjP7KHjLj3u1/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/iEfSi/dJMcagVv3iO/tcOkoNd5i8QyKhsijbLpYk/img.jpg",
       "output": "menu-today/images/babon.png",
       "status": "updated",
-      "fetched_at": "2026-12-03 11:46:40"
+      "fetched_at": "2026-12-04 09:02:16"
     },
     {
       "name": "구내식당라온푸드",
       "page_url": "https://pf.kakao.com/_Rxkrxfn",
       "detail_url": "https://pf.kakao.com/_Rxkrxfn",
-      "image_url": "https://k.kakaocdn.net/dn/qvr93/dJMcab7Jbt0/RMucQft4Iwyb51O7VMm261/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/hiCvS/dJMcaaOCdZc/IpHrXw3m9gkKVbyxrRzEhK/img.jpg",
       "output": "menu-today/images/raonfood.png",
       "status": "updated",
-      "fetched_at": "2026-12-03 11:46:42"
+      "fetched_at": "2026-12-04 09:02:18"
     },
     {
       "name": "마이푸드",
       "page_url": "https://pf.kakao.com/_xaAvxlG",
       "detail_url": "https://pf.kakao.com/_xaAvxlG",
-      "image_url": "https://k.kakaocdn.net/dn/cHefUa/dJMcafhZ53A/y49C2yemCH19iTlMYkWhW1/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/bdSira/dJMcaiy815S/UgjqcjA70miXMULzKehBBk/img.jpg",
       "output": "menu-today/images/myfood.png",
       "status": "updated",
-      "fetched_at": "2026-12-03 11:46:44"
+      "fetched_at": "2026-12-04 09:02:20"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -52,7 +52,7 @@
       "image_url": "https://k.kakaocdn.net/dn/JbK5G/dJMcaiy797c/MogvSBxo62Ay13ohRcvOFK/img.jpg",
       "output": "menu-today/images/public-gasan.png",
       "status": "updated",
-      "fetched_at": "2026-12-03 11:46:45"
+      "fetched_at": "2026-12-04 09:02:22"
     },
     {
       "name": "더푸드스케치",
@@ -61,25 +61,25 @@
       "image_url": "https://k.kakaocdn.net/dn/gMW1t/dJMcabNlz27/RgX8vyflWW4RuNKLYo4y1K/img.jpg",
       "output": "menu-today/images/thefoodsketch.png",
       "status": "updated",
-      "fetched_at": "2026-12-03 11:46:48"
+      "fetched_at": "2026-12-04 09:02:24"
     },
     {
       "name": "스타밸리푸드포유",
       "page_url": "https://pf.kakao.com/_axkixdn/posts",
-      "detail_url": "https://pf.kakao.com/_axkixdn/contents/posts/115457513",
-      "image_url": "https://k.kakaocdn.net/dn/hMM4t/dJMcagnBp7x/zhYemwsBv3wq3Htg6IFpoK/img_xl.jpg",
+      "detail_url": "https://pf.kakao.com/_axkixdn/contents/posts/115457510",
+      "image_url": "https://k.kakaocdn.net/dn/qGqx7/dJMcacr9ZNw/kZMwQ8RKc1FFwVQ2rqn8X1/img_xl.jpg",
       "output": "menu-today/images/starvalley-food4u-post.png",
       "status": "updated",
-      "fetched_at": "2026-12-03 11:46:56"
+      "fetched_at": "2026-12-04 09:02:32"
     },
     {
       "name": "디폴리스 구내식당",
       "page_url": "https://pf.kakao.com/_iyscG",
       "detail_url": "https://pf.kakao.com/_iyscG",
-      "image_url": "https://k.kakaocdn.net/dn/baSULa/dJMcacyLW7U/cEdLio4sHA9tRsqYcATeg1/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/cM4Fe8/dJMcajqZhCU/dg7AhtfPCMdb8Z7FyIH5lk/img.jpg",
       "output": "menu-today/images/dipolis.png",
       "status": "updated",
-      "fetched_at": "2026-12-03 11:46:50"
+      "fetched_at": "2026-12-04 09:02:27"
     },
     {
       "name": "돈토",
@@ -88,7 +88,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bUdBlN/btrPybZ1blc/B1Aevq6s9dGBgGBRGFHqhK/img.jpg",
       "output": "menu-today/images/donto.png",
       "status": "updated",
-      "fetched_at": "2026-12-03 11:46:51"
+      "fetched_at": "2026-12-04 09:02:28"
     }
   ]
 }
