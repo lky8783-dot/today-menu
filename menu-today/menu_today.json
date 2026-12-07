@@ -1,7 +1,7 @@
 {
   "title": "가산디지털단지 구내식당 메뉴정보",
   "date_label": "2026년 12월 7일 월요일",
-  "updated_at": "2026-12-07 11:20:10",
+  "updated_at": "2026-12-07 11:33:46",
   "notice": "공개 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -28,8 +28,8 @@
       ],
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-07 11:18:13",
-      "menu_recorded_source_fetched_at": "2026-12-07 11:10:30"
+      "menu_recorded_at": "2026-12-07 11:31:48",
+      "menu_recorded_source_fetched_at": "2026-12-07 11:31:15"
     },
     {
       "name": "다시 봄",
@@ -51,8 +51,8 @@
       "preview_image": "./images/dasibom.png",
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-07 11:18:13",
-      "menu_recorded_source_fetched_at": "2026-12-07 11:10:30"
+      "menu_recorded_at": "2026-12-07 11:31:48",
+      "menu_recorded_source_fetched_at": "2026-12-07 11:31:18"
     },
     {
       "name": "밥(온) 구내식당",
@@ -90,8 +90,8 @@
         "사정에 따라 변경될 수 있습"
       ],
       "message": "",
-      "menu_recorded_at": "2026-12-07 11:18:13",
-      "menu_recorded_source_fetched_at": "2026-12-07 11:10:30",
+      "menu_recorded_at": "2026-12-07 11:31:48",
+      "menu_recorded_source_fetched_at": "2026-12-07 11:31:34",
       "menu_recent_source_today": true
     },
     {
@@ -112,8 +112,8 @@
       ],
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-07 11:18:13",
-      "menu_recorded_source_fetched_at": "2026-12-07 11:10:30"
+      "menu_recorded_at": "2026-12-07 11:31:48",
+      "menu_recorded_source_fetched_at": "2026-12-07 11:31:22"
     },
     {
       "name": "마이푸드",
@@ -128,8 +128,8 @@
       ],
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-07 11:18:13",
-      "menu_recorded_source_fetched_at": "2026-12-07 11:10:30"
+      "menu_recorded_at": "2026-12-07 11:31:48",
+      "menu_recorded_source_fetched_at": "2026-12-07 11:31:26"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -176,8 +176,8 @@
       "message": "",
       "preview_image": "./images/starvalley-food4u-post.png",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-07 11:18:13",
-      "menu_recorded_source_fetched_at": "2026-12-07 11:10:30"
+      "menu_recorded_at": "2026-12-07 11:31:48",
+      "menu_recorded_source_fetched_at": "2026-12-07 11:31:39"
     },
     {
       "name": "돈토",
@@ -217,7 +217,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 1,
       "today_marker": true,
-      "source_fetched_at": "2026-12-07 11:10:30"
+      "source_fetched_at": "2026-12-07 11:31:15"
     },
     {
       "name": "다시 봄",
@@ -228,7 +228,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 3,
       "today_marker": true,
-      "source_fetched_at": "2026-12-07 11:10:30"
+      "source_fetched_at": "2026-12-07 11:31:18"
     },
     {
       "name": "밥(온) 구내식당",
@@ -236,7 +236,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-07 11:10:30"
+      "source_fetched_at": "2026-12-07 11:31:20"
     },
     {
       "name": "디폴리스 구내식당",
@@ -247,7 +247,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 7,
       "today_marker": true,
-      "source_fetched_at": "2026-12-07 11:10:30"
+      "source_fetched_at": "2026-12-07 11:31:34"
     },
     {
       "name": "구내식당라온푸드",
@@ -258,7 +258,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 5,
       "today_marker": true,
-      "source_fetched_at": "2026-12-07 11:10:30"
+      "source_fetched_at": "2026-12-07 11:31:22"
     },
     {
       "name": "마이푸드",
@@ -269,7 +269,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 7,
       "today_marker": true,
-      "source_fetched_at": "2026-12-07 11:10:30"
+      "source_fetched_at": "2026-12-07 11:31:26"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -277,7 +277,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-07 11:10:30"
+      "source_fetched_at": "2026-12-07 11:31:28"
     },
     {
       "name": "더푸드스케치",
@@ -285,7 +285,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-07 11:10:30"
+      "source_fetched_at": "2026-12-07 11:31:31"
     },
     {
       "name": "스타밸리푸드포유",
@@ -296,7 +296,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 4,
       "today_marker": true,
-      "source_fetched_at": "2026-12-07 11:10:30"
+      "source_fetched_at": "2026-12-07 11:31:39"
     }
   ]
 }
