@@ -2,7 +2,7 @@
   "title": "구로디지털단지 구내식당 메뉴정보",
   "area_name": "구로디지털단지",
   "date_label": "2026년 12월 8일 화요일",
-  "updated_at": "2026-12-08 10:48:24",
+  "updated_at": "2026-12-08 11:04:07",
   "notice": "공개 카카오 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -49,7 +49,6 @@
       "status": "ready",
       "preview_image": "./images/the-eats-food.png",
       "menu": [
-        "더이츠푸느",
         "쌀밥/흑미잡곡밥",
         "우거지된장국",
         "삼겹수육보쌈",
@@ -59,7 +58,7 @@
         "무말랭이무침",
         "수제겉절이김치 1)",
         "쌈채소&쌈장 %",
-        "따뜻한 유자차 Y"
+        "제철과일 Y"
       ],
       "message": ""
     },
@@ -112,35 +111,35 @@
       "items": 12,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-08 10:48:15"
+      "source_fetched_at": "2026-12-08 11:03:58"
     },
     {
       "name": "자연푸드 구내식당",
       "items": 0,
       "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2026-12-08 10:48:16"
+      "source_fetched_at": "2026-12-08 11:03:59"
     },
     {
       "name": "더이츠푸드",
-      "items": 11,
+      "items": 10,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-08 10:48:18"
+      "source_fetched_at": "2026-12-08 11:04:01"
     },
     {
       "name": "벽산더이룸",
       "items": 9,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-08 10:48:19"
+      "source_fetched_at": "2026-12-08 11:04:02"
     },
     {
       "name": "윤쉐프 코오롱",
       "items": 9,
       "updated": true,
       "today_marker": false,
-      "source_fetched_at": "2026-12-08 10:48:21"
+      "source_fetched_at": "2026-12-08 11:04:04"
     }
   ]
 }
