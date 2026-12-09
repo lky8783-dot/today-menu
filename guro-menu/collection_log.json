@@ -3,10 +3,10 @@
     {
       "name": "한신IT타워 구내식당",
       "page_url": "https://pf.kakao.com/_QRALxb",
-      "image_url": "https://k.kakaocdn.net/dn/bb2WnV/dJMcadxxsvX/7jmkI4XdIOBM3mQif19Fy1/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/b1q4XV/dJMcacSXPCH/c1mUqx396RZg6b4383pxM1/img.jpg",
       "output": "guro-menu/images/hanshin-it.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:48:38"
+      "fetched_at": "2026-12-09 09:04:07"
     },
     {
       "name": "자연푸드 구내식당",
@@ -14,15 +14,15 @@
       "image_url": "https://k.kakaocdn.net/dn/XNgcf/btqEGa4N6HT/sS22Vmf3bkwhjdkaJ7xHX1/img.jpg",
       "output": "guro-menu/images/nature-food.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:48:39"
+      "fetched_at": "2026-12-09 09:04:08"
     },
     {
       "name": "더이츠푸드",
       "page_url": "https://pf.kakao.com/_xeVwxnn",
-      "image_url": "https://k.kakaocdn.net/dn/I9XNW/dJMcah07M3E/IiHn34QDDVNcY9LCzsUGzk/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/bhW6BF/dJMcaaVf7Ln/d9qsulc2YafNWomf001Ky1/img.jpg",
       "output": "guro-menu/images/the-eats-food.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:48:41"
+      "fetched_at": "2026-12-09 09:04:10"
     },
     {
       "name": "벽산더이룸",
@@ -30,15 +30,15 @@
       "image_url": "https://k.kakaocdn.net/dn/i10L2/dJMcaisd7nC/srNqhtxqfymC6f36ouruM1/img.jpg",
       "output": "guro-menu/images/byucksan-theirum.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:48:42"
+      "fetched_at": "2026-12-09 09:04:11"
     },
     {
       "name": "윤쉐프 코오롱",
       "page_url": "https://pf.kakao.com/_Xxhxkhs",
-      "image_url": "https://k.kakaocdn.net/dn/eLSiyJ/dJMcaaniN2f/EHkLKtl5FxGGf6W3RkUOM0/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/31GsC/dJMcab094mw/CaVdlepVgJRkfxUA8TF8GK/img.jpg",
       "output": "guro-menu/images/yoon-chef-kolon.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:48:44"
+      "fetched_at": "2026-12-09 09:04:13"
     }
   ]
 }

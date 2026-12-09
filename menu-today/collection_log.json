@@ -4,10 +4,10 @@
       "name": "아이밀",
       "page_url": "https://pf.kakao.com/_vygYn",
       "detail_url": "https://pf.kakao.com/_vygYn",
-      "image_url": "https://k.kakaocdn.net/dn/76ZFo/dJMcajq1yzC/LMICiO2KX4rNtbvkk1wDcK/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/cb2HDC/dJMcafvyF2D/ltkTnIl3RIwJ157YFwO1g1/img.jpg",
       "output": "menu-today/images/imeal.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:46:41"
+      "fetched_at": "2026-12-09 09:02:04"
     },
     {
       "name": "다시 봄",
@@ -16,7 +16,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bmgPXo/dJMcacFLR1i/PjZMkUm7ogHVf1DnqeDKP0/img.jpg",
       "output": "menu-today/images/dasibom.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:46:43"
+      "fetched_at": "2026-12-09 09:02:06"
     },
     {
       "name": "밥(온) 구내식당",
@@ -25,7 +25,7 @@
       "image_url": "https://k.kakaocdn.net/dn/iEfSi/dJMcagVv3iO/tcOkoNd5i8QyKhsijbLpYk/img.jpg",
       "output": "menu-today/images/babon.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:46:44"
+      "fetched_at": "2026-12-09 09:02:08"
     },
     {
       "name": "구내식당라온푸드",
@@ -34,16 +34,16 @@
       "image_url": "https://k.kakaocdn.net/dn/bfceOX/dJMcagBeoHV/L0cQIDbS2opEuAxmIu5NAk/img.jpg",
       "output": "menu-today/images/raonfood.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:46:46"
+      "fetched_at": "2026-12-09 09:02:09"
     },
     {
       "name": "마이푸드",
       "page_url": "https://pf.kakao.com/_xaAvxlG",
       "detail_url": "https://pf.kakao.com/_xaAvxlG",
-      "image_url": "https://k.kakaocdn.net/dn/pB0N2/dJMcadEf8Vq/eSCyC8fsMkvkk3w4Yd0fnK/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/BOJ3r/dJMcailAzWj/WA1UYlWSKlYwDDVi0QMhRK/img.jpg",
       "output": "menu-today/images/myfood.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:46:48"
+      "fetched_at": "2026-12-09 09:02:12"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -52,7 +52,7 @@
       "image_url": "https://k.kakaocdn.net/dn/JbK5G/dJMcaiy797c/MogvSBxo62Ay13ohRcvOFK/img.jpg",
       "output": "menu-today/images/public-gasan.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:46:50"
+      "fetched_at": "2026-12-09 09:02:14"
     },
     {
       "name": "더푸드스케치",
@@ -61,25 +61,25 @@
       "image_url": "https://k.kakaocdn.net/dn/gMW1t/dJMcabNlz27/RgX8vyflWW4RuNKLYo4y1K/img.jpg",
       "output": "menu-today/images/thefoodsketch.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:46:53"
+      "fetched_at": "2026-12-09 09:02:16"
     },
     {
       "name": "스타밸리푸드포유",
       "page_url": "https://pf.kakao.com/_axkixdn/posts",
-      "detail_url": "https://pf.kakao.com/_axkixdn/contents/posts/115514100",
-      "image_url": "https://k.kakaocdn.net/dn/bQpqtf/dJMcag19lIc/0sLxRSoAYGrzs89PeTKQl1/img_xl.jpg",
+      "detail_url": "https://pf.kakao.com/_axkixdn/contents/posts/115527354",
+      "image_url": "https://k.kakaocdn.net/dn/bmWtK9/dJMcajx5nHs/ztatO8dhkwhEhvYTavU210/img_xl.jpg",
       "output": "menu-today/images/starvalley-food4u-post.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:46:58"
+      "fetched_at": "2026-12-09 09:02:24"
     },
     {
       "name": "디폴리스 구내식당",
       "page_url": "https://pf.kakao.com/_iyscG",
       "detail_url": "https://pf.kakao.com/_iyscG",
-      "image_url": "https://k.kakaocdn.net/dn/kNPsu/dJMcajkw2yI/CqczkmoGp47d5SkzjA1RgK/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/Vo5mc/dJMcabzQG0e/lApKxAknXUOtAYBh3ntnw0/img.jpg",
       "output": "menu-today/images/dipolis.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:46:55"
+      "fetched_at": "2026-12-09 09:02:19"
     },
     {
       "name": "돈토",
@@ -88,7 +88,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bUdBlN/btrPybZ1blc/B1Aevq6s9dGBgGBRGFHqhK/img.jpg",
       "output": "menu-today/images/donto.png",
       "status": "updated",
-      "fetched_at": "2026-12-08 11:46:56"
+      "fetched_at": "2026-12-09 09:02:20"
     }
   ]
 }
