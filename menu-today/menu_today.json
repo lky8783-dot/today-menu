@@ -1,7 +1,7 @@
 {
   "title": "가산디지털단지 구내식당 메뉴정보",
-  "date_label": "2026년 12월 14일 월요일",
-  "updated_at": "2026-12-14 11:40:27",
+  "date_label": "2026년 12월 15일 화요일",
+  "updated_at": "2026-12-15 09:13:46",
   "notice": "공개 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -12,23 +12,20 @@
       "preview_image": "./images/imeal.png",
       "map_url": "https://map.naver.com/p/directions/-/3zdwpt,2AIssW,%ED%98%84%EB%8C%80%ED%85%8C%EB%9D%BC%ED%83%80%EC%9B%8C%20%EA%B0%80%EC%82%B0DK,1276717932,PLACE_POI/-/walk?c=18.44,0,0,0,dh",
       "menu": [
-        "바지락살순두부찌개",
-        "고추장 제육볶음",
-        "치킨가라아게 & 마블링소스",
-        "바질새송이볶음",
-        "OD 드미익6추고추장",
-        "새콤달콤글 / 참나물유자청무침",
-        "가든샐러드",
+        "얼큰청양콩나물국",
+        "모듬튀김 & 초간장",
+        "롯두부투침",
+        "가든샐러드 & 매실[",
         "포기김치",
         "백미밥 / 흑미밥",
-        "라삼수",
-        "바지",
-        "두부찌개"
+        "새우팟타이",
+        "'모듬튀김 & 초간장",
+        "토두부무치"
       ],
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-14 11:38:42",
-      "menu_recorded_source_fetched_at": "2026-12-14 11:30:42"
+      "menu_recorded_at": "2026-12-15 09:11:39",
+      "menu_recorded_source_fetched_at": "2026-12-15 09:11:09"
     },
     {
       "name": "다시 봄",
@@ -48,8 +45,8 @@
       "preview_image": "./images/dasibom.png",
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-14 11:38:42",
-      "menu_recorded_source_fetched_at": "2026-12-14 11:30:42"
+      "menu_recorded_at": "2026-12-15 09:11:39",
+      "menu_recorded_source_fetched_at": "2026-12-15 09:11:12"
     },
     {
       "name": "밥(온) 구내식당",
@@ -72,18 +69,24 @@
       "preview_image": "./images/dipolis.png",
       "map_url": "https://map.naver.com/p/directions/-/3zdqxQ,2AIpVg,%EB%94%94%ED%8F%B4%EB%A6%AC%EC%8A%A4%EC%A7%80%EC%8B%9D%EC%82%B0%EC%97%85%EC%84%BC%ED%84%B0,18979316,PLACE_POI/-/walk?c=14.00,0,0,0,dh",
       "menu": [
-        "들기름김구이",
-        "두부 배추국",
+        "돼지고기보쌈",
+        "해물 오징어 가스",
+        "새콤달콤 비빔 국수",
+        "구수한 누릉지 / 상추쌈",
+        "삐주리알 고주 조림",
+        "무청 시래기 된장국",
+        "호박 들깨 볶음 / 꼬들 무 무침",
         "양배추 야채 샐러드",
-        "탄 산 = = Il",
-        "가쓰오 시 > Ce",
-        "구수한",
-        "S 김구이",
-        "보으"
+        "\"Ee 산 음료",
+        "^ 맛있게 드세요 Y",
+        "*** 위 식단은 사정에 따라 변경될 수 있습니다",
+        "구수한 SI / 상추쌈",
+        "메추리알 고추 조림",
+        "양상추 야재 샐러드특"
       ],
       "message": "",
-      "menu_recorded_at": "2026-12-14 11:38:42",
-      "menu_recorded_source_fetched_at": "2026-12-14 11:30:42",
+      "menu_recorded_at": "2026-12-15 09:11:39",
+      "menu_recorded_source_fetched_at": "2026-12-15 09:11:28",
       "menu_recent_source_today": true
     },
     {
@@ -93,15 +96,8 @@
       "status": "ready",
       "preview_image": "./images/raonfood.png",
       "map_url": "https://map.naver.com/p/directions/-/3zdAy2,2AIqEa,%EA%B0%80%EC%82%B0%EB%B9%84%EC%A6%88%EB%8B%88%EC%8A%A4%EC%84%BC%ED%84%B0,20574009,PLACE_POI/-/walk?c=16.86,0,0,0,dh",
-      "menu": [
-        "검지머묵탐",
-        "후라이드치킨 / 치폴레S",
-        "방울토마토,각색경단",
-        "숭 B & B 료",
-        "랩쌀밥 & 잡곡밥",
-        "김지머묵탐"
-      ],
-      "message": "",
+      "menu": [],
+      "message": "오늘 메뉴 미수집 상태입니다.",
       "menu_recent_source_today": true,
       "menu_recorded_at": "2026-12-14 11:38:42",
       "menu_recorded_source_fetched_at": "2026-12-14 11:30:42"
@@ -113,16 +109,8 @@
       "status": "ready",
       "preview_image": "./images/myfood.png",
       "map_url": "https://map.naver.com/p/directions/-/3zdNjq,2AIh9q,%EB%B2%BD%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B8%EB%B0%B8%EB%A6%AC5%EC%B0%A8,18981320,PLACE_POI/-/walk?c=17.77,0,0,0,dh",
-      "menu": [
-        "vy 만두카츠 & 질리소스 ~",
-        "< 옛날짜장 & 중화면사리",
-        "멸치시래기된장지짐__：",
-        "짜사이채무침 / 포기김치",
-        "그린샐러드 & 드레싱",
-        "야채준권 & 칠리소스",
-        "잡곡밥 / 백미밥"
-      ],
-      "message": "",
+      "menu": [],
+      "message": "오늘 메뉴 미수집 상태입니다.",
       "menu_recent_source_today": true,
       "menu_recorded_at": "2026-12-14 11:38:42",
       "menu_recorded_source_fetched_at": "2026-12-14 11:30:42"
@@ -160,20 +148,22 @@
       "status": "ready",
       "map_url": "https://map.naver.com/p/directions/-/3zdKQV,2AIuaL,%EC%8A%A4%ED%83%80%EB%B0%B8%EB%A6%AC,18976994,PLACE_POI/-/walk?c=14.00,0,0,0,dh",
       "menu": [
-        "월요일",
-        "황태계란수제비",
-        "등심돈까스",
-        "한식잡채",
-        "브로릴리 tT",
-        "포기김지",
-        "< 나나 i",
-        "흐미밥 / 백미밥"
+        "화요일",
+        "근드레밥 & 달래장",
+        "시래기국",
+        "사곽치킨까스",
+        "정양메주리알조림",
+        "파래김구이",
+        "쪽파무생채",
+        "가든샐러드 & 흑임자D",
+        "포기권치",
+        "고드레밥 & 달래장"
       ],
       "message": "",
       "preview_image": "./images/starvalley-food4u-post.png",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-14 11:38:42",
-      "menu_recorded_source_fetched_at": "2026-12-14 11:30:42"
+      "menu_recorded_at": "2026-12-15 09:11:39",
+      "menu_recorded_source_fetched_at": "2026-12-15 09:11:30"
     },
     {
       "name": "돈토",
@@ -206,14 +196,14 @@
   "ocr_log": [
     {
       "name": "아이밀",
-      "items": 12,
+      "items": 9,
       "updated": true,
       "used_existing_fallback": false,
       "fallback_confirmed": false,
       "reason": "partial_ocr",
-      "ocr_rejected_items": 2,
+      "ocr_rejected_items": 4,
       "today_marker": true,
-      "source_fetched_at": "2026-12-14 11:30:42"
+      "source_fetched_at": "2026-12-15 09:11:09"
     },
     {
       "name": "다시 봄",
@@ -224,7 +214,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 5,
       "today_marker": true,
-      "source_fetched_at": "2026-12-14 11:30:42"
+      "source_fetched_at": "2026-12-15 09:11:12"
     },
     {
       "name": "밥(온) 구내식당",
@@ -232,40 +222,34 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-14 11:30:42"
+      "source_fetched_at": "2026-12-15 09:11:14"
     },
     {
       "name": "디폴리스 구내식당",
-      "items": 8,
+      "items": 14,
       "updated": true,
       "used_existing_fallback": false,
       "fallback_confirmed": false,
       "reason": "partial_ocr",
-      "ocr_rejected_items": 10,
+      "ocr_rejected_items": 4,
       "today_marker": true,
-      "source_fetched_at": "2026-12-14 11:30:42"
+      "source_fetched_at": "2026-12-15 09:11:28"
     },
     {
       "name": "구내식당라온푸드",
-      "items": 6,
-      "updated": true,
-      "used_existing_fallback": false,
-      "fallback_confirmed": false,
-      "reason": "partial_ocr",
-      "ocr_rejected_items": 6,
-      "today_marker": true,
-      "source_fetched_at": "2026-12-14 11:30:42"
+      "items": 0,
+      "updated": false,
+      "used_existing_fallback": true,
+      "reason": "stale_menu_date",
+      "source_fetched_at": "2026-12-15 09:11:17"
     },
     {
       "name": "마이푸드",
-      "items": 7,
-      "updated": true,
-      "used_existing_fallback": false,
-      "fallback_confirmed": false,
-      "reason": "partial_ocr",
-      "ocr_rejected_items": 5,
-      "today_marker": true,
-      "source_fetched_at": "2026-12-14 11:30:42"
+      "items": 0,
+      "updated": false,
+      "used_existing_fallback": true,
+      "reason": "today_marker_not_found",
+      "source_fetched_at": "2026-12-15 09:11:20"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -276,7 +260,7 @@
       "reason": "ocr_low_confidence",
       "ocr_rejected_items": 0,
       "today_marker": true,
-      "source_fetched_at": "2026-12-14 11:30:42"
+      "source_fetched_at": "2026-12-15 09:11:22"
     },
     {
       "name": "더푸드스케치",
@@ -284,18 +268,18 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-14 11:30:42"
+      "source_fetched_at": "2026-12-15 09:11:25"
     },
     {
       "name": "스타밸리푸드포유",
-      "items": 8,
+      "items": 10,
       "updated": true,
       "used_existing_fallback": false,
       "fallback_confirmed": false,
       "reason": "partial_ocr",
-      "ocr_rejected_items": 4,
+      "ocr_rejected_items": 2,
       "today_marker": true,
-      "source_fetched_at": "2026-12-14 11:30:42"
+      "source_fetched_at": "2026-12-15 09:11:30"
     }
   ]
 }
