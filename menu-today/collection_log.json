@@ -7,7 +7,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bzFJxG/dJMcah8c9dm/iAZgxwZTbqKi84rcZXGcH0/img.jpg",
       "output": "menu-today/images/imeal.png",
       "status": "updated",
-      "fetched_at": "2026-12-17 10:10:58"
+      "fetched_at": "2026-12-17 10:16:06"
     },
     {
       "name": "다시 봄",
@@ -16,7 +16,7 @@
       "image_url": "https://k.kakaocdn.net/dn/pFnUc/dJMcabmApwK/C3z7B8PWMk0SufLlNzQ5e0/img.jpg",
       "output": "menu-today/images/dasibom.png",
       "status": "updated",
-      "fetched_at": "2026-12-17 10:11:01"
+      "fetched_at": "2026-12-17 10:16:08"
     },
     {
       "name": "밥(온) 구내식당",
@@ -25,7 +25,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bvS7Vx/btrt0LOO9QD/wcXGkLgujOk1TYKiSCWqHK/img.jpg",
       "output": "menu-today/images/babon.png",
       "status": "updated",
-      "fetched_at": "2026-12-17 10:11:02"
+      "fetched_at": "2026-12-17 10:16:10"
     },
     {
       "name": "구내식당라온푸드",
@@ -34,7 +34,7 @@
       "image_url": "https://k.kakaocdn.net/dn/dnTk9Z/dJMb99PAkfv/sgv3hjEK5aTIoKK1xzYCXK/img.jpg",
       "output": "menu-today/images/raonfood.png",
       "status": "updated",
-      "fetched_at": "2026-12-17 10:11:05"
+      "fetched_at": "2026-12-17 10:16:12"
     },
     {
       "name": "마이푸드",
@@ -43,7 +43,7 @@
       "image_url": "https://k.kakaocdn.net/dn/kzhaP/dJMcahAg54V/RIkCpDlM9JmwFh7IE8YdTk/img.jpg",
       "output": "menu-today/images/myfood.png",
       "status": "updated",
-      "fetched_at": "2026-12-17 10:11:07"
+      "fetched_at": "2026-12-17 10:16:14"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -52,7 +52,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bEw4UQ/dJMcagnJa22/PifEocUCjDP6MdZPnH6oA1/img.jpg",
       "output": "menu-today/images/public-gasan.png",
       "status": "updated",
-      "fetched_at": "2026-12-17 10:11:10"
+      "fetched_at": "2026-12-17 10:16:17"
     },
     {
       "name": "더푸드스케치",
@@ -61,7 +61,7 @@
       "image_url": "https://k.kakaocdn.net/dn/gMW1t/dJMcabNlz27/RgX8vyflWW4RuNKLYo4y1K/img.jpg",
       "output": "menu-today/images/thefoodsketch.png",
       "status": "updated",
-      "fetched_at": "2026-12-17 10:11:13"
+      "fetched_at": "2026-12-17 10:16:20"
     },
     {
       "name": "스타밸리푸드포유",
@@ -70,7 +70,7 @@
       "image_url": "https://k.kakaocdn.net/dn/eCnjrr/dJMcaa19JoL/fATrNknx9e59bEGv4fCFWK/img_xl.jpg",
       "output": "menu-today/images/starvalley-food4u-post.png",
       "status": "updated",
-      "fetched_at": "2026-12-17 10:11:18"
+      "fetched_at": "2026-12-17 10:16:24"
     },
     {
       "name": "디폴리스 구내식당",
@@ -79,7 +79,7 @@
       "image_url": "https://k.kakaocdn.net/dn/dkfVRG/dJMcaclkX5m/lEHhRxcKnmScu3psYOGbCK/img.jpg",
       "output": "menu-today/images/dipolis.png",
       "status": "updated",
-      "fetched_at": "2026-12-17 10:11:15"
+      "fetched_at": "2026-12-17 10:16:22"
     },
     {
       "name": "돈토",
@@ -88,7 +88,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bUdBlN/btrPybZ1blc/B1Aevq6s9dGBgGBRGFHqhK/img.jpg",
       "output": "menu-today/images/donto.png",
       "status": "updated",
-      "fetched_at": "2026-12-17 10:11:17"
+      "fetched_at": "2026-12-17 10:16:24"
     }
   ]
 }
