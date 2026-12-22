@@ -2,7 +2,7 @@
   "title": "구로디지털단지 구내식당 메뉴정보",
   "area_name": "구로디지털단지",
   "date_label": "2026년 12월 22일 화요일",
-  "updated_at": "2026-12-22 10:49:06",
+  "updated_at": "2026-12-22 11:05:31",
   "notice": "공개 카카오 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -49,16 +49,17 @@
       "status": "ready",
       "preview_image": "./images/the-eats-food.png",
       "menu": [
-        "2 0. 됩",
         "이츠푸드",
         "쌀밥/흑미잡곡밥",
         "우거지된장국",
+        "삼겹수육보쌈",
         "치킨텐더&머스타드",
-        "김치말이국극",
+        "김치말이국",
         "매콤양념꽃게무침",
-        "쥐어채무침",
+        "견과쥐어채무침",
         "무생채무침",
         "수제겉절이김치",
+        "쌈채소&쌈장 %",
         "직접끌인 동지팔죽! Y",
         "N 드실때 주의해주세요. V4"
       ],
@@ -121,35 +122,35 @@
       "items": 12,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-22 10:48:55"
+      "source_fetched_at": "2026-12-22 11:05:21"
     },
     {
       "name": "자연푸드 구내식당",
       "items": 0,
       "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2026-12-22 10:48:57"
+      "source_fetched_at": "2026-12-22 11:05:22"
     },
     {
       "name": "더이츠푸드",
-      "items": 12,
+      "items": 13,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-22 10:48:59"
+      "source_fetched_at": "2026-12-22 11:05:24"
     },
     {
       "name": "벽산더이룸",
       "items": 16,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-22 10:49:01"
+      "source_fetched_at": "2026-12-22 11:05:25"
     },
     {
       "name": "윤쉐프 코오롱",
       "items": 10,
       "updated": true,
       "today_marker": false,
-      "source_fetched_at": "2026-12-22 10:49:02"
+      "source_fetched_at": "2026-12-22 11:05:26"
     }
   ]
 }
