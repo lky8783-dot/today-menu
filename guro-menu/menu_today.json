@@ -2,7 +2,7 @@
   "title": "구로디지털단지 구내식당 메뉴정보",
   "area_name": "구로디지털단지",
   "date_label": "2026년 12월 23일 수요일",
-  "updated_at": "2026-12-23 11:13:43",
+  "updated_at": "2026-12-23 11:20:22",
   "notice": "공개 카카오 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -13,8 +13,20 @@
       "map_query": "한신IT타워 구내식당",
       "status": "ready",
       "preview_image": "./images/hanshin-it.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "꼬치어묵국",
+        "훈제오리야채볶음",
+        "돈카레소스",
+        "물파래전*초간장",
+        "콩나물잡채",
+        "양념고추지",
+        "야채겉절이",
+        "포기김치",
+        "백미밥",
+        "양배추샐러드&파인드레싱",
+        "탄산음료"
+      ],
+      "message": ""
     },
     {
       "name": "자연푸드 구내식당",
@@ -25,7 +37,7 @@
       "status": "ready",
       "preview_image": "./images/nature-food.png",
       "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "message": "공개 채널에서 최신 메뉴 이미지 제공 방식을 확인 중입니다."
     },
     {
       "name": "더이츠푸드",
@@ -35,8 +47,20 @@
       "map_query": "구로 대륭포스트타워1차 더이츠푸드",
       "status": "ready",
       "preview_image": "./images/the-eats-food.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "~. = 호",
+        "쌀밥/흑미잡곡밥",
+        "콩나물김치국",
+        "국내산삼겹살구이",
+        "순살양념닭강정",
+        "새송이버섯전&물파래전",
+        "감자채볶음",
+        "유채겉절이",
+        "수제겉절이김치",
+        "그린샐러드&드레싱 봅",
+        "미니유부우동 Y"
+      ],
+      "message": ""
     },
     {
       "name": "벽산더이룸",
@@ -46,8 +70,22 @@
       "map_query": "벽산디지털밸리1차 벽산더이룸",
       "status": "ready",
       "preview_image": "./images/byucksan-theirum.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "백미밥/잡곡밥",
+        "부대찌개^라면사리",
+        "오포",
+        "VASES 돼지불고기",
+        "피쉬엔칩스&타르타르",
+        "교자만두무침",
+        "삼색잡채",
+        "세빌오이무침",
+        "포기김치",
+        "후식/복분자차&소라형스넥",
+        "숭늉/탄산음료",
+        "Mf: 국산 / HAN (HS DSR-BA)",
+        "기타 원산지 표시는 카운터에 부착되어 있습니다"
+      ],
+      "message": ""
     },
     {
       "name": "윤쉐프 코오롱",
@@ -57,35 +95,55 @@
       "map_query": "윤쉐프 코오롱싸이언스밸리1차",
       "status": "ready",
       "preview_image": "./images/yoon-chef-kolon.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "얼큰어묵국",
+        "지코비하.닭다리살양념구이",
+        "새송이버섯볶음",
+        "산재도토리묵",
+        "취나물밥&양념장/백미밥",
+        "그린샐러드&쌈재소",
+        "셀프라면&토스트",
+        "탄산음료/포도주스",
+        "* 식당 사정에 따라 메뉴가 Som 수 있습니다. *"
+      ],
+      "message": ""
     }
   ],
   "ocr_log": [
     {
       "name": "한신IT타워 구내식당",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 11,
+      "updated": true,
+      "today_marker": true,
+      "source_fetched_at": "2026-12-23 11:20:12"
     },
     {
       "name": "자연푸드 구내식당",
+      "items": 0,
       "updated": false,
-      "reason": "image_missing"
+      "today_marker": false,
+      "source_fetched_at": "2026-12-23 11:20:13"
     },
     {
       "name": "더이츠푸드",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 11,
+      "updated": true,
+      "today_marker": true,
+      "source_fetched_at": "2026-12-23 11:20:15"
     },
     {
       "name": "벽산더이룸",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 13,
+      "updated": true,
+      "today_marker": true,
+      "source_fetched_at": "2026-12-23 11:20:16"
     },
     {
       "name": "윤쉐프 코오롱",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 9,
+      "updated": true,
+      "today_marker": true,
+      "source_fetched_at": "2026-12-23 11:20:18"
     }
   ]
 }
