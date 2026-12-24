@@ -3,10 +3,10 @@
     {
       "name": "한신IT타워 구내식당",
       "page_url": "https://pf.kakao.com/_QRALxb",
-      "image_url": "https://k.kakaocdn.net/dn/cUFjFb/dJMcad5F1oC/Lg7T7rnasrfgDYXgGl90Wk/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/cE9P54/dJMcah8h7UD/O8p6ADrzlV2hlbOR64q9u0/img.jpg",
       "output": "guro-menu/images/hanshin-it.png",
       "status": "updated",
-      "fetched_at": "2026-12-23 11:49:41"
+      "fetched_at": "2026-12-24 09:05:19"
     },
     {
       "name": "자연푸드 구내식당",
@@ -14,31 +14,31 @@
       "image_url": "https://k.kakaocdn.net/dn/XNgcf/btqEGa4N6HT/sS22Vmf3bkwhjdkaJ7xHX1/img.jpg",
       "output": "guro-menu/images/nature-food.png",
       "status": "updated",
-      "fetched_at": "2026-12-23 11:49:42"
+      "fetched_at": "2026-12-24 09:05:21"
     },
     {
       "name": "더이츠푸드",
       "page_url": "https://pf.kakao.com/_xeVwxnn",
-      "image_url": "https://k.kakaocdn.net/dn/bFOzY9/dJMcahG2wrD/foGkgKgDocXbjDoLBYv6H0/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/csmBC7/dJMcagnQHGp/3dRzgOtNw6FYRtZtcDaSR0/img.jpg",
       "output": "guro-menu/images/the-eats-food.png",
       "status": "updated",
-      "fetched_at": "2026-12-23 11:49:44"
+      "fetched_at": "2026-12-24 09:05:23"
     },
     {
       "name": "벽산더이룸",
       "page_url": "https://pf.kakao.com/_xdLzxgG",
-      "image_url": "https://k.kakaocdn.net/dn/923xt/dJMcaie6gtJ/8Qvyf2WwmipWS1Zo1FZ0I1/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/jDJAL/dJMcailLwUb/ng5TW2DcD6PFkZSnwrsrIk/img.jpg",
       "output": "guro-menu/images/byucksan-theirum.png",
       "status": "updated",
-      "fetched_at": "2026-12-23 11:49:46"
+      "fetched_at": "2026-12-24 09:05:25"
     },
     {
       "name": "윤쉐프 코오롱",
       "page_url": "https://pf.kakao.com/_Xxhxkhs",
-      "image_url": "https://k.kakaocdn.net/dn/qclea/dJMcaiMGrgF/ZQqEZLlVEGbaODtI8RXfZK/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/RH6Pz/dJMcaanttJZ/BEskB7GusE87AVUAh5K91k/img.jpg",
       "output": "guro-menu/images/yoon-chef-kolon.png",
       "status": "updated",
-      "fetched_at": "2026-12-23 11:49:48"
+      "fetched_at": "2026-12-24 09:05:28"
     }
   ]
 }
