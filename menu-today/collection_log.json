@@ -3,62 +3,92 @@
     {
       "name": "아이밀",
       "page_url": "https://pf.kakao.com/_vygYn",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_vygYn (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f63ad9a9b50>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "detail_url": "https://pf.kakao.com/_vygYn",
+      "image_url": "https://k.kakaocdn.net/dn/iYK1U/dJMcahgaZvq/AyzpsiIcQoIPFBOcQkNfRK/img.jpg",
+      "output": "menu-today/images/imeal.png",
+      "status": "updated",
+      "fetched_at": "2026-12-24 09:31:06"
     },
     {
       "name": "다시 봄",
       "page_url": "https://pf.kakao.com/_xhNExmn",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_xhNExmn (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f63ad25fd50>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "detail_url": "https://pf.kakao.com/_xhNExmn",
+      "image_url": "https://k.kakaocdn.net/dn/bwfOP9/dJMcagg4Myf/9bEaGlMkqhJViVUodx0Vck/img.jpg",
+      "output": "menu-today/images/dasibom.png",
+      "status": "updated",
+      "fetched_at": "2026-12-24 09:31:09"
     },
     {
       "name": "밥(온) 구내식당",
       "page_url": "https://pf.kakao.com/_mYxfen",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_mYxfen (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f63ad25fcd0>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "detail_url": "https://pf.kakao.com/_mYxfen",
+      "image_url": "https://k.kakaocdn.net/dn/bvS7Vx/btrt0LOO9QD/wcXGkLgujOk1TYKiSCWqHK/img.jpg",
+      "output": "menu-today/images/babon.png",
+      "status": "updated",
+      "fetched_at": "2026-12-24 09:31:11"
     },
     {
       "name": "구내식당라온푸드",
       "page_url": "https://pf.kakao.com/_Rxkrxfn",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_Rxkrxfn (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f63ad24a790>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "detail_url": "https://pf.kakao.com/_Rxkrxfn",
+      "image_url": "https://k.kakaocdn.net/dn/bWlcjT/dJMcaaOPeNZ/nZAThRfPwk4AAGBvydkow0/img.jpg",
+      "output": "menu-today/images/raonfood.png",
+      "status": "updated",
+      "fetched_at": "2026-12-24 09:31:13"
     },
     {
       "name": "마이푸드",
       "page_url": "https://pf.kakao.com/_xaAvxlG",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_xaAvxlG (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f63ad26ec90>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "detail_url": "https://pf.kakao.com/_xaAvxlG",
+      "image_url": "https://k.kakaocdn.net/dn/nidQQ/dJMcagBqlVK/YMGLHXbOCK9kVtuij7vDZ0/img.jpg",
+      "output": "menu-today/images/myfood.png",
+      "status": "updated",
+      "fetched_at": "2026-12-24 09:31:17"
     },
     {
       "name": "퍼블릭가산 구내식당",
       "page_url": "https://pf.kakao.com/_ECNfn",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_ECNfn (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f63ad27cb10>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "detail_url": "https://pf.kakao.com/_ECNfn",
+      "image_url": "https://k.kakaocdn.net/dn/hiKws/dJMcafWTH5k/5WniO88fiSxgHekCLEcyP0/img.jpg",
+      "output": "menu-today/images/public-gasan.png",
+      "status": "updated",
+      "fetched_at": "2026-12-24 09:31:21"
     },
     {
       "name": "더푸드스케치",
       "page_url": "https://pf.kakao.com/_nFfwj",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_nFfwj (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f63ad27e950>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "detail_url": "https://pf.kakao.com/_nFfwj",
+      "image_url": "https://k.kakaocdn.net/dn/gMW1t/dJMcabNlz27/RgX8vyflWW4RuNKLYo4y1K/img.jpg",
+      "output": "menu-today/images/thefoodsketch.png",
+      "status": "updated",
+      "fetched_at": "2026-12-24 09:31:23"
     },
     {
       "name": "스타밸리푸드포유",
       "page_url": "https://pf.kakao.com/_axkixdn/posts",
-      "status": "skipped",
-      "reason": "Page.goto: Timeout 120000ms exceeded.\nCall log:\n  - navigating to \"https://pf.kakao.com/_axkixdn/posts\", waiting until \"networkidle\"\n"
+      "detail_url": "https://pf.kakao.com/_axkixdn/contents/posts/115721395",
+      "image_url": "https://k.kakaocdn.net/dn/OjSis/dJMcabz0EYa/McZZ3SjzEU9JDjki3Qfz8K/img_xl.jpg",
+      "output": "menu-today/images/starvalley-food4u-post.png",
+      "status": "updated",
+      "fetched_at": "2026-12-24 09:31:29"
     },
     {
       "name": "디폴리스 구내식당",
       "page_url": "https://pf.kakao.com/_iyscG",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_iyscG (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f63ad27f090>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "detail_url": "https://pf.kakao.com/_iyscG",
+      "image_url": "https://k.kakaocdn.net/dn/cb9fj5/dJMcah1jGKH/d1az9nIYXEyKCg83kNqC2K/img.jpg",
+      "output": "menu-today/images/dipolis.png",
+      "status": "updated",
+      "fetched_at": "2026-12-24 09:31:26"
     },
     {
       "name": "돈토",
       "page_url": "https://pf.kakao.com/_Gxjxcbxj",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_Gxjxcbxj (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f63ad27e110>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "detail_url": "https://pf.kakao.com/_Gxjxcbxj",
+      "image_url": "https://k.kakaocdn.net/dn/bUdBlN/btrPybZ1blc/B1Aevq6s9dGBgGBRGFHqhK/img.jpg",
+      "output": "menu-today/images/donto.png",
+      "status": "updated",
+      "fetched_at": "2026-12-24 09:31:28"
     }
   ]
 }
