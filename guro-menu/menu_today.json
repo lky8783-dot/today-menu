@@ -2,7 +2,7 @@
   "title": "구로디지털단지 구내식당 메뉴정보",
   "area_name": "구로디지털단지",
   "date_label": "2026년 12월 25일 금요일",
-  "updated_at": "2026-12-25 11:34:46",
+  "updated_at": "2026-12-25 11:59:01",
   "notice": "공개 카카오 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -25,7 +25,7 @@
       "status": "ready",
       "preview_image": "./images/nature-food.png",
       "menu": [],
-      "message": "공개 채널에서 최신 메뉴 이미지 제공 방식을 확인 중입니다."
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
     },
     {
       "name": "더이츠푸드",
@@ -36,7 +36,7 @@
       "status": "ready",
       "preview_image": "./images/the-eats-food.png",
       "menu": [],
-      "message": "공개 채널에서 최신 메뉴 이미지 제공 방식을 확인 중입니다."
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
     },
     {
       "name": "벽산더이룸",
@@ -46,20 +46,8 @@
       "map_query": "벽산디지털밸리1차 벽산더이룸",
       "status": "ready",
       "preview_image": "./images/byucksan-theirum.png",
-      "menu": [
-        "백미밥/치즈김치볶음밥",
-        "순실감자탕",
-        "Se 돈까스&머스타드",
-        "해장토마토스파게티",
-        "스파게티면",
-        "유채나물무침",
-        "직접 담근 국내산 배추겉절이",
-        "후식/양송이스프",
-        "숭늉/탄산음료",
-        "WM: 국산 / 배추김치(배추,고촛가루:중국산)",
-        "기타 원산지 표시는 카운터에 부착되어 있습니다"
-      ],
-      "message": "최신 공개 식단 이미지의 텍스트입니다. 날짜는 원본 이미지를 확인해 주세요."
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
     },
     {
       "name": "윤쉐프 코오롱",
@@ -69,19 +57,8 @@
       "map_query": "윤쉐프 코오롱싸이언스밸리1차",
       "status": "ready",
       "preview_image": "./images/yoon-chef-kolon.png",
-      "menu": [
-        "잠치김지찌개",
-        "고추장제육볶을",
-        "미니슈러스",
-        "지킨너젯&머스타드6",
-        "갈릭하이라이스",
-        "모듬재소겉절이",
-        "잡곡밥/백미밥",
-        "그린샐러드&쌈채소",
-        "셀프라면&토스트",
-        "탄산옴료/카라멜팝콘"
-      ],
-      "message": "최신 공개 식단 이미지의 텍스트입니다. 날짜는 원본 이미지를 확인해 주세요."
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
     }
   ],
   "ocr_log": [
@@ -92,31 +69,23 @@
     },
     {
       "name": "자연푸드 구내식당",
-      "items": 0,
       "updated": false,
-      "today_marker": false,
-      "source_fetched_at": "2026-12-25 11:34:38"
+      "reason": "image_missing"
     },
     {
       "name": "더이츠푸드",
-      "items": 0,
       "updated": false,
-      "today_marker": false,
-      "source_fetched_at": "2026-12-25 11:34:40"
+      "reason": "image_missing"
     },
     {
       "name": "벽산더이룸",
-      "items": 11,
-      "updated": true,
-      "today_marker": false,
-      "source_fetched_at": "2026-12-25 11:34:41"
+      "updated": false,
+      "reason": "image_missing"
     },
     {
       "name": "윤쉐프 코오롱",
-      "items": 10,
-      "updated": true,
-      "today_marker": false,
-      "source_fetched_at": "2026-12-25 11:34:43"
+      "updated": false,
+      "reason": "image_missing"
     }
   ]
 }
