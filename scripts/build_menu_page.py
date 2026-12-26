@@ -87,8 +87,9 @@ def build_seo_metadata(data: dict, restaurants: list[dict]) -> dict:
         }
         if item.get('map_url'):
             entry['url'] = item['map_url']
-        if item.get('preview_image'):
-            entry['image'] = item['preview_image']
+        preview_image = item.get('preview_image', '')
+        if preview_image and (ROOT / 'menu-today' / preview_image.removeprefix('./')).exists():
+            entry['image'] = preview_image
         if item.get('building'):
             entry['containedInPlace'] = {'@type': 'Place', 'name': item['building']}
         item_list.append(entry)
@@ -114,6 +115,8 @@ def render_restaurant_card(item: dict) -> str:
     address = escape(item.get('address', ''))
     status = item.get('status', 'ready')
     preview_image = item.get('preview_image', '').strip()
+    if preview_image and not (ROOT / 'menu-today' / preview_image.removeprefix('./')).exists():
+        preview_image = ''
     map_url = item.get('map_url', '').strip()
     if not map_url:
         map_query = item.get('map_query', '').strip() or ' '.join(part for part in [item.get('name', ''), item.get('building', '')] if part)
@@ -163,7 +166,7 @@ def render_restaurant_card(item: dict) -> str:
         menu_html = section_html if menu_sections else f'<ul>{menu_items}</ul>'
         body = f'{inline_image_html}{note_html}{menu_html}' if show_menu_items else f'{inline_image_html}{note_html}'
         action_html = ''
-        if not preview_image:
+        if not preview_image and show_menu_items:
             action_html = '<div class="badge ready">확인 완료</div>'
     else:
         body = '<div class="pending-box">수집예정입니다.</div>'
