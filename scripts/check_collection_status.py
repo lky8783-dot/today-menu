@@ -8,7 +8,9 @@ ROOT = Path(__file__).resolve().parents[1]
 COLLECTION_LOGS = [
     ("가산 (menu-today)", ROOT / "menu-today" / "collection_log.json"),
     ("구로 (guro-menu)", ROOT / "guro-menu" / "collection_log.json"),
+    ("독산 (doksan-menu)", ROOT / "doksan-menu" / "collection_log.json"),
 ]
+OPTIONAL_AREAS = {"독산 (doksan-menu)"}
 MAX_REASON_LENGTH = 140
 
 
@@ -38,6 +40,10 @@ def main() -> int:
     rows: list[str] = []
 
     for area, path in COLLECTION_LOGS:
+        # doksan-menu is a newly added area: skip it until its first collection run
+        # writes a log, instead of reporting it as a failure.
+        if area in OPTIONAL_AREAS and not path.exists():
+            continue
         sources = load_sources(path)
         area_total = len(sources)
         area_updated = sum(1 for entry in sources if entry.get("status") == "updated")
