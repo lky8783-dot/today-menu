@@ -2,6 +2,7 @@
 
 import io
 import json
+import os
 import re
 from datetime import datetime
 from html import unescape
@@ -29,10 +30,14 @@ PROFILE_SOURCES = [
     {"name": "구내식당라온푸드", "page_url": "https://pf.kakao.com/_Rxkrxfn", "output": ROOT / "menu-today" / "images" / "raonfood.png", "strategy": "meta_image"},
     {"name": "마이푸드", "page_url": "https://pf.kakao.com/_xaAvxlG", "output": ROOT / "menu-today" / "images" / "myfood.png", "strategy": "meta_image"},
     {"name": "퍼블릭가산 구내식당", "page_url": "https://pf.kakao.com/_ECNfn", "output": ROOT / "menu-today" / "images" / "public-gasan.png", "strategy": "meta_image"},
-    {"name": "더푸드스케치", "page_url": "https://pf.kakao.com/_nFfwj", "output": ROOT / "menu-today" / "images" / "thefoodsketch.png", "strategy": "meta_image"},
+    {"name": "담온(구)푸드스케치", "page_url": "https://pf.kakao.com/_GmGxiX", "output": ROOT / "menu-today" / "images" / "thefoodsketch.png", "strategy": "meta_image"},
     {"name": "스타밸리푸드포유", "page_url": "https://pf.kakao.com/_axkixdn/posts", "output": ROOT / "menu-today" / "images" / "starvalley-food4u.png", "strategy": "kakao_first_post_image"},
     {"name": "디폴리스 구내식당", "page_url": "https://pf.kakao.com/_iyscG", "output": ROOT / "menu-today" / "images" / "dipolis.png", "strategy": "meta_image"},
     {"name": "돈토", "page_url": "https://pf.kakao.com/_Gxjxcbxj", "output": ROOT / "menu-today" / "images" / "donto.png", "strategy": "meta_image"},
+    {"name": "윤스푸드", "page_url": "https://pf.kakao.com/_aKxdLs", "output": ROOT / "menu-today" / "images" / "yoons-food.png", "strategy": "meta_image"},
+    {"name": "더소울푸드", "page_url": "https://pf.kakao.com/_NHxgEn", "output": ROOT / "menu-today" / "images" / "thesoul-food.png", "strategy": "meta_image"},
+    {"name": "쿡플러스", "page_url": "https://pf.kakao.com/_XBiQxj", "output": ROOT / "menu-today" / "images" / "cook-plus.png", "strategy": "meta_image"},
+    {"name": "런치투게더", "page_url": "https://pf.kakao.com/_swtYxl", "output": ROOT / "menu-today" / "images" / "lunch-together.png", "strategy": "meta_image"},
 ]
 
 SKIP_IMAGE_COLLECTION: set[str] = set()
@@ -94,9 +99,15 @@ def normalize_kakao_image_url(image_url: str) -> str:
 def download_file(url: str, output_path: Path) -> None:
     response = requests.get(url, headers=HEADERS, timeout=30)
     response.raise_for_status()
-    output_path.parent.mkdir(parents=True, exist_ok=True)
     image = Image.open(io.BytesIO(response.content)).convert("RGB")
-    image.save(output_path, format="PNG")
+    output_path.parent.mkdir(parents=True, exist_ok=True)
+    tmp_path = output_path.with_name(output_path.name + ".tmp")
+    try:
+        image.save(tmp_path, format="PNG")
+        os.replace(tmp_path, output_path)
+    finally:
+        if tmp_path.exists():
+            tmp_path.unlink()
 
 
 def resolve_image_url(source: dict) -> tuple[str | None, str | None]:
@@ -176,8 +187,10 @@ def sync_preview_images() -> None:
                 {
                     "name": source["name"],
                     "page_url": source["page_url"],
+                    "output": str(source["output"].relative_to(ROOT)).replace("\\", "/"),
                     "status": "skipped",
                     "reason": str(exc),
+                    "kept_existing_image": source["output"].exists(),
                 }
             )
 

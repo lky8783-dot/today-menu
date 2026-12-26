@@ -98,7 +98,7 @@ MANUAL_RESTAURANTS = {
             "가스오부시양배추전",
         ],
     },
-    "더푸드스케치": {
+    "담온(구)푸드스케치": {
         "preview_image": "./images/thefoodsketch.png",
         "menu": [
             "혼합잡곡밥",

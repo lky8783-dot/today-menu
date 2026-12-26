@@ -1,0 +1,123 @@
+{
+  "title": "독산역 지산 구내식당 메뉴정보",
+  "area_name": "독산역 지식산업센터",
+  "date_label": "2026년 12월 26일 토요일",
+  "updated_at": "2026-12-26 21:21:01",
+  "notice": "공개 카카오 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
+  "restaurants": [
+    {
+      "name": "더좋은밥상",
+      "building": "대륭테크노타운17차",
+      "address": "서울 금천구 가산디지털1로 25 대륭테크노타운17차 지하1층 101호",
+      "channel_url": "https://pf.kakao.com/_xfWxfCxj",
+      "map_query": "대륭테크노타운17차 더좋은밥상",
+      "status": "ready",
+      "preview_image": "./images/the-good-table.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    },
+    {
+      "name": "더(The)밥플러스",
+      "building": "대륭테크노타운18차",
+      "address": "서울 금천구 가산디지털1로 19 대륭테크노타운18차 지하1층 B104호",
+      "channel_url": "https://pf.kakao.com/_VPzWn",
+      "map_query": "대륭테크노타운18차 더밥플러스",
+      "status": "ready",
+      "preview_image": "./images/the-bab-plus.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    },
+    {
+      "name": "한샘푸드_가산점",
+      "building": "에이스하이엔드타워10차",
+      "address": "서울 금천구 가산디지털1로 30 에이스하이엔드타워10차 지하1층 103호",
+      "channel_url": "https://pf.kakao.com/_WvkmX",
+      "map_query": "에이스하이엔드타워10차 한샘푸드",
+      "status": "ready",
+      "preview_image": "./images/hansaem-food.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    },
+    {
+      "name": "더밥심 한식뷔페",
+      "building": "에이스태세라타워",
+      "address": "서울 금천구 가산디지털2로 46 에이스태세라타워 2층 206~207호",
+      "channel_url": "https://pf.kakao.com/_mHWxjX",
+      "map_query": "에이스태세라타워 더밥심 한식뷔페",
+      "status": "ready",
+      "preview_image": "./images/the-babsim.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    },
+    {
+      "name": "미가푸드빌 대륭19차",
+      "building": "대륭테크노타운19차",
+      "address": "서울 금천구 가산디지털2로 70 대륭테크노타운19차 지하1층",
+      "channel_url": "https://pf.kakao.com/_yTbHb",
+      "map_query": "대륭테크노타운19차 미가푸드빌",
+      "status": "ready",
+      "preview_image": "./images/miga-daeryung19.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    },
+    {
+      "name": "런치투게더",
+      "building": "에이스한솔타워",
+      "address": "서울 금천구 가산디지털1로 58 에이스한솔타워 지하1층 B123호",
+      "channel_url": "https://pf.kakao.com/_swtYxl",
+      "map_query": "에이스한솔타워 런치투게더",
+      "status": "ready",
+      "preview_image": "./images/lunch-together.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    },
+    {
+      "name": "미가푸드빌 에이스8차",
+      "building": "에이스하이엔드타워8차",
+      "address": "서울 금천구 가산디지털1로 84 에이스하이엔드타워8차 지하1층 B101호",
+      "channel_url": "https://pf.kakao.com/_icxfpxj",
+      "map_query": "에이스하이엔드타워8차 미가푸드빌",
+      "status": "ready",
+      "preview_image": "./images/miga-ace8.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    }
+  ],
+  "ocr_log": [
+    {
+      "name": "더좋은밥상",
+      "updated": false,
+      "reason": "image_missing"
+    },
+    {
+      "name": "더(The)밥플러스",
+      "updated": false,
+      "reason": "image_missing"
+    },
+    {
+      "name": "한샘푸드_가산점",
+      "updated": false,
+      "reason": "image_missing"
+    },
+    {
+      "name": "더밥심 한식뷔페",
+      "updated": false,
+      "reason": "image_missing"
+    },
+    {
+      "name": "미가푸드빌 대륭19차",
+      "updated": false,
+      "reason": "image_missing"
+    },
+    {
+      "name": "런치투게더",
+      "updated": false,
+      "reason": "image_missing"
+    },
+    {
+      "name": "미가푸드빌 에이스8차",
+      "updated": false,
+      "reason": "image_missing"
+    }
+  ]
+}

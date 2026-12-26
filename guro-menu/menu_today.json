@@ -2,7 +2,7 @@
   "title": "구로디지털단지 구내식당 메뉴정보",
   "area_name": "구로디지털단지",
   "date_label": "2026년 12월 25일 금요일",
-  "updated_at": "2026-12-25 11:59:01",
+  "updated_at": "2026-12-26 21:19:42",
   "notice": "공개 카카오 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -59,6 +59,61 @@
       "preview_image": "./images/yoon-chef-kolon.png",
       "menu": [],
       "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    },
+    {
+      "name": "행복한 한식뷔페",
+      "building": "에이스테크노타워3차",
+      "address": "서울 구로구 디지털로29길 38 에이스테크노타워3차 1층",
+      "channel_url": "https://pf.kakao.com/_PxgxnRn",
+      "map_query": "구로 에이스테크노타워3차 행복한 한식뷔페",
+      "status": "ready",
+      "preview_image": "./images/happy-hansik-buffet.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    },
+    {
+      "name": "배부른하루",
+      "building": "대륭포스트타워2차",
+      "address": "서울 구로구 디지털로 306 대륭포스트타워2차 지하1층",
+      "channel_url": "https://pf.kakao.com/_QJkxaX",
+      "map_query": "구로 대륭포스트타워2차 배부른하루",
+      "status": "ready",
+      "preview_image": "./images/full-day-buffet.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    },
+    {
+      "name": "우림 더이룸푸드",
+      "building": "우림이비즈센터",
+      "address": "서울 구로구 디지털로33길 28 우림이비즈센터 지하1층 B108호",
+      "channel_url": "https://pf.kakao.com/_Ggvxgn",
+      "map_query": "우림이비즈센터 우림 더이룸푸드",
+      "status": "ready",
+      "preview_image": "./images/woorim-the-irum.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    },
+    {
+      "name": "런치테이블",
+      "building": "에이스하이엔드타워2차",
+      "address": "서울 구로구 디지털로26길 61 에이스하이엔드타워2차 지하1층 101호",
+      "channel_url": "https://pf.kakao.com/_LKteX",
+      "map_query": "구로 에이스하이엔드타워2차 런치테이블",
+      "status": "ready",
+      "preview_image": "./images/lunch-table.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    },
+    {
+      "name": "한식부페 이서명가",
+      "building": "코오롱빌란트1차",
+      "address": "서울 구로구 디지털로32길 30 코오롱빌란트1차 1층 106~107호",
+      "channel_url": "https://pf.kakao.com/_XsENX",
+      "map_query": "코오롱빌란트1차 한식부페 이서명가",
+      "status": "ready",
+      "preview_image": "./images/iseo-myeongga.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
     }
   ],
   "ocr_log": [
@@ -84,6 +139,31 @@
     },
     {
       "name": "윤쉐프 코오롱",
+      "updated": false,
+      "reason": "image_missing"
+    },
+    {
+      "name": "행복한 한식뷔페",
+      "updated": false,
+      "reason": "image_missing"
+    },
+    {
+      "name": "배부른하루",
+      "updated": false,
+      "reason": "image_missing"
+    },
+    {
+      "name": "우림 더이룸푸드",
+      "updated": false,
+      "reason": "image_missing"
+    },
+    {
+      "name": "런치테이블",
+      "updated": false,
+      "reason": "image_missing"
+    },
+    {
+      "name": "한식부페 이서명가",
       "updated": false,
       "reason": "image_missing"
     }

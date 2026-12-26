@@ -122,10 +122,35 @@ def main() -> None:
         name = restaurant["name"]
         image_path = MENU_DIR / restaurant.get("preview_image", "").removeprefix("./")
         source = collection.get(name, {})
-        if not image_path.exists() or source.get("status") != "updated":
-            restaurant["menu"] = []
-            restaurant["message"] = "오늘 메뉴 이미지를 가져오지 못했습니다."
-            logs.append({"name": name, "updated": False, "reason": "image_missing"})
+        existing_menu = list(restaurant.get("menu", []))
+        image_missing = not image_path.exists()
+        collection_failed = source.get("status") != "updated"
+        if image_missing or collection_failed:
+            if existing_menu:
+                # Keep the last valid menu when the image fetch failed; clearing
+                # it would erase the best available snapshot.
+                reason = "collection_failed_preserved_existing" if collection_failed else "image_missing_preserved_existing"
+                restaurant["message"] = "오늘 메뉴를 새로 가져오지 못해 이전 기준 메뉴를 표시합니다."
+                logs.append(
+                    {
+                        "name": name,
+                        "items": len(existing_menu),
+                        "updated": False,
+                        "used_existing_fallback": True,
+                        "reason": reason,
+                        "source_fetched_at": source.get("fetched_at", ""),
+                    }
+                )
+            else:
+                restaurant["menu"] = []
+                restaurant["message"] = "오늘 메뉴 이미지를 가져오지 못했습니다."
+                logs.append(
+                    {
+                        "name": name,
+                        "updated": False,
+                        "reason": "image_missing" if image_missing else "collection_failed",
+                    }
+                )
             continue
 
         lines, raw_text = ocr_lines(

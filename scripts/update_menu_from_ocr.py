@@ -28,7 +28,11 @@ SOURCE_CONFIG = {
     "구내식당라온푸드": {"image": ROOT / "menu-today" / "images" / "raonfood.png", "min_items": 8, "max_items": 12},
     "마이푸드": {"image": ROOT / "menu-today" / "images" / "myfood.png", "min_items": 8, "max_items": 12},
     "퍼블릭가산 구내식당": {"image": ROOT / "menu-today" / "images" / "public-gasan.png", "min_items": 3, "max_items": 4},
-    "더푸드스케치": {"image": ROOT / "menu-today" / "images" / "thefoodsketch.png", "min_items": 9, "max_items": 12},
+    "담온(구)푸드스케치": {"image": ROOT / "menu-today" / "images" / "thefoodsketch.png", "min_items": 9, "max_items": 12},
+    "윤스푸드": {"image": ROOT / "menu-today" / "images" / "yoons-food.png", "min_items": 6, "max_items": 12},
+    "더소울푸드": {"image": ROOT / "menu-today" / "images" / "thesoul-food.png", "min_items": 6, "max_items": 12},
+    "쿡플러스": {"image": ROOT / "menu-today" / "images" / "cook-plus.png", "min_items": 6, "max_items": 12},
+    "런치투게더": {"image": ROOT / "menu-today" / "images" / "lunch-together.png", "min_items": 6, "max_items": 12},
     "스타밸리푸드포유": {"image": ROOT / "menu-today" / "images" / "starvalley-food4u-post.png", "min_items": 8, "max_items": 12},
     "디폴리스 구내식당": {"image": ROOT / "menu-today" / "images" / "dipolis.png", "min_items": 3, "max_items": 20},
 }
@@ -1284,7 +1288,7 @@ def parse_restaurant_menu(
         if len(found) >= config["min_items"]:
             return found[: config["max_items"]], False
         return existing, True
-    if name == "더푸드스케치":
+    if name == "담온(구)푸드스케치":
         merged = "\n".join(texts)
         patterns = [
             (r"혼합잡곡밥", "혼합잡곡밥"),
@@ -1453,9 +1457,37 @@ def update_json_with_ocr() -> None:
         if not config:
             continue
         image_path = config["image"]
-        if not image_path.exists():
-            mark_menu_uncollected(restaurant)
-            logs.append({"name": name, "updated": False, "reason": "image_missing"})
+        collection_entry = collection_log.get(name, {})
+        collection_failed = collection_entry.get("status") == "skipped"
+        recorded_at = parse_logged_time(restaurant.get("menu_recorded_at"))
+        has_valid_existing_menu = has_recorded_menu(restaurant) and menu_output_quality_ok(restaurant)
+
+        if collection_failed or not image_path.exists():
+            if has_valid_existing_menu:
+                recorded_today = bool(recorded_at and recorded_at.date() == now.date())
+                preserve_reason = "collection_failed_preserved_existing" if collection_failed else "image_missing_preserved_existing"
+                restaurant["message"] = "오늘 메뉴를 새로 가져오지 못해 이전 기준 메뉴를 표시합니다."
+                logs.append(
+                    {
+                        "name": name,
+                        "items": count_menu_items(restaurant),
+                        "updated": recorded_today,
+                        "used_existing_fallback": True,
+                        "reason": "already_recorded" if recorded_today else preserve_reason,
+                        "source_fetched_at": restaurant.get("menu_recorded_source_fetched_at", ""),
+                    }
+                )
+            else:
+                mark_menu_uncollected(restaurant)
+                logs.append(
+                    {
+                        "name": name,
+                        "items": 0,
+                        "updated": False,
+                        "used_existing_fallback": True,
+                        "reason": "collection_failed" if collection_failed else "image_missing",
+                    }
+                )
             continue
         source_fetched_at = get_source_fetched_at(name, image_path, collection_log)
         recorded_source_at = parse_logged_time(restaurant.get("menu_recorded_source_fetched_at"))

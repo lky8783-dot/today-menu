@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 from datetime import datetime
 from html import escape
 from pathlib import Path
@@ -61,24 +62,27 @@ def render(data: dict) -> str:
         "구로디지털단지 구내식당", "구디 구내식당", "구디 점심", "구로디지털단지 메뉴",
         "오늘 메뉴", *names, *buildings,
     ]
+    item_list = []
+    for index, item in enumerate(restaurants, 1):
+        entry = {
+            "@type": "FoodEstablishment",
+            "position": index,
+            "name": item["name"],
+            "address": item.get("address", ""),
+            "servesCuisine": "구내식당",
+            "url": item.get("channel_url", ""),
+            "containedInPlace": {"@type": "Place", "name": item.get("building", "")},
+        }
+        preview_image = item.get("preview_image", "")
+        if preview_image and (MENU_DIR / preview_image.removeprefix("./")).exists():
+            entry["image"] = preview_image
+        item_list.append(entry)
     structured = {
         "@context": "https://schema.org",
         "@type": "ItemList",
         "name": data["title"],
         "description": description,
-        "itemListElement": [
-            {
-                "@type": "FoodEstablishment",
-                "position": index,
-                "name": item["name"],
-                "address": item.get("address", ""),
-                "servesCuisine": "구내식당",
-                "url": item.get("channel_url", ""),
-                "image": item.get("preview_image", ""),
-                "containedInPlace": {"@type": "Place", "name": item.get("building", "")},
-            }
-            for index, item in enumerate(restaurants, 1)
-        ],
+        "itemListElement": item_list,
     }
     cards = "\n".join(render_card(item) for item in restaurants)
     hidden_text = " ".join([*names, *buildings, *addresses])
@@ -147,6 +151,12 @@ def main() -> None:
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     HTML_PATH.write_text(render(data), encoding="utf-8")
     print(f"updated: {data['updated_at']}")
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        import check_collection_status
+
+        exit_code = check_collection_status.main()
+        if exit_code:
+            raise SystemExit(exit_code)
 
 
 if __name__ == "__main__":
