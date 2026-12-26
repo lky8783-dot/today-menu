@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import json
+import os
 from datetime import datetime
 from html import escape
 from pathlib import Path
@@ -147,6 +148,12 @@ def main() -> None:
     DATA_PATH.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     HTML_PATH.write_text(render(data), encoding="utf-8")
     print(f"updated: {data['updated_at']}")
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        import check_collection_status
+
+        exit_code = check_collection_status.main()
+        if exit_code:
+            raise SystemExit(exit_code)
 
 
 if __name__ == "__main__":
