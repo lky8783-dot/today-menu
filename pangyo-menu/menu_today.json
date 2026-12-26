@@ -1,0 +1,101 @@
+{
+  "title": "판교 구내식당 메뉴정보",
+  "area_name": "판교테크노밸리",
+  "date_label": "2026년 12월 26일 토요일",
+  "updated_at": "2026-12-26 21:58:12",
+  "notice": "공개 카카오 채널과 공개 식단표 게시판을 기준으로 판교테크노밸리·제2판교 구내식당 메뉴 정보를 식당별로 정리한 화면입니다.",
+  "restaurants": [
+    {
+      "name": "판교 이노밸리 구내식당",
+      "building": "판교이노밸리 C동",
+      "address": "경기 성남시 분당구 판교로 253 판교이노밸리 C동 지하1층",
+      "channel_url": "https://pf.kakao.com/_LCxlxlxb",
+      "source_type": "kakao_channel",
+      "source_label": "원본 채널",
+      "map_query": "판교이노밸리 구내식당",
+      "status": "ready",
+      "preview_image": "./images/pangyo-innovalley.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    },
+    {
+      "name": "스마일쿡",
+      "building": "H스퀘어 S동",
+      "address": "경기 성남시 분당구 판교역로 231 H스퀘어 S동 지하1층 112호",
+      "channel_url": "https://slashpage.com/smilecook",
+      "source_type": "web_board",
+      "source_label": "원본 게시판",
+      "map_query": "H스퀘어 스마일쿡",
+      "status": "ready",
+      "preview_image": "./images/smilecook.png",
+      "menu": [],
+      "message": "공개 식단표 게시판에서 최신 메뉴를 확인할 수 있습니다. 자동 수집은 준비 중입니다."
+    },
+    {
+      "name": "판교세븐벤처밸리 1단지 구내식당",
+      "building": "판교세븐벤처밸리 1단지",
+      "address": "경기 성남시 분당구 판교로228번길 15 판교세븐벤처밸리 1단지",
+      "channel_url": "http://pvv.co.kr/bbs/?bbsMode=list&code=bbs_menu01&page=1",
+      "source_type": "web_board",
+      "source_label": "원본 게시판",
+      "map_query": "판교세븐벤처밸리 1단지 구내식당",
+      "status": "ready",
+      "preview_image": "./images/seven-venture-1.png",
+      "menu": [],
+      "message": "공개 식단표 게시판에서 최신 주간 식단표를 확인할 수 있습니다. 자동 수집은 준비 중입니다."
+    },
+    {
+      "name": "글로벌R&D센터 구내식당",
+      "building": "글로벌R&D센터 A동",
+      "address": "경기 성남시 분당구 대왕판교로712번길 22 글로벌R&D센터 A동 지하1층",
+      "channel_url": "https://www.pangyotechnovalley.org/base/board/list?boardManagementNo=18&menuLevel=2&menuNo=55",
+      "source_type": "web_board",
+      "source_label": "원본 게시판",
+      "map_query": "글로벌R&D센터 구내식당",
+      "status": "ready",
+      "preview_image": "./images/global-rnd.png",
+      "menu": [],
+      "message": "판교테크노밸리 공지사항 게시판에서 최신 주간 메뉴표를 확인할 수 있습니다. 자동 수집은 준비 중입니다."
+    },
+    {
+      "name": "경기창조경제혁신센터 구내식당",
+      "building": "경기창조경제혁신센터",
+      "address": "경기 성남시 분당구 대왕판교로 645번길 12 경기창조경제혁신센터 10층",
+      "channel_url": "https://www.pangyotechnovalley.org/base/board/list?boardManagementNo=18&menuLevel=2&menuNo=55",
+      "source_type": "web_board",
+      "source_label": "원본 게시판",
+      "map_query": "경기창조경제혁신센터 구내식당",
+      "status": "ready",
+      "preview_image": "./images/ccei.png",
+      "menu": [],
+      "message": "판교테크노밸리 공지사항 게시판에서 최신 주간 메뉴표를 확인할 수 있습니다. 자동 수집은 준비 중입니다."
+    },
+    {
+      "name": "스타트업캠퍼스 구내식당",
+      "building": "스타트업캠퍼스 2동",
+      "address": "경기 성남시 분당구 판교로289번길 20 스타트업캠퍼스 2동 1층",
+      "channel_url": "https://www.pangyotechnovalley.org/base/board/list?boardManagementNo=18&menuLevel=2&menuNo=55",
+      "source_type": "web_board",
+      "source_label": "원본 게시판",
+      "map_query": "스타트업캠퍼스 구내식당",
+      "status": "ready",
+      "preview_image": "./images/startup-campus.png",
+      "menu": [],
+      "message": "판교테크노밸리 공지사항 게시판에서 최신 주간 메뉴표를 확인할 수 있습니다. 자동 수집은 준비 중입니다."
+    },
+    {
+      "name": "기업지원허브 구내식당",
+      "building": "판교 제2테크노밸리 기업지원허브",
+      "address": "경기 성남시 수정구 대왕판교로 815 기업지원허브",
+      "channel_url": "https://pf.kakao.com/_xcjKxbxb",
+      "source_type": "kakao_channel",
+      "source_label": "원본 채널",
+      "map_query": "판교 기업지원허브 구내식당",
+      "status": "ready",
+      "preview_image": "./images/biz-hub.png",
+      "menu": [],
+      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+    }
+  ],
+  "ocr_log": []
+}
