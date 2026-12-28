@@ -2,7 +2,7 @@
   "title": "구로디지털단지 구내식당 메뉴정보",
   "area_name": "구로디지털단지",
   "date_label": "2026년 12월 28일 월요일",
-  "updated_at": "2026-12-28 11:36:15",
+  "updated_at": "2026-12-28 11:49:46",
   "notice": "공개 카카오 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -212,70 +212,70 @@
       "items": 12,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-28 11:35:39"
+      "source_fetched_at": "2026-12-28 11:49:17"
     },
     {
       "name": "자연푸드 구내식당",
       "items": 0,
       "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2026-12-28 11:35:41"
+      "source_fetched_at": "2026-12-28 11:49:18"
     },
     {
       "name": "더이츠푸드",
       "items": 11,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-28 11:35:44"
+      "source_fetched_at": "2026-12-28 11:49:20"
     },
     {
       "name": "벽산더이룸",
       "items": 14,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-28 11:35:46"
+      "source_fetched_at": "2026-12-28 11:49:22"
     },
     {
       "name": "윤쉐프 코오롱",
       "items": 10,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-28 11:35:48"
+      "source_fetched_at": "2026-12-28 11:49:24"
     },
     {
       "name": "행복한 한식뷔페",
       "items": 0,
       "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2026-12-28 11:35:51"
+      "source_fetched_at": "2026-12-28 11:49:26"
     },
     {
       "name": "배부른하루",
       "items": 14,
       "updated": true,
       "today_marker": false,
-      "source_fetched_at": "2026-12-28 11:35:53"
+      "source_fetched_at": "2026-12-28 11:49:28"
     },
     {
       "name": "우림 더이룸푸드",
       "items": 5,
       "updated": true,
       "today_marker": false,
-      "source_fetched_at": "2026-12-28 11:35:58"
+      "source_fetched_at": "2026-12-28 11:49:33"
     },
     {
       "name": "런치테이블",
       "items": 10,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-28 11:36:00"
+      "source_fetched_at": "2026-12-28 11:49:35"
     },
     {
       "name": "한식부페 이서명가",
       "items": 6,
       "updated": true,
       "today_marker": false,
-      "source_fetched_at": "2026-12-28 11:36:02"
+      "source_fetched_at": "2026-12-28 11:49:37"
     }
   ]
 }
