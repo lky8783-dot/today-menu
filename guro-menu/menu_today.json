@@ -1,8 +1,8 @@
 {
   "title": "구로디지털단지 구내식당 메뉴정보",
   "area_name": "구로디지털단지",
-  "date_label": "2026년 12월 25일 금요일",
-  "updated_at": "2026-12-26 21:19:42",
+  "date_label": "2026년 12월 28일 월요일",
+  "updated_at": "2026-12-28 09:04:45",
   "notice": "공개 카카오 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -13,8 +13,21 @@
       "map_query": "한신IT타워 구내식당",
       "status": "ready",
       "preview_image": "./images/hanshin-it.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "볼케이노훈제오리김치볶음밥",
+        "설렁탕&소면",
+        "매콤닭볶음",
+        "순살돈까스*소스",
+        "한입먹갈비*강정소스",
+        "돌자반홍고추무침",
+        "매콤콩나물무침",
+        "야채겉절이",
+        "포기김치",
+        "흑미밥/백미밥",
+        "양배추샐러드&키위드레싱",
+        "탄산음료"
+      ],
+      "message": ""
     },
     {
       "name": "자연푸드 구내식당",
@@ -25,7 +38,7 @@
       "status": "ready",
       "preview_image": "./images/nature-food.png",
       "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "message": "공개 채널에서 최신 메뉴 이미지 제공 방식을 확인 중입니다."
     },
     {
       "name": "더이츠푸드",
@@ -35,8 +48,20 @@
       "map_query": "구로 대륭포스트타워1차 더이츠푸드",
       "status": "ready",
       "preview_image": "./images/the-eats-food.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "더이 2 ㄷ",
+        "쌀밥/흑미잡곡밥",
+        "무채콩나물국",
+        "국내산삼겹살구이&김치찜",
+        "깐쇼칠리닭강정",
+        "문어발비엔나구이",
+        "고구마매쉬샐러드",
+        "들깨무나물",
+        "유채나물",
+        "그린샐러드&드레싱 %",
+        "제철과일 이"
+      ],
+      "message": ""
     },
     {
       "name": "벽산더이룸",
@@ -46,8 +71,23 @@
       "map_query": "벽산디지털밸리1차 벽산더이룸",
       "status": "ready",
       "preview_image": "./images/byucksan-theirum.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "바/자고",
+        "백미밥/잡곡밥",
+        "순두부찌개",
+        "샤겨 & MF",
+        "오징어링튀김&스윗칠리",
+        "크 =",
+        "모듬야채쌈&/견과류쌈장",
+        "무말랭이무침",
+        "보쌈김치",
+        "후식/단호박식혜&고구마형스넥",
+        "A 느",
+        "숭늉/탄산음료",
+        "A: 국산 / 배추김치(배주,고추가루:중국산)",
+        "기타 원산지 표시는 카운터에 부착되어 있습니다"
+      ],
+      "message": ""
     },
     {
       "name": "윤쉐프 코오롱",
@@ -57,8 +97,19 @@
       "map_query": "윤쉐프 코오롱싸이언스밸리1차",
       "status": "ready",
       "preview_image": "./images/yoon-chef-kolon.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "달래된장찌개",
+        "마늘닭볶음탕",
+        "오븐미트볼그라탕",
+        "메밀전병구이",
+        "한식잡재",
+        "돌나물조장무침",
+        "잡곡밥/백미밥",
+        "그린설러드&쌈채소",
+        "셀프라면&토스트",
+        "탄산음료/알새우집"
+      ],
+      "message": ""
     },
     {
       "name": "행복한 한식뷔페",
@@ -69,7 +120,7 @@
       "status": "ready",
       "preview_image": "./images/happy-hansik-buffet.png",
       "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "message": "공개 채널에서 최신 메뉴 이미지 제공 방식을 확인 중입니다."
     },
     {
       "name": "배부른하루",
@@ -79,8 +130,25 @@
       "map_query": "구로 대륭포스트타워2차 배부른하루",
       "status": "ready",
       "preview_image": "./images/full-day-buffet.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "i 주 4",
+        "%/#고추장불고기",
+        "@ 매콤산적조림 =",
+        "@ 미니메밀전병구이 (okies",
+        "맥슨디보호 ㅣ @제주감글",
+        "@ 알감자버터구이",
+        "# 가쓰오어묵국 @ 토스트&팔기잼",
+        "@ 단무지무침 @ 모듬쌈2종&쌈장",
+        "#@ 그린샐러드&소스4종 @사과주스",
+        "@ 김치/팍두기 9s &",
+        "qa 백미밥/흑미밥 # 탄산음료 4종",
+        "100” 가",
+        ") 제 Ny 자고 2 8 ones ee 수 있는 점 ht. 14",
+        "가 ae at",
+        "^ 식 bg ^ 내",
+        "수 제 vty. Nes"
+      ],
+      "message": "최신 공개 식단 이미지의 텍스트입니다. 날짜는 원본 이미지를 확인해 주세요."
     },
     {
       "name": "우림 더이룸푸드",
@@ -90,8 +158,14 @@
       "map_query": "우림이비즈센터 우림 더이룸푸드",
       "status": "ready",
       "preview_image": "./images/woorim-the-irum.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "이곳에 오셔서 식사하시는 모든분들7이룸",
+        "모든 소망을 이루시기를 빈",
+        "집밥을 짓는다는 마음으로 정성껏 맛있는 StS 준비해서",
+        "찾아주신 손님들의 성원에 보답 하도록 하겠습니다",
+        "찾아와 주셔서 감사합니다"
+      ],
+      "message": "최신 공개 식단 이미지의 텍스트입니다. 날짜는 원본 이미지를 확인해 주세요."
     },
     {
       "name": "런치테이블",
@@ -101,8 +175,19 @@
       "map_query": "구로 에이스하이엔드타워2차 런치테이블",
       "status": "ready",
       "preview_image": "./images/lunch-table.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "힌쌀밥/검은쌀잠록밥",
+        "무우어묵탕",
+        "직화고추장제육볶음",
+        "옛날시장닭강정",
+        "바지락알리올리오파스타",
+        "다시멸지육수무조림",
+        "잠깨브로콜리샐러드",
+        "지커리겉절이",
+        "배주끝설이짐지",
+        "양배주샐러드/제주깜글"
+      ],
+      "message": ""
     },
     {
       "name": "한식부페 이서명가",
@@ -112,60 +197,87 @@
       "map_query": "코오롱빌란트1차 한식부페 이서명가",
       "status": "ready",
       "preview_image": "./images/iseo-myeongga.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "3 - 를",
+        "ch Bi - 뻐 「",
+        "로 7 [=e a2) eae",
+        "Pt 비기\" - - LL =",
+        "i — i Z\\ zA\\ -부점거 Ait =",
+        "Mp faq 구정 8"
+      ],
+      "message": "최신 공개 식단 이미지의 텍스트입니다. 날짜는 원본 이미지를 확인해 주세요."
     }
   ],
   "ocr_log": [
     {
       "name": "한신IT타워 구내식당",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 12,
+      "updated": true,
+      "today_marker": true,
+      "source_fetched_at": "2026-12-28 09:04:18"
     },
     {
       "name": "자연푸드 구내식당",
+      "items": 0,
       "updated": false,
-      "reason": "image_missing"
+      "today_marker": false,
+      "source_fetched_at": "2026-12-28 09:04:20"
     },
     {
       "name": "더이츠푸드",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 11,
+      "updated": true,
+      "today_marker": true,
+      "source_fetched_at": "2026-12-28 09:04:22"
     },
     {
       "name": "벽산더이룸",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 14,
+      "updated": true,
+      "today_marker": true,
+      "source_fetched_at": "2026-12-28 09:04:24"
     },
     {
       "name": "윤쉐프 코오롱",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 10,
+      "updated": true,
+      "today_marker": true,
+      "source_fetched_at": "2026-12-28 09:04:26"
     },
     {
       "name": "행복한 한식뷔페",
+      "items": 0,
       "updated": false,
-      "reason": "image_missing"
+      "today_marker": false,
+      "source_fetched_at": "2026-12-28 09:04:28"
     },
     {
       "name": "배부른하루",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 16,
+      "updated": true,
+      "today_marker": false,
+      "source_fetched_at": "2026-12-28 09:04:30"
     },
     {
       "name": "우림 더이룸푸드",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 5,
+      "updated": true,
+      "today_marker": false,
+      "source_fetched_at": "2026-12-28 09:04:34"
     },
     {
       "name": "런치테이블",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 10,
+      "updated": true,
+      "today_marker": true,
+      "source_fetched_at": "2026-12-28 09:04:35"
     },
     {
       "name": "한식부페 이서명가",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 6,
+      "updated": true,
+      "today_marker": false,
+      "source_fetched_at": "2026-12-28 09:04:37"
     }
   ]
 }

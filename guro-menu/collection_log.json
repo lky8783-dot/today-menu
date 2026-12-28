@@ -3,32 +3,82 @@
     {
       "name": "한신IT타워 구내식당",
       "page_url": "https://pf.kakao.com/_QRALxb",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_QRALxb (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f96bfad5310>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "image_url": "https://k.kakaocdn.net/dn/cpZ7Gn/dJMcajreufX/TuvdCtszjv9DL7KBGkWifk/img.jpg",
+      "output": "guro-menu/images/hanshin-it.png",
+      "status": "updated",
+      "fetched_at": "2026-12-28 09:04:18"
     },
     {
       "name": "자연푸드 구내식당",
       "page_url": "https://pf.kakao.com/_xcvRLxb",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_xcvRLxb (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f96bfad7390>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "image_url": "https://k.kakaocdn.net/dn/XNgcf/btqEGa4N6HT/sS22Vmf3bkwhjdkaJ7xHX1/img.jpg",
+      "output": "guro-menu/images/nature-food.png",
+      "status": "updated",
+      "fetched_at": "2026-12-28 09:04:20"
     },
     {
       "name": "더이츠푸드",
       "page_url": "https://pf.kakao.com/_xeVwxnn",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_xeVwxnn (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f96bfad5b90>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "image_url": "https://k.kakaocdn.net/dn/bbLNXu/dJMcahAn62M/8xikaPT0lre0LEvGC9uck0/img.jpg",
+      "output": "guro-menu/images/the-eats-food.png",
+      "status": "updated",
+      "fetched_at": "2026-12-28 09:04:22"
     },
     {
       "name": "벽산더이룸",
       "page_url": "https://pf.kakao.com/_xdLzxgG",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_xdLzxgG (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f96bfae06d0>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "image_url": "https://k.kakaocdn.net/dn/bJVKbQ/dJMcabtk0Fq/SkjnToihcvwLe6EYHjVK8K/img.jpg",
+      "output": "guro-menu/images/byucksan-theirum.png",
+      "status": "updated",
+      "fetched_at": "2026-12-28 09:04:24"
     },
     {
       "name": "윤쉐프 코오롱",
       "page_url": "https://pf.kakao.com/_Xxhxkhs",
-      "status": "skipped",
-      "reason": "HTTPSConnectionPool(host='pf.kakao.com', port=443): Max retries exceeded with url: /_Xxhxkhs (Caused by ConnectTimeoutError(<HTTPSConnection(host='pf.kakao.com', port=443) at 0x7f96bfae2290>, 'Connection to pf.kakao.com timed out. (connect timeout=30)'))"
+      "image_url": "https://k.kakaocdn.net/dn/cInrar/dJMcaiTFYXz/3bektCAfIlsat9KJhAWxdK/img.jpg",
+      "output": "guro-menu/images/yoon-chef-kolon.png",
+      "status": "updated",
+      "fetched_at": "2026-12-28 09:04:26"
+    },
+    {
+      "name": "행복한 한식뷔페",
+      "page_url": "https://pf.kakao.com/_PxgxnRn",
+      "image_url": "https://k.kakaocdn.net/dn/YnFPZ/dJMcahw8GDR/a8h87efK0p56DFDiluLY00/img.jpg",
+      "output": "guro-menu/images/happy-hansik-buffet.png",
+      "status": "updated",
+      "fetched_at": "2026-12-28 09:04:28"
+    },
+    {
+      "name": "배부른하루",
+      "page_url": "https://pf.kakao.com/_QJkxaX",
+      "image_url": "https://k.kakaocdn.net/dn/xIElq/dJMcag2kiS0/hkm4QEDYGswhr95aolEOD0/img.jpg",
+      "output": "guro-menu/images/full-day-buffet.png",
+      "status": "updated",
+      "fetched_at": "2026-12-28 09:04:30"
+    },
+    {
+      "name": "우림 더이룸푸드",
+      "page_url": "https://pf.kakao.com/_Ggvxgn",
+      "image_url": "https://k.kakaocdn.net/dn/I9y8I/dJMcagRx2Rj/LxaVlK14AamjWydwdTbWNk/img.jpg",
+      "output": "guro-menu/images/woorim-the-irum.png",
+      "status": "updated",
+      "fetched_at": "2026-12-28 09:04:34"
+    },
+    {
+      "name": "런치테이블",
+      "page_url": "https://pf.kakao.com/_LKteX",
+      "image_url": "https://k.kakaocdn.net/dn/bN2ZGp/dJMcadLoSNx/wQUZQ3iDI7SgbQBG4Sr0S0/img.jpg",
+      "output": "guro-menu/images/lunch-table.png",
+      "status": "updated",
+      "fetched_at": "2026-12-28 09:04:35"
+    },
+    {
+      "name": "한식부페 이서명가",
+      "page_url": "https://pf.kakao.com/_XsENX",
+      "image_url": "https://k.kakaocdn.net/dn/3u9tt/dJMcafJtgxN/5up75eQ429BypIkolydNO1/img.jpg",
+      "output": "guro-menu/images/iseo-myeongga.png",
+      "status": "updated",
+      "fetched_at": "2026-12-28 09:04:37"
     }
   ]
 }
