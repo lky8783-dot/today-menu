@@ -2,7 +2,7 @@
   "title": "구로디지털단지 구내식당 메뉴정보",
   "area_name": "구로디지털단지",
   "date_label": "2026년 12월 28일 월요일",
-  "updated_at": "2026-12-28 11:19:43",
+  "updated_at": "2026-12-28 11:36:15",
   "notice": "공개 카카오 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -49,9 +49,9 @@
       "status": "ready",
       "preview_image": "./images/the-eats-food.png",
       "menu": [
-        "더이 2 ㄷ",
+        "더이츠푸느",
         "쌀밥/흑미잡곡밥",
-        "무채콩나물국",
+        "우거지해장국",
         "국내산삼겹살구이&김치찜",
         "깐쇼칠리닭강정",
         "문어발비엔나구이",
@@ -59,7 +59,7 @@
         "들깨무나물",
         "유채나물",
         "그린샐러드&드레싱 %",
-        "제철과일 이"
+        "제철과일 Y"
       ],
       "message": ""
     },
@@ -212,70 +212,70 @@
       "items": 12,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-28 11:19:12"
+      "source_fetched_at": "2026-12-28 11:35:39"
     },
     {
       "name": "자연푸드 구내식당",
       "items": 0,
       "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2026-12-28 11:19:14"
+      "source_fetched_at": "2026-12-28 11:35:41"
     },
     {
       "name": "더이츠푸드",
       "items": 11,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-28 11:19:17"
+      "source_fetched_at": "2026-12-28 11:35:44"
     },
     {
       "name": "벽산더이룸",
       "items": 14,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-28 11:19:19"
+      "source_fetched_at": "2026-12-28 11:35:46"
     },
     {
       "name": "윤쉐프 코오롱",
       "items": 10,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-28 11:19:21"
+      "source_fetched_at": "2026-12-28 11:35:48"
     },
     {
       "name": "행복한 한식뷔페",
       "items": 0,
       "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2026-12-28 11:19:24"
+      "source_fetched_at": "2026-12-28 11:35:51"
     },
     {
       "name": "배부른하루",
       "items": 14,
       "updated": true,
       "today_marker": false,
-      "source_fetched_at": "2026-12-28 11:19:26"
+      "source_fetched_at": "2026-12-28 11:35:53"
     },
     {
       "name": "우림 더이룸푸드",
       "items": 5,
       "updated": true,
       "today_marker": false,
-      "source_fetched_at": "2026-12-28 11:19:30"
+      "source_fetched_at": "2026-12-28 11:35:58"
     },
     {
       "name": "런치테이블",
       "items": 10,
       "updated": true,
       "today_marker": true,
-      "source_fetched_at": "2026-12-28 11:19:32"
+      "source_fetched_at": "2026-12-28 11:36:00"
     },
     {
       "name": "한식부페 이서명가",
       "items": 6,
       "updated": true,
       "today_marker": false,
-      "source_fetched_at": "2026-12-28 11:19:34"
+      "source_fetched_at": "2026-12-28 11:36:02"
     }
   ]
 }
