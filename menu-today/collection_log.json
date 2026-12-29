@@ -19,15 +19,6 @@
       "fetched_at": "2026-12-29 21:10:13"
     },
     {
-      "name": "밥(온) 구내식당",
-      "page_url": "https://pf.kakao.com/_mYxfen",
-      "detail_url": "https://pf.kakao.com/_mYxfen",
-      "image_url": "https://k.kakaocdn.net/dn/bvS7Vx/btrt0LOO9QD/wcXGkLgujOk1TYKiSCWqHK/img.jpg",
-      "output": "menu-today/images/babon.png",
-      "status": "updated",
-      "fetched_at": "2026-12-29 21:10:14"
-    },
-    {
       "name": "구내식당라온푸드",
       "page_url": "https://pf.kakao.com/_Rxkrxfn",
       "detail_url": "https://pf.kakao.com/_Rxkrxfn",
@@ -124,6 +115,76 @@
       "status": "skipped",
       "reason": "404 Client Error: Not Found for url: https://k.kakaocdn.net/dn/5eEUN/dJMcahG508x/vHvnbFxnSPj2NDwmtJYVK1/img.jpg",
       "kept_existing_image": false
+    },
+    {
+      "name": "밥(온) 구내식당",
+      "page_url": "https://pf.kakao.com/_BdxcvX",
+      "output": "menu-today/images/babon.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "그래도 집밥",
+      "page_url": "https://pf.kakao.com/_xgxlXKG",
+      "output": "menu-today/images/jibbap.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:32:59",
+      "image_url": "https://k.kakaocdn.net/dn/buOHl4/dJMcaa2gWzc/Y1PmsDXbWpcOhiivCswRQ1/img_xl.jpg"
+    },
+    {
+      "name": "그린푸드 가산",
+      "page_url": "https://pf.kakao.com/_MnwHxj",
+      "output": "menu-today/images/greenfood.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:32:59",
+      "image_url": "https://k.kakaocdn.net/dn/ckoYYE/dJMcaaOSrOa/CMt8OtUc0znXHAccInkDB0/img_m.jpg"
+    },
+    {
+      "name": "미가푸드빌 STX",
+      "page_url": "https://pf.kakao.com/_DWnxlxj",
+      "output": "menu-today/images/miga-stx.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "바른식탁",
+      "page_url": "https://pf.kakao.com/_bXxkxhb",
+      "output": "menu-today/images/bareun.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:32:59",
+      "image_url": "https://k.kakaocdn.net/dn/jbPmM/dJMcajreXqJ/Zp7sxIpnhkdB5IdBRO6UE1/img_m.jpg"
+    },
+    {
+      "name": "쉐프의 런치타임",
+      "page_url": "https://pf.kakao.com/_VRhxon",
+      "output": "menu-today/images/chef-lunchtime.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:32:59",
+      "image_url": "https://k.kakaocdn.net/dn/ML34s/dJMcadLpquy/1dnoV3kyQ4P86U9OgYyil1/img_xl.jpg"
+    },
+    {
+      "name": "씽씽푸드",
+      "page_url": "https://pf.kakao.com/_gdqxdn",
+      "output": "menu-today/images/ssingssing.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:32:59",
+      "image_url": "https://k.kakaocdn.net/dn/bnL0M3/dJMcaie9z8z/IdCTNlX3MZDZ1LXwo1jEx0/img_m.jpg"
+    },
+    {
+      "name": "얌얌 한식뷔페",
+      "page_url": "https://pf.kakao.com/_Hbden",
+      "output": "menu-today/images/yamyam.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:32:59",
+      "image_url": "https://k.kakaocdn.net/dn/bgUQbn/dJMcadkxhJp/wsUjxXHv8TGnkwkOgvJFY0/img_xl.jpg"
+    },
+    {
+      "name": "쿠킹스토리",
+      "page_url": "https://pf.kakao.com/_xnBzGn",
+      "output": "menu-today/images/cooking-story.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:32:59",
+      "image_url": "https://k.kakaocdn.net/dn/beaXxf/dJMcah1mdBd/VXF5Un0kKSmkiIb0y6p7i1/img_xl.jpg"
     }
   ]
 }

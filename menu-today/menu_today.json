@@ -1,7 +1,7 @@
 {
   "title": "가산디지털단지 구내식당 메뉴정보",
   "date_label": "2026년 12월 29일 화요일",
-  "updated_at": "2026-12-29 21:15:32",
+  "updated_at": "2026-12-29 21:33:38",
   "notice": "공개 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -214,20 +214,188 @@
       "message": "오늘 메뉴 미수집 상태입니다."
     },
     {
+      "name": "쉐프의 런치타임",
+      "building": "백상스타타워1차",
+      "address": "서울 금천구 디지털로9길 65 백상스타타워1차 지하1층",
+      "status": "ready",
+      "menu": [
+        "소고기육개장",
+        "잡곡밥/쌀밥",
+        "목살김치두루치기",
+        "김말이&양파링",
+        "떡볶이",
+        "해물파전",
+        "도토리묵&양념장",
+        "양배추샐러드",
+        "알타리김치"
+      ],
+      "message": "",
+      "map_query": "쉐프의 런치타임 백상스타타워1차",
+      "preview_image": "./images/chef-lunchtime.png",
+      "menu_recorded_at": "2026-12-29 21:32:59",
+      "menu_recorded_source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "그래도 집밥",
+      "menu": [
+        "계란팟국",
+        "서진이네닭갈비&비빔만",
+        "야채튀김",
+        "모듬묵김치무침",
+        "간장잎지",
+        "국내산배추김치",
+        "샐러드,과일,음료"
+      ],
+      "building": "이앤씨드림타워7차",
+      "address": "서울 금천구 디지털로9길 46 이앤씨드림타워7차 지하1층",
+      "map_query": "그래도 집밥 이앤씨드림타워7차",
+      "status": "ready",
+      "preview_image": "./images/jibbap.png",
+      "message": "",
+      "menu_recorded_at": "2026-12-29 21:32:59",
+      "menu_recorded_source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "그린푸드 가산",
+      "menu": [
+        "잡곡밥/백미밥",
+        "팽이버섯미소장국",
+        "함바그동/계란후라이",
+        "토마토해장파스타",
+        "허니뻐터감자튀김",
+        "숙주나물부추무침",
+        "메추리알샐러드",
+        "단무지무침",
+        "그린샐러드*블루베리드레싱",
+        "셀프한강라면볶음고추징",
+        "배추김치탄산음료/누룽지"
+      ],
+      "building": "대륭테크노타운8차",
+      "address": "서울 금천구 가마산로 96 대륭테크노타운8차 지하1층",
+      "map_query": "그린푸드 가산 대륭테크노타운8차",
+      "status": "ready",
+      "preview_image": "./images/greenfood.png",
+      "message": "",
+      "menu_recorded_at": "2026-12-29 21:32:59",
+      "menu_recorded_source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "미가푸드빌 STX",
+      "menu": [],
+      "building": "STX V-TOWER",
+      "address": "서울 금천구 가산디지털1로 128 STX V-TOWER 지하1층",
+      "map_query": "미가푸드빌 STX STX V-TOWER",
+      "status": "ready",
+      "preview_image": "./images/miga-stx.png",
+      "message": "오늘 메뉴 미수집 상태입니다."
+    },
+    {
+      "name": "바른식탁",
+      "menu": [
+        "혼합잡곡밥/백미밥",
+        "소고기우거지장터국",
+        "숯불매콤돼지구이",
+        "생선까스*콘마요",
+        "농당핫도그만두떡볶",
+        "쿠앤크크림빵",
+        "새콤무생채",
+        "포기김치",
+        "그린샐러드&드레싱",
+        "셀프한강라면*셀프토스트",
+        "쌈채소*풋고추*쌈장",
+        "누룽지*탄산음료*매실차"
+      ],
+      "building": "BYC하이시티",
+      "address": "서울 금천구 가산디지털1로 131 BYC하이시티 지하1층",
+      "map_query": "바른식탁 BYC하이시티",
+      "status": "ready",
+      "preview_image": "./images/bareun.png",
+      "message": "",
+      "menu_recorded_at": "2026-12-29 21:32:59",
+      "menu_recorded_source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "씽씽푸드",
+      "menu": [
+        "지리산흑돼지매콤제육",
+        "계란말이/케찹",
+        "오징어해물까스/타르소스",
+        "돌자반김볶음",
+        "브로콜리/초장",
+        "우거지된장국",
+        "양배추/옥수수콘.건포도",
+        "상추.고추/젓갈류",
+        "즉석라면코너",
+        "음료/매실차.야쿠르트"
+      ],
+      "building": "대륭테크노타운22차",
+      "address": "서울 금천구 가산디지털1로 146 대륭테크노타운22차 1층",
+      "map_query": "씽씽푸드 대륭테크노타운22차",
+      "status": "ready",
+      "preview_image": "./images/ssingssing.png",
+      "message": "",
+      "menu_recorded_at": "2026-12-29 21:32:59",
+      "menu_recorded_source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "얌얌 한식뷔페",
+      "menu": [
+        "순살닭데리야끼볶음",
+        "등심돈까스",
+        "두부조림",
+        "동부묵김가루무침",
+        "브로콜리&초장",
+        "꽈리멸치볶음",
+        "배추김치",
+        "소고기뭇국",
+        "코울슬로",
+        "나물초무침",
+        "된장깻잎지",
+        "샐러드",
+        "토스트",
+        "한강라면",
+        "탄산음료"
+      ],
+      "building": "가산아스크타워",
+      "address": "서울 금천구 디지털로10길 37 가산아스크타워 2층",
+      "map_query": "얌얌 한식뷔페 가산아스크타워",
+      "status": "ready",
+      "preview_image": "./images/yamyam.png",
+      "message": "",
+      "menu_recorded_at": "2026-12-29 21:32:59",
+      "menu_recorded_source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "쿠킹스토리",
+      "menu": [
+        "사골떡국",
+        "수육-보쌈",
+        "수제블랙알리오치킨",
+        "사천식마파두부덮밥",
+        "길거리꼬치어묵",
+        "고구마샐러드",
+        "시금치나물무침",
+        "양념구이김",
+        "배추겉절이",
+        "가쓰오우동",
+        "고구마맛탕",
+        "계란후라이/탄산음료/한강라면"
+      ],
+      "building": "대륭포스트타워5차",
+      "address": "서울 금천구 디지털로9길 68 대륭포스트타워5차 지하1층",
+      "map_query": "쿠킹스토리 대륭포스트타워5차",
+      "status": "ready",
+      "preview_image": "./images/cooking-story.png",
+      "message": "",
+      "menu_recorded_at": "2026-12-29 21:32:59",
+      "menu_recorded_source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
       "name": "돈토",
       "building": "에이스하이엔드타워3차",
       "address": "서울 금천구 가산디지털1로 145",
       "status": "preparing",
       "map_url": "https://map.naver.com/p/directions/-/3zdCnJ,2AIlgj,%EB%8F%88%ED%86%A0,13344767,PLACE_POI/-/walk?c=15.18,0,0,0,dh",
-      "menu": [],
-      "message": "수집예정입니다."
-    },
-    {
-      "name": "쉐프의 런치타임",
-      "building": "백상스타타워1차",
-      "address": "서울 금천구 디지털로9길 65 지하1층",
-      "status": "preparing",
-      "map_url": "https://map.naver.com/p/directions/-/3zdwpt,2AIssW,%ED%98%84%EB%8C%80%ED%85%8C%EB%9D%BC%ED%83%80%EC%9B%8C%20%EA%B0%80%EC%82%B0DK,1276717932,PLACE_POI/-/walk?c=16.71,0,0,0,dh",
       "menu": [],
       "message": "수집예정입니다."
     },
@@ -260,14 +428,6 @@
       "ocr_rejected_items": 2,
       "today_marker": true,
       "source_fetched_at": "2026-12-29 21:10:13"
-    },
-    {
-      "name": "밥(온) 구내식당",
-      "items": 0,
-      "updated": false,
-      "used_existing_fallback": true,
-      "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-29 21:10:14"
     },
     {
       "name": "디폴리스 구내식당",
@@ -354,6 +514,78 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "collection_failed"
+    },
+    {
+      "name": "밥(온) 구내식당",
+      "items": 0,
+      "updated": false,
+      "used_existing_fallback": false,
+      "reason": "today_menu_not_found",
+      "source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "그래도 집밥",
+      "items": 7,
+      "updated": true,
+      "used_existing_fallback": false,
+      "reason": "",
+      "source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "그린푸드 가산",
+      "items": 11,
+      "updated": true,
+      "used_existing_fallback": false,
+      "reason": "",
+      "source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "미가푸드빌 STX",
+      "items": 0,
+      "updated": false,
+      "used_existing_fallback": false,
+      "reason": "today_menu_not_found",
+      "source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "바른식탁",
+      "items": 12,
+      "updated": true,
+      "used_existing_fallback": false,
+      "reason": "",
+      "source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "쉐프의 런치타임",
+      "items": 9,
+      "updated": true,
+      "used_existing_fallback": false,
+      "reason": "",
+      "source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "씽씽푸드",
+      "items": 10,
+      "updated": true,
+      "used_existing_fallback": false,
+      "reason": "",
+      "source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "얌얌 한식뷔페",
+      "items": 15,
+      "updated": true,
+      "used_existing_fallback": false,
+      "reason": "",
+      "source_fetched_at": "2026-12-29 21:32:59"
+    },
+    {
+      "name": "쿠킹스토리",
+      "items": 12,
+      "updated": true,
+      "used_existing_fallback": false,
+      "reason": "",
+      "source_fetched_at": "2026-12-29 21:32:59"
     }
   ]
 }
