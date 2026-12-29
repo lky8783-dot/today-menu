@@ -1,7 +1,7 @@
 {
   "title": "가산디지털단지 구내식당 메뉴정보",
   "date_label": "2026년 12월 29일 화요일",
-  "updated_at": "2026-12-29 11:15:23",
+  "updated_at": "2026-12-29 11:34:58",
   "notice": "공개 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -25,8 +25,8 @@
       ],
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-29 11:11:47",
-      "menu_recorded_source_fetched_at": "2026-12-29 11:11:11"
+      "menu_recorded_at": "2026-12-29 11:31:54",
+      "menu_recorded_source_fetched_at": "2026-12-29 11:31:23"
     },
     {
       "name": "다시 봄",
@@ -49,8 +49,8 @@
       "preview_image": "./images/dasibom.png",
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-29 11:11:47",
-      "menu_recorded_source_fetched_at": "2026-12-29 11:11:14"
+      "menu_recorded_at": "2026-12-29 11:31:54",
+      "menu_recorded_source_fetched_at": "2026-12-29 11:31:25"
     },
     {
       "name": "밥(온) 구내식당",
@@ -76,7 +76,7 @@
         "점 심",
         "털고 밥 / 흰쌀밥",
         "영양 갈비탕 & 당면사리",
-        "제육 고추장 불고기",
+        "제육고추장불고기",
         "구수한 +S / 새콤 글",
         "> 생선까스 & 정양다르다르",
         "미트볼 데리야끼 조림",
@@ -88,8 +88,8 @@
         "계란 어"
       ],
       "message": "",
-      "menu_recorded_at": "2026-12-29 11:11:47",
-      "menu_recorded_source_fetched_at": "2026-12-29 11:11:30",
+      "menu_recorded_at": "2026-12-29 11:31:54",
+      "menu_recorded_source_fetched_at": "2026-12-29 11:31:39",
       "menu_recent_source_today": true
     },
     {
@@ -121,8 +121,8 @@
       ],
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-29 11:11:47",
-      "menu_recorded_source_fetched_at": "2026-12-29 11:11:21"
+      "menu_recorded_at": "2026-12-29 11:31:54",
+      "menu_recorded_source_fetched_at": "2026-12-29 11:31:32"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -157,8 +157,8 @@
       ],
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-29 11:11:47",
-      "menu_recorded_source_fetched_at": "2026-12-29 11:11:27"
+      "menu_recorded_at": "2026-12-29 11:31:54",
+      "menu_recorded_source_fetched_at": "2026-12-29 11:31:36"
     },
     {
       "name": "스타밸리푸드포유",
@@ -179,8 +179,8 @@
       "message": "",
       "preview_image": "./images/starvalley-food4u-post.png",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-29 11:11:47",
-      "menu_recorded_source_fetched_at": "2026-12-29 11:11:40"
+      "menu_recorded_at": "2026-12-29 11:31:54",
+      "menu_recorded_source_fetched_at": "2026-12-29 11:31:47"
     },
     {
       "name": "윤스푸드",
@@ -222,8 +222,8 @@
         "[요일)"
       ],
       "message": "",
-      "menu_recorded_at": "2026-12-29 11:11:47",
-      "menu_recorded_source_fetched_at": "2026-12-29 11:11:38"
+      "menu_recorded_at": "2026-12-29 11:31:54",
+      "menu_recorded_source_fetched_at": "2026-12-29 11:31:45"
     },
     {
       "name": "런치투게더",
@@ -273,7 +273,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 3,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 11:11:11"
+      "source_fetched_at": "2026-12-29 11:31:23"
     },
     {
       "name": "다시 봄",
@@ -284,7 +284,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 2,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 11:11:14"
+      "source_fetched_at": "2026-12-29 11:31:25"
     },
     {
       "name": "밥(온) 구내식당",
@@ -292,7 +292,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-29 11:11:16"
+      "source_fetched_at": "2026-12-29 11:31:28"
     },
     {
       "name": "디폴리스 구내식당",
@@ -303,7 +303,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 5,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 11:11:30"
+      "source_fetched_at": "2026-12-29 11:31:39"
     },
     {
       "name": "구내식당라온푸드",
@@ -311,7 +311,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "stale_menu_date",
-      "source_fetched_at": "2026-12-29 11:11:18"
+      "source_fetched_at": "2026-12-29 11:31:29"
     },
     {
       "name": "마이푸드",
@@ -322,7 +322,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 6,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 11:11:21"
+      "source_fetched_at": "2026-12-29 11:31:32"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -330,7 +330,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-29 11:11:24"
+      "source_fetched_at": "2026-12-29 11:31:34"
     },
     {
       "name": "담온(구)푸드스케치",
@@ -341,7 +341,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 3,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 11:11:27"
+      "source_fetched_at": "2026-12-29 11:31:36"
     },
     {
       "name": "스타밸리푸드포유",
@@ -352,7 +352,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 4,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 11:11:40"
+      "source_fetched_at": "2026-12-29 11:31:47"
     },
     {
       "name": "윤스푸드",
@@ -360,7 +360,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-29 11:11:33"
+      "source_fetched_at": "2026-12-29 11:31:41"
     },
     {
       "name": "더소울푸드",
@@ -368,7 +368,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-29 11:11:35"
+      "source_fetched_at": "2026-12-29 11:31:43"
     },
     {
       "name": "쿡플러스",
@@ -379,7 +379,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 4,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 11:11:38"
+      "source_fetched_at": "2026-12-29 11:31:45"
     },
     {
       "name": "런치투게더",
