@@ -1,8 +1,8 @@
 {
   "title": "독산역 지산 구내식당 메뉴정보",
   "area_name": "독산역 지식산업센터",
-  "date_label": "2026년 12월 26일 토요일",
-  "updated_at": "2026-12-26 21:21:01",
+  "date_label": "2026년 12월 29일 화요일",
+  "updated_at": "2026-12-29 21:16:17",
   "notice": "공개 카카오 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -14,7 +14,7 @@
       "status": "ready",
       "preview_image": "./images/the-good-table.png",
       "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "message": "지금은 채널에 식단 이미지가 없습니다. 점심 무렵에 올라오면 자동으로 표시됩니다."
     },
     {
       "name": "더(The)밥플러스",
@@ -25,7 +25,7 @@
       "status": "ready",
       "preview_image": "./images/the-bab-plus.png",
       "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "message": "지금은 채널에 식단 이미지가 없습니다. 점심 무렵에 올라오면 자동으로 표시됩니다."
     },
     {
       "name": "한샘푸드_가산점",
@@ -35,8 +35,18 @@
       "map_query": "에이스하이엔드타워10차 한샘푸드",
       "status": "ready",
       "preview_image": "./images/hansaem-food.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "흰밥/흑미밥",
+        "부대찌개&당면사리",
+        "새싹함박스테이크&소스",
+        "조기구이",
+        "숏로제파스타",
+        "청포묵&양념간장",
+        "세발나물무침",
+        "김치류",
+        "그린샐러드"
+      ],
+      "message": ""
     },
     {
       "name": "더밥심 한식뷔페",
@@ -46,8 +56,18 @@
       "map_query": "에이스태세라타워 더밥심 한식뷔페",
       "status": "ready",
       "preview_image": "./images/the-babsim.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "매콤제육볶음",
+        "생선까스",
+        "옛날소세지전",
+        "중화풍볶음면",
+        "물파래무침",
+        "고추지",
+        "소고기무국",
+        "겉절이김치",
+        "누룽지ㆍ아이스커피ㆍ한강라면"
+      ],
+      "message": ""
     },
     {
       "name": "미가푸드빌 대륭19차",
@@ -58,7 +78,7 @@
       "status": "ready",
       "preview_image": "./images/miga-daeryung19.png",
       "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "message": "지금은 채널에 식단 이미지가 없습니다. 점심 무렵에 올라오면 자동으로 표시됩니다."
     },
     {
       "name": "런치투게더",
@@ -68,8 +88,19 @@
       "map_query": "에이스한솔타워 런치투게더",
       "status": "ready",
       "preview_image": "./images/lunch-together.png",
-      "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "menu": [
+        "잡곡밥&백미밥",
+        "오징어짬뽕&면",
+        "소고기메추리알장조림",
+        "생선까스",
+        "스모크햄계란볶음",
+        "토마토소스미트볼",
+        "건새우마늘쫑볶음",
+        "꼬시래기두부무침",
+        "그린샐러드&드레싱",
+        "포기김치"
+      ],
+      "message": ""
     },
     {
       "name": "미가푸드빌 에이스8차",
@@ -80,44 +111,58 @@
       "status": "ready",
       "preview_image": "./images/miga-ace8.png",
       "menu": [],
-      "message": "오늘 메뉴 이미지를 가져오지 못했습니다."
+      "message": "지금은 채널에 식단 이미지가 없습니다. 점심 무렵에 올라오면 자동으로 표시됩니다."
     }
   ],
   "ocr_log": [
     {
       "name": "더좋은밥상",
+      "items": 0,
       "updated": false,
-      "reason": "image_missing"
+      "today_marker": false,
+      "source_fetched_at": "2026-12-29 21:16:02"
     },
     {
       "name": "더(The)밥플러스",
+      "items": 0,
       "updated": false,
-      "reason": "image_missing"
+      "today_marker": false,
+      "source_fetched_at": "2026-12-29 21:16:04"
     },
     {
       "name": "한샘푸드_가산점",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 9,
+      "updated": true,
+      "today_marker": true,
+      "source_fetched_at": "2026-12-29 21:16:05"
     },
     {
       "name": "더밥심 한식뷔페",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 9,
+      "updated": true,
+      "today_marker": true,
+      "source_fetched_at": "2026-12-29 21:16:08"
     },
     {
       "name": "미가푸드빌 대륭19차",
+      "items": 0,
       "updated": false,
-      "reason": "image_missing"
+      "today_marker": false,
+      "source_fetched_at": "2026-12-29 21:16:09"
     },
     {
       "name": "런치투게더",
-      "updated": false,
-      "reason": "image_missing"
+      "items": 10,
+      "updated": true,
+      "today_marker": true,
+      "source_fetched_at": "2026-12-29 21:16:11"
     },
     {
       "name": "미가푸드빌 에이스8차",
+      "items": 0,
       "updated": false,
-      "reason": "image_missing"
+      "today_marker": false,
+      "source_fetched_at": "2026-12-29 21:16:14"
     }
   ]
 }

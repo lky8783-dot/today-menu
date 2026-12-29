@@ -1,0 +1,60 @@
+{
+  "sources": [
+    {
+      "name": "더좋은밥상",
+      "page_url": "https://pf.kakao.com/_xfWxfCxj",
+      "image_url": "https://k.kakaocdn.net/dn/1IBlU/dJMcah1mozk/4KonxSYC2xp3xneQYCbJ71/img.jpg",
+      "output": "doksan-menu/images/the-good-table.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:16:02"
+    },
+    {
+      "name": "더(The)밥플러스",
+      "page_url": "https://pf.kakao.com/_VPzWn",
+      "image_url": "https://k.kakaocdn.net/dn/FpUK8/dJMb992kMJ5/vaKNxEfLtHBA3DtPCU6SS1/img.jpg",
+      "output": "doksan-menu/images/the-bab-plus.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:16:04"
+    },
+    {
+      "name": "한샘푸드_가산점",
+      "page_url": "https://pf.kakao.com/_WvkmX",
+      "image_url": "https://k.kakaocdn.net/dn/bfIWN2/dJMcafCynd4/8Y1zS6sRHtpkZ5DIKPMxIK/img.jpg",
+      "output": "doksan-menu/images/hansaem-food.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:16:05"
+    },
+    {
+      "name": "더밥심 한식뷔페",
+      "page_url": "https://pf.kakao.com/_mHWxjX",
+      "image_url": "https://k.kakaocdn.net/dn/rq9VB/dJMcac6QncM/ut2KkDF64lO9SKenV6dzc0/img.jpg",
+      "output": "doksan-menu/images/the-babsim.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:16:08"
+    },
+    {
+      "name": "미가푸드빌 대륭19차",
+      "page_url": "https://pf.kakao.com/_yTbHb",
+      "image_url": "https://k.kakaocdn.net/dn/mxhDJ/dJMcai61a8l/mvA9PvnWCdk5Xy0gV4UGq1/img.jpg",
+      "output": "doksan-menu/images/miga-daeryung19.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:16:09"
+    },
+    {
+      "name": "런치투게더",
+      "page_url": "https://pf.kakao.com/_swtYxl",
+      "image_url": "https://k.kakaocdn.net/dn/5eEUN/dJMcahG508x/vHvnbFxnSPj2NDwmtJYVK1/img.jpg",
+      "output": "doksan-menu/images/lunch-together.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:16:11"
+    },
+    {
+      "name": "미가푸드빌 에이스8차",
+      "page_url": "https://pf.kakao.com/_icxfpxj",
+      "image_url": "https://k.kakaocdn.net/dn/h4DPg/dJMcaaBi48M/5M2geaR5fwSU8RKxcvwx90/img.jpg",
+      "output": "doksan-menu/images/miga-ace8.png",
+      "status": "updated",
+      "fetched_at": "2026-12-29 21:16:14"
+    }
+  ]
+}
