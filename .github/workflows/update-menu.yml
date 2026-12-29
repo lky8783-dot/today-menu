@@ -9,6 +9,11 @@ on:
 permissions:
   contents: write
 
+# Run one update at a time so a slower run is not rejected when it pushes.
+concurrency:
+  group: update-menu-board
+  cancel-in-progress: false
+
 env:
   TESSERACT_VERSION: '5.5.0'
   PYTESSERACT_VERSION: '0.3.13'
@@ -24,6 +29,9 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          # A queued run must start from the latest main, not the commit it was triggered on.
+          ref: main
 
       - name: Set up OCR runtime
         uses: mamba-org/setup-micromamba@v2
