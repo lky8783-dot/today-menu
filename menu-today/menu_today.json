@@ -1,7 +1,7 @@
 {
   "title": "가산디지털단지 구내식당 메뉴정보",
   "date_label": "2026년 12월 29일 화요일",
-  "updated_at": "2026-12-29 10:15:28",
+  "updated_at": "2026-12-29 10:35:39",
   "notice": "공개 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -25,8 +25,8 @@
       ],
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-29 10:11:49",
-      "menu_recorded_source_fetched_at": "2026-12-29 10:11:08"
+      "menu_recorded_at": "2026-12-29 10:32:04",
+      "menu_recorded_source_fetched_at": "2026-12-29 10:31:25"
     },
     {
       "name": "다시 봄",
@@ -49,8 +49,8 @@
       "preview_image": "./images/dasibom.png",
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-29 10:11:49",
-      "menu_recorded_source_fetched_at": "2026-12-29 10:11:11"
+      "menu_recorded_at": "2026-12-29 10:32:04",
+      "menu_recorded_source_fetched_at": "2026-12-29 10:31:27"
     },
     {
       "name": "밥(온) 구내식당",
@@ -76,7 +76,7 @@
         "점 심",
         "털고 밥 / 흰쌀밥",
         "영양 갈비탕 & 당면사리",
-        "제육고추장불고기",
+        "제육 고추장 불고기",
         "구수한 +S / 새콤 글",
         "> 생선까스 & 정양다르다르",
         "미트볼 데리야끼 조림",
@@ -88,8 +88,8 @@
         "계란 어"
       ],
       "message": "",
-      "menu_recorded_at": "2026-12-29 10:11:49",
-      "menu_recorded_source_fetched_at": "2026-12-29 10:11:29",
+      "menu_recorded_at": "2026-12-29 10:32:04",
+      "menu_recorded_source_fetched_at": "2026-12-29 10:31:44",
       "menu_recent_source_today": true
     },
     {
@@ -121,8 +121,8 @@
       ],
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-29 10:11:49",
-      "menu_recorded_source_fetched_at": "2026-12-29 10:11:19"
+      "menu_recorded_at": "2026-12-29 10:32:04",
+      "menu_recorded_source_fetched_at": "2026-12-29 10:31:35"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -157,8 +157,8 @@
       ],
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-29 10:11:49",
-      "menu_recorded_source_fetched_at": "2026-12-29 10:11:25"
+      "menu_recorded_at": "2026-12-29 10:32:04",
+      "menu_recorded_source_fetched_at": "2026-12-29 10:31:41"
     },
     {
       "name": "스타밸리푸드포유",
@@ -179,8 +179,8 @@
       "message": "",
       "preview_image": "./images/starvalley-food4u-post.png",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-29 10:11:49",
-      "menu_recorded_source_fetched_at": "2026-12-29 10:11:41"
+      "menu_recorded_at": "2026-12-29 10:32:04",
+      "menu_recorded_source_fetched_at": "2026-12-29 10:31:56"
     },
     {
       "name": "윤스푸드",
@@ -212,14 +212,18 @@
       "preview_image": "./images/cook-plus.png",
       "map_query": "쿡플러스 대륭포스트타워5차",
       "menu": [
-        "해클완자전으양념장 그 으호보으",
+        "~ 삼겹소금구이",
+        "양념게장무침",
+        "봄동겉절이",
         "그린샐러드 & 드레싱",
-        "맛있는",
-        "요일)"
+        "우거지해장국",
+        "싱싱 쌈채소 / / % 토스트",
+        "마이느",
+        "[요일)"
       ],
       "message": "",
-      "menu_recorded_at": "2026-12-29 10:11:49",
-      "menu_recorded_source_fetched_at": "2026-12-29 10:11:38"
+      "menu_recorded_at": "2026-12-29 10:32:04",
+      "menu_recorded_source_fetched_at": "2026-12-29 10:31:54"
     },
     {
       "name": "런치투게더",
@@ -269,7 +273,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 3,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 10:11:08"
+      "source_fetched_at": "2026-12-29 10:31:25"
     },
     {
       "name": "다시 봄",
@@ -280,7 +284,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 2,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 10:11:11"
+      "source_fetched_at": "2026-12-29 10:31:27"
     },
     {
       "name": "밥(온) 구내식당",
@@ -288,7 +292,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-29 10:11:13"
+      "source_fetched_at": "2026-12-29 10:31:30"
     },
     {
       "name": "디폴리스 구내식당",
@@ -299,7 +303,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 5,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 10:11:29"
+      "source_fetched_at": "2026-12-29 10:31:44"
     },
     {
       "name": "구내식당라온푸드",
@@ -307,7 +311,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "stale_menu_date",
-      "source_fetched_at": "2026-12-29 10:11:15"
+      "source_fetched_at": "2026-12-29 10:31:32"
     },
     {
       "name": "마이푸드",
@@ -318,7 +322,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 6,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 10:11:19"
+      "source_fetched_at": "2026-12-29 10:31:35"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -326,7 +330,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-29 10:11:22"
+      "source_fetched_at": "2026-12-29 10:31:38"
     },
     {
       "name": "담온(구)푸드스케치",
@@ -337,7 +341,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 3,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 10:11:25"
+      "source_fetched_at": "2026-12-29 10:31:41"
     },
     {
       "name": "스타밸리푸드포유",
@@ -348,7 +352,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 4,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 10:11:41"
+      "source_fetched_at": "2026-12-29 10:31:56"
     },
     {
       "name": "윤스푸드",
@@ -356,7 +360,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-29 10:11:33"
+      "source_fetched_at": "2026-12-29 10:31:48"
     },
     {
       "name": "더소울푸드",
@@ -364,18 +368,18 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-29 10:11:35"
+      "source_fetched_at": "2026-12-29 10:31:50"
     },
     {
       "name": "쿡플러스",
-      "items": 4,
+      "items": 8,
       "updated": true,
       "used_existing_fallback": false,
       "fallback_confirmed": false,
       "reason": "partial_ocr",
-      "ocr_rejected_items": 8,
+      "ocr_rejected_items": 4,
       "today_marker": true,
-      "source_fetched_at": "2026-12-29 10:11:38"
+      "source_fetched_at": "2026-12-29 10:31:54"
     },
     {
       "name": "런치투게더",
