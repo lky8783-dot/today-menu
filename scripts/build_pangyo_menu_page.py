@@ -8,6 +8,8 @@ from pathlib import Path
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
+from menu_order import collected_first
+
 ROOT = Path(__file__).resolve().parents[1]
 MENU_DIR = ROOT / "pangyo-menu"
 DATA_PATH = MENU_DIR / "menu_today.json"
@@ -67,7 +69,7 @@ def render_card(item: dict) -> str:
 
 
 def render(data: dict) -> str:
-    restaurants = data.get("restaurants", [])
+    restaurants = collected_first(data.get("restaurants", []))
     names = [item["name"] for item in restaurants]
     buildings = [item.get("building", "") for item in restaurants]
     addresses = [item.get("address", "") for item in restaurants]

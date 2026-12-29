@@ -7,6 +7,8 @@ from pathlib import Path
 from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
+from menu_order import collected_first
+
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / 'menu-today' / 'menu_today.json'
 HTML_PATH = ROOT / 'menu-today' / 'index.html'
@@ -199,6 +201,7 @@ def render_page(data: dict) -> str:
         row['menu_recent_source_today'] = bool(source_fetched_at and source_fetched_at.date() == now)
         row['ocr_reason'] = log.get('reason', '') if log else ''
         restaurants.append(row)
+    restaurants = collected_first(restaurants)
     ready_count = count_by_status(restaurants, 'ready')
     preparing_count = count_by_status(data['restaurants'], 'preparing')
     cards = '\n'.join(render_restaurant_card(item) for item in restaurants)
