@@ -21,15 +21,6 @@ def load_data() -> dict:
     return json.loads(DATA_PATH.read_text(encoding="utf-8-sig"))
 
 
-def source_link_label(item: dict) -> str:
-    label = item.get("source_label")
-    if label:
-        return escape(label)
-    if item.get("source_type", "kakao_channel") == "web_board":
-        return "원본 게시판"
-    return "원본 채널"
-
-
 def render_card(item: dict) -> str:
     name = escape(item["name"])
     building = escape(item.get("building", ""))
@@ -37,12 +28,6 @@ def render_card(item: dict) -> str:
     image = escape(item.get("preview_image", ""))
     image_path = MENU_DIR / item.get("preview_image", "").removeprefix("./")
     map_url = f"https://map.naver.com/p/search/{quote(item.get('map_query') or item['name'])}"
-    channel_url = escape(item.get("channel_url", ""))
-    channel_html = (
-        f'<a class="channel" href="{channel_url}" target="_blank" rel="noopener">{source_link_label(item)}</a>'
-        if channel_url
-        else ""
-    )
     menu = "".join(f"<li>{escape(line)}</li>" for line in item.get("menu", []))
     message = escape(item.get("message", ""))
     message_html = f'<p class="message">{message}</p>' if message else ""
@@ -60,7 +45,6 @@ def render_card(item: dict) -> str:
             <p class="building">{building}</p>
             <p class="address">{address}</p>
           </div>
-          {channel_html}
         </div>
         {image_html}
         {message_html}
@@ -124,9 +108,9 @@ def render(data: dict) -> str:
     .eyebrow{{font-size:13px;font-weight:800;letter-spacing:.05em}}h1{{margin:12px 0 18px;font-size:clamp(28px,4.8vw,46px);line-height:1.2}}.search{{width:100%;height:52px;padding:0 16px;border:1px solid rgba(255,255,255,.28);border-radius:16px;background:rgba(255,255,255,.14);color:#fff;font-size:16px;outline:none}}.search::placeholder{{color:rgba(255,255,255,.75)}}
     .meta{{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:18px 0}}.meta div{{padding:17px 19px;border:1px solid var(--line);border-radius:19px;background:#fff;box-shadow:var(--shadow)}}.meta small{{display:block;color:var(--muted);font-weight:800;margin-bottom:6px}}.meta strong{{font-size:18px}}
     .notice{{margin-bottom:20px;padding:15px 18px;border:1px solid var(--line);border-radius:17px;background:#fff;color:var(--muted);line-height:1.7}}.grid{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
-    .restaurant-card{{padding:22px;border:1px solid var(--line);border-radius:24px;background:var(--surface);box-shadow:var(--shadow)}}.card-head{{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}}h2{{margin:0;font-size:23px}}h2 a{{color:inherit;text-decoration:none}}h2 a:hover{{color:var(--accent)}}.building{{margin:6px 0 2px;color:var(--accent);font-weight:800}}.address{{margin:0;color:var(--muted);font-size:13px;line-height:1.55}}.channel{{flex:none;padding:7px 10px;border-radius:999px;background:var(--soft);color:var(--accent);font-size:12px;font-weight:800;text-decoration:none}}
+    .restaurant-card{{padding:22px;border:1px solid var(--line);border-radius:24px;background:var(--surface);box-shadow:var(--shadow)}}.card-head{{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}}h2{{margin:0;font-size:23px}}h2 a{{color:inherit;text-decoration:none}}h2 a:hover{{color:var(--accent)}}.building{{margin:6px 0 2px;color:var(--accent);font-weight:800}}.address{{margin:0;color:var(--muted);font-size:13px;line-height:1.55}}
     .menu-image{{display:block;width:100%;max-height:500px;margin:16px 0 13px;object-fit:contain;border:1px solid var(--line);border-radius:14px;background:#fff}}.image-pending{{margin:16px 0 13px;padding:45px 16px;text-align:center;border:1px dashed #aac9bf;border-radius:14px;background:var(--soft);color:var(--accent);font-weight:800}}ul{{margin:0;padding-left:20px;line-height:1.8}}.message{{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.65}}.hidden{{display:none}}.seo{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
-    footer{{padding:28px 10px;text-align:center;color:var(--muted);font-size:13px}}@media(max-width:800px){{.grid{{grid-template-columns:1fr}}.meta{{grid-template-columns:1fr}}}}@media(max-width:520px){{.card-head{{display:block}}.channel{{display:inline-block;margin-top:10px}}}}
+    footer{{padding:28px 10px;text-align:center;color:var(--muted);font-size:13px}}@media(max-width:800px){{.grid{{grid-template-columns:1fr}}.meta{{grid-template-columns:1fr}}}}@media(max-width:520px){{.card-head{{display:block}}}}
   </style>
 </head>
 <body>
