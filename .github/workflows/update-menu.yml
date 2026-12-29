@@ -19,6 +19,8 @@ env:
   PYTESSERACT_VERSION: '0.3.13'
   PILLOW_VERSION: '12.1.1'
   REQUESTS_VERSION: '2.32.5'
+  NUMPY_VERSION: '2.4.6'
+  PYPDFIUM2_VERSION: '5.16.1'
 
 jobs:
   update-menu:
@@ -49,6 +51,8 @@ jobs:
             requests==${REQUESTS_VERSION} \
             pillow==${PILLOW_VERSION} \
             pytesseract==${PYTESSERACT_VERSION} \
+            numpy==${NUMPY_VERSION} \
+            pypdfium2==${PYPDFIUM2_VERSION} \
             playwright
 
       - name: Install Playwright browser
@@ -103,8 +107,24 @@ jobs:
       - name: Rebuild Guro menu page
         run: python scripts/build_guro_menu_page.py
 
+      # A problem here must not hold back the Gasan and Guro pages.
+      - name: Update Doksan menu
+        continue-on-error: true
+        run: |
+          python scripts/fetch_doksan_menu_images.py
+          python scripts/update_doksan_menu_from_ocr.py
+          python scripts/build_doksan_menu_page.py
+
+      # A problem here must not hold back the Gasan and Guro pages.
+      - name: Update Pangyo menu
+        continue-on-error: true
+        run: |
+          python scripts/fetch_pangyo_menu_images.py
+          python scripts/update_pangyo_menu_from_ocr.py
+          python scripts/build_pangyo_menu_page.py
+
       - name: Commit updated page
         uses: stefanzweifel/git-auto-commit-action@v5
         with:
           commit_message: 'Update menu board assets'
-          file_pattern: menu-today/index.html menu-today/menu_today.json menu-today/images/*.png menu-today/images/*.jpg menu-today/collection_log.json menu-today/dynamic_menu_hints.json guro-menu/index.html guro-menu/menu_today.json guro-menu/images/*.png guro-menu/collection_log.json
+          file_pattern: menu-today/index.html menu-today/menu_today.json menu-today/images/*.png menu-today/images/*.jpg menu-today/collection_log.json menu-today/dynamic_menu_hints.json guro-menu/index.html guro-menu/menu_today.json guro-menu/images/*.png guro-menu/collection_log.json doksan-menu pangyo-menu
