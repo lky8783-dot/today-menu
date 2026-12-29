@@ -7,7 +7,7 @@
       "image_url": "https://k.kakaocdn.net/dn/qbQY2/dJMcagg7i2O/VHjlmXYDtOLCmlncFnPQsk/img.jpg",
       "output": "menu-today/images/imeal.png",
       "status": "updated",
-      "fetched_at": "2026-12-29 10:31:25"
+      "fetched_at": "2026-12-29 10:46:06"
     },
     {
       "name": "다시 봄",
@@ -16,7 +16,7 @@
       "image_url": "https://k.kakaocdn.net/dn/uM1gR/dJMcaclsa47/KrD838RFLDjUBH8jUkVu91/img.jpg",
       "output": "menu-today/images/dasibom.png",
       "status": "updated",
-      "fetched_at": "2026-12-29 10:31:27"
+      "fetched_at": "2026-12-29 10:46:09"
     },
     {
       "name": "밥(온) 구내식당",
@@ -25,7 +25,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bvS7Vx/btrt0LOO9QD/wcXGkLgujOk1TYKiSCWqHK/img.jpg",
       "output": "menu-today/images/babon.png",
       "status": "updated",
-      "fetched_at": "2026-12-29 10:31:30"
+      "fetched_at": "2026-12-29 10:46:10"
     },
     {
       "name": "구내식당라온푸드",
@@ -34,7 +34,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bG1uhU/dJMcaa2gpwY/6RX5EfoWBneSOYZbJM2dNk/img.jpg",
       "output": "menu-today/images/raonfood.png",
       "status": "updated",
-      "fetched_at": "2026-12-29 10:31:32"
+      "fetched_at": "2026-12-29 10:46:13"
     },
     {
       "name": "마이푸드",
@@ -43,7 +43,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bqjbZ8/dJMcaiF8di3/5vtsoDjsbyOvnH2T2GCoE1/img.jpg",
       "output": "menu-today/images/myfood.png",
       "status": "updated",
-      "fetched_at": "2026-12-29 10:31:35"
+      "fetched_at": "2026-12-29 10:46:17"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -52,7 +52,7 @@
       "image_url": "https://k.kakaocdn.net/dn/dDhTal/dJMcahmZmiD/64E169350jY0DbKCM886GK/img.jpg",
       "output": "menu-today/images/public-gasan.png",
       "status": "updated",
-      "fetched_at": "2026-12-29 10:31:38"
+      "fetched_at": "2026-12-29 10:46:20"
     },
     {
       "name": "담온(구)푸드스케치",
@@ -61,7 +61,7 @@
       "image_url": "https://k.kakaocdn.net/dn/btyFEc/dJMcaiMJOmO/fDs1FLwVTkVFnJBKAVlv51/img.jpg",
       "output": "menu-today/images/thefoodsketch.png",
       "status": "updated",
-      "fetched_at": "2026-12-29 10:31:41"
+      "fetched_at": "2026-12-29 10:46:23"
     },
     {
       "name": "스타밸리푸드포유",
@@ -70,7 +70,7 @@
       "image_url": "https://k.kakaocdn.net/dn/cfwQd5/dJMcad5JqtX/N3oxr1C9dkyEBPE5HTF5nk/img_xl.jpg",
       "output": "menu-today/images/starvalley-food4u-post.png",
       "status": "updated",
-      "fetched_at": "2026-12-29 10:31:56"
+      "fetched_at": "2026-12-29 10:46:38"
     },
     {
       "name": "디폴리스 구내식당",
@@ -79,7 +79,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bdZbdz/dJMcaiF8cDT/zCnDSFtJWwoJyrNnbWGxUk/img.jpg",
       "output": "menu-today/images/dipolis.png",
       "status": "updated",
-      "fetched_at": "2026-12-29 10:31:44"
+      "fetched_at": "2026-12-29 10:46:26"
     },
     {
       "name": "돈토",
@@ -88,7 +88,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bUdBlN/btrPybZ1blc/B1Aevq6s9dGBgGBRGFHqhK/img.jpg",
       "output": "menu-today/images/donto.png",
       "status": "updated",
-      "fetched_at": "2026-12-29 10:31:46"
+      "fetched_at": "2026-12-29 10:46:28"
     },
     {
       "name": "윤스푸드",
@@ -97,7 +97,7 @@
       "image_url": "https://k.kakaocdn.net/dn/TAQph/btrdHl4knix/ckCLOvNCsqclTvCvUuqXYK/img.jpg",
       "output": "menu-today/images/yoons-food.png",
       "status": "updated",
-      "fetched_at": "2026-12-29 10:31:48"
+      "fetched_at": "2026-12-29 10:46:30"
     },
     {
       "name": "더소울푸드",
@@ -106,7 +106,7 @@
       "image_url": "https://k.kakaocdn.net/dn/dVmlDi/dJMcafigFcS/YHFWKDo30bUw2mp8KXKXO1/img.jpg",
       "output": "menu-today/images/thesoul-food.png",
       "status": "updated",
-      "fetched_at": "2026-12-29 10:31:50"
+      "fetched_at": "2026-12-29 10:46:32"
     },
     {
       "name": "쿡플러스",
@@ -115,7 +115,7 @@
       "image_url": "https://k.kakaocdn.net/dn/PLBUe/dJMcagadL6U/09RoBmZkkGVTcGWZrhPOm1/img.jpg",
       "output": "menu-today/images/cook-plus.png",
       "status": "updated",
-      "fetched_at": "2026-12-29 10:31:54"
+      "fetched_at": "2026-12-29 10:46:36"
     },
     {
       "name": "런치투게더",
