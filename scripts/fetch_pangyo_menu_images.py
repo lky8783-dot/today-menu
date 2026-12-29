@@ -1,22 +1,35 @@
+"""판교 구내식당의 주간 식단표를 공개 채널 글과 게시판에서 받습니다.
+
+모든 식당이 요일별 주간표를 올리므로 표 이미지를 그대로 저장하고, PDF 는 이미지로 바꾸면서
+글자 위치를 weekly_text.json 에 함께 남깁니다. 오늘 메뉴를 고르는 일은
+update_pangyo_menu_from_ocr.py 가 합니다. 받지 못한 날에도 기존 표는 지우지 않습니다.
+"""
+
 from __future__ import annotations
 
 import io
 import json
 import os
 import re
+import time
 from datetime import datetime
+from email.utils import parsedate_to_datetime
 from html import unescape
 from pathlib import Path
-from urllib.parse import urljoin
+from urllib.parse import quote, urljoin
 from zoneinfo import ZoneInfo
 
+import pypdfium2
 import requests
 from PIL import Image
+
+import weekly_menu_table
 
 ROOT = Path(__file__).resolve().parents[1]
 MENU_DIR = ROOT / "pangyo-menu"
 DATA_PATH = MENU_DIR / "menu_today.json"
 LOG_PATH = MENU_DIR / "collection_log.json"
+TEXT_PATH = MENU_DIR / "weekly_text.json"
 SEOUL = ZoneInfo("Asia/Seoul")
 HEADERS = {
     "User-Agent": (
@@ -25,116 +38,202 @@ HEADERS = {
         "Chrome/135.0.0.0 Safari/537.36"
     )
 }
+PDF_WIDTH = 1600
+SMILECOOK_RSS = "https://slashpage.com/smilecook/d7916x82rzgv24kpyg3j.rss"
+# 판교테크노밸리 게시글 한 건에 세 건물의 식단표가 첨부됩니다. 파일 이름으로 구분합니다.
+TECHNOVALLEY_FILES = {
+    "글로벌R&D센터 구내식당": r"글로벌",
+    "경기창조경제혁신센터 구내식당": r"창조경제",
+    "스타트업캠퍼스 구내식당": r"스타트업",
+}
 
-# 판교 구내식당은 두 종류의 공개 소스를 함께 다룹니다.
-# - kakao_channel: pf.kakao.com 채널 홈의 og:image 를 기존 지역과 동일하게 수집합니다.
-# - web_board: pvv.co.kr(판교세븐벤처밸리 게시판), pangyotechnovalley.org(공공건물 주간메뉴표),
-#   slashpage.com(스마일쿡 식단표) 같은 웹 게시판/페이지 소스입니다.
-#   게시판별 첨부파일(PDF/PNG) 구조가 달라 아직 자동 이미지 수집 대상에서 제외하며,
-#   절대 기존 이미지를 삭제하지 않고 skipped 로 기록만 남깁니다.
-SUPPORTED_SOURCE_TYPES = {"kakao_channel"}
+session = requests.Session()
+session.headers.update(HEADERS)
 
 
-def load_data() -> dict:
-    return json.loads(DATA_PATH.read_text(encoding="utf-8-sig"))
+def get(url: str, **kwargs) -> requests.Response:
+    """일시적인 시간 초과는 한 번 더 시도합니다."""
+    for attempt in range(2):
+        try:
+            response = session.get(url, timeout=30, **kwargs)
+            response.raise_for_status()
+            return response
+        except (requests.ConnectionError, requests.Timeout):
+            if attempt:
+                raise
+            time.sleep(3)
+    raise RuntimeError("unreachable")
 
 
-def extract_meta_image(page_url: str, html: str) -> str | None:
-    patterns = [
-        r'<meta[^>]+property=["\']og:image["\'][^>]+content=["\']([^"\']+)["\']',
-        r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+property=["\']og:image["\']',
+def open_table(content: bytes) -> tuple[Image.Image, list[dict]]:
+    if not content.startswith(b"%PDF"):
+        return Image.open(io.BytesIO(content)).convert("RGB"), []
+    page = pypdfium2.PdfDocument(content)[0]
+    width, height = page.get_size()
+    scale = PDF_WIDTH / width
+    text_page = page.get_textpage()
+    words = []
+    for index in range(text_page.count_rects()):
+        left, bottom, right, top = text_page.get_rect(index)
+        text = " ".join(text_page.get_text_bounded(left, bottom, right, top).split())
+        if text:
+            words.append(
+                {
+                    "text": text,
+                    "x0": round(left * scale),
+                    "y0": round((height - top) * scale),
+                    "x1": round(right * scale),
+                    "y1": round((height - bottom) * scale),
+                }
+            )
+    return page.render(scale=scale).to_pil().convert("RGB"), words
+
+
+def kakao_weekly(restaurant: dict) -> list[dict]:
+    channel = restaurant["channel_url"].rstrip("/").rsplit("/", 1)[-1]
+    posts = get(f"https://pf.kakao.com/rocket-web/web/profiles/{channel}/posts?includePinnedPost=true").json()
+    found = [
+        {
+            "title": post["title"],
+            "url": media.get("xlarge_url") or media["url"],
+            "published": datetime.fromtimestamp(post["published_at"] / 1000, SEOUL),
+        }
+        for post in posts.get("items", [])
+        if "주간메뉴" in (post.get("title") or "").replace(" ", "")
+        for media in post.get("media", [])[:1]
+        if media.get("type") == "image"
     ]
-    for pattern in patterns:
-        match = re.search(pattern, html, flags=re.IGNORECASE)
-        if match:
-            return urljoin(page_url, unescape(match.group(1)))
-    return None
+    for item in found:
+        item["url"] = re.sub(r"img_(?:m|l|xl)\.jpg$", "img.jpg", item["url"])
+    return sorted(found, key=lambda item: item["published"], reverse=True)
 
 
-def normalize_image_url(image_url: str) -> str:
-    return re.sub(r"img_(?:m|l|xl)\.jpg$", "img.jpg", image_url)
+def smilecook(_: dict) -> list[dict]:
+    feed = get(SMILECOOK_RSS).text
+    found = []
+    for item in re.findall(r"<item>(.*?)</item>", feed, flags=re.DOTALL):
+        image = re.search(r'<img src="([^"?]+)', item)
+        published = re.search(r"<pubDate>(.*?)</pubDate>", item)
+        if image and published:
+            found.append(
+                {
+                    "title": "",
+                    "url": image[1] + "?q=90&s=2000x2000&t=inside&f=jpeg",
+                    "published": parsedate_to_datetime(published[1]).astimezone(SEOUL),
+                }
+            )
+    return found
 
 
-def download_image(image_url: str, output_path: Path) -> None:
-    response = requests.get(image_url, headers=HEADERS, timeout=30)
-    response.raise_for_status()
-    image = Image.open(io.BytesIO(response.content)).convert("RGB")
-    width, height = image.size
-    if width == height and width <= 600:
-        raise RuntimeError("channel_default_image")
-    output_path.parent.mkdir(parents=True, exist_ok=True)
-    tmp_path = output_path.with_name(output_path.name + ".tmp")
-    try:
-        image.save(tmp_path, format="PNG")
-        os.replace(tmp_path, output_path)
-    finally:
-        if tmp_path.exists():
-            tmp_path.unlink()
+def seven_venture(restaurant: dict) -> list[dict]:
+    page_url = restaurant["channel_url"]
+    response = get(page_url)
+    html = response.content.decode("cp949", "replace")
+    found = []
+    for href in re.findall(r"href='(download\.php\?[^']*bbs_menu01[^']*)'", html):
+        base, _, filename = unescape(href).partition("filename=")
+        if filename.lower().endswith((".pdf", ".png", ".jpg", ".jpeg")):
+            url = urljoin(page_url, base) + "filename=" + quote(filename.encode("cp949"))
+            found.append({"title": filename, "url": url, "published": None})
+    return found
+
+
+def technovalley(restaurant: dict) -> list[dict]:
+    html = get(restaurant["channel_url"]).text
+    pattern = TECHNOVALLEY_FILES[restaurant["name"]]
+    found = []
+    for href, title in re.findall(r'<a href="([^"]*board/read[^"]*)"[^>]*title="([^"]*)"', html):
+        if "주간메뉴" not in title.replace(" ", ""):
+            continue
+        read_url = unescape(href)
+        # 첨부 파일은 게시글을 먼저 연 접속에서만 받을 수 있습니다.
+        page = get(read_url).text
+        for link, name in re.findall(r'<a href="([^"]*BASIC_ATTACH[^"]*)"[^>]*title="([^"]*)"', page):
+            if re.search(pattern, name):
+                found.append({"title": name, "url": unescape(link), "referer": read_url, "published": None})
+        break
+    return found
+
+
+COLLECTORS = {
+    "pf.kakao.com": kakao_weekly,
+    "slashpage.com": smilecook,
+    "pvv.co.kr": seven_venture,
+    "pangyotechnovalley.org": technovalley,
+}
+
+
+def collector_for(url: str):
+    for host, collector in COLLECTORS.items():
+        if host in url:
+            return collector
+    raise RuntimeError("unknown_source")
+
+
+def fetch_table(restaurant: dict, output: Path) -> tuple[dict, list[dict]]:
+    candidates = collector_for(restaurant["channel_url"])(restaurant)
+    if not candidates:
+        raise RuntimeError("weekly_menu_post_not_found")
+    # 식단표가 아닌 공지 사진이 섞일 수 있어 표가 보이는 첫 번째 글을 씁니다.
+    for item in candidates[:3]:
+        headers = {"Referer": item["referer"]} if item.get("referer") else {}
+        image, words = open_table(get(item["url"], headers=headers).content)
+        grid = weekly_menu_table.find_grid(image)
+        if grid is None:
+            continue
+        if image.height > image.width:
+            # 종이를 찍은 사진은 표 둘레만 남깁니다.
+            margin = (grid.bottom - grid.top) // 8
+            image = image.crop(
+                (
+                    0,
+                    max(round((grid.top - margin) / grid.scale), 0),
+                    image.width,
+                    min(round((grid.bottom + margin) / grid.scale), image.height),
+                )
+            )
+        output.parent.mkdir(parents=True, exist_ok=True)
+        tmp_path = output.with_name(output.name + ".tmp")
+        try:
+            image.save(tmp_path, format="PNG", optimize=True)
+            os.replace(tmp_path, output)
+        finally:
+            if tmp_path.exists():
+                tmp_path.unlink()
+        return item, words
+    raise RuntimeError("weekly_table_not_found")
 
 
 def main() -> None:
-    data = load_data()
+    data = json.loads(DATA_PATH.read_text(encoding="utf-8-sig"))
+    texts = json.loads(TEXT_PATH.read_text(encoding="utf-8")) if TEXT_PATH.exists() else {}
     results: list[dict] = []
 
     for restaurant in data.get("restaurants", []):
-        page_url = restaurant.get("channel_url", "")
-        source_type = restaurant.get("source_type", "kakao_channel")
-        output = MENU_DIR / restaurant.get("preview_image", "").removeprefix("./")
-
-        if source_type not in SUPPORTED_SOURCE_TYPES:
-            # 웹 게시판 소스는 자동 이미지 수집을 건너뜁니다. 기존에 받아 둔
-            # 이미지가 있으면 그대로 보존합니다.
-            results.append(
-                {
-                    "name": restaurant.get("name", ""),
-                    "page_url": page_url,
-                    "source_type": source_type,
-                    "output": str(output.relative_to(ROOT)).replace("\\", "/"),
-                    "status": "skipped",
-                    "reason": f"web_board_source_not_auto_collected ({source_type})",
-                    "kept_existing_image": output.exists(),
-                }
-            )
-            continue
-
+        name = restaurant["name"]
+        output = MENU_DIR / restaurant["preview_image"].removeprefix("./")
+        entry = {
+            "name": name,
+            "page_url": restaurant.get("channel_url", ""),
+            "source_type": restaurant.get("source_type", "kakao_channel"),
+            "output": str(output.relative_to(ROOT)).replace("\\", "/"),
+        }
         try:
-            response = requests.get(page_url, headers=HEADERS, timeout=30)
-            response.raise_for_status()
-            image_url = extract_meta_image(page_url, response.text)
-            if not image_url:
-                raise RuntimeError("menu_image_not_found")
-            image_url = normalize_image_url(image_url)
-            download_image(image_url, output)
-            results.append(
-                {
-                    "name": restaurant["name"],
-                    "page_url": page_url,
-                    "source_type": source_type,
-                    "image_url": image_url,
-                    "output": str(output.relative_to(ROOT)).replace("\\", "/"),
-                    "status": "updated",
-                    "fetched_at": datetime.now(SEOUL).strftime("%Y-%m-%d %H:%M:%S"),
-                }
-            )
+            item, words = fetch_table(restaurant, output)
+            texts[name] = {"title": item["title"], "words": words}
+            entry |= {
+                "image_url": item["url"],
+                "status": "updated",
+                "fetched_at": datetime.now(SEOUL).strftime("%Y-%m-%d %H:%M:%S"),
+            }
         except Exception as exc:
-            # Never delete a previously collected image when a fetch fails:
-            # pf.kakao.com can time out from GitHub Actions, and removing the
-            # image in that case destroys the last valid menu snapshot.
-            results.append(
-                {
-                    "name": restaurant.get("name", ""),
-                    "page_url": page_url,
-                    "source_type": source_type,
-                    "output": str(output.relative_to(ROOT)).replace("\\", "/"),
-                    "status": "skipped",
-                    "reason": str(exc),
-                    "kept_existing_image": output.exists(),
-                }
-            )
+            # 받지 못해도 기존 표를 남깁니다. 같은 주라면 그 표로 오늘 메뉴를 보여 줄 수 있습니다.
+            entry |= {"status": "skipped", "reason": str(exc), "kept_existing_image": output.exists()}
+        results.append(entry)
 
+    TEXT_PATH.write_text(json.dumps(texts, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     LOG_PATH.write_text(
-        json.dumps({"sources": results}, ensure_ascii=False, indent=2) + "\n",
-        encoding="utf-8",
+        json.dumps({"sources": results}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
     )
     print(json.dumps({"results": results}, ensure_ascii=False))
 

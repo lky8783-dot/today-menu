@@ -139,7 +139,7 @@ def render(data: dict) -> str:
     <div><small>최종 갱신</small><strong>{escape(data["updated_at"])}</strong></div>
     <div><small>등록 식당</small><strong>{len(restaurants)}개</strong></div>
   </section>
-  <div class="notice">공개 카카오 채널과 공개 식단표 게시판을 기준으로 정리한 판교테크노밸리 구내식당 메뉴 모음입니다. 게시판형 소스(주간 식단표)는 원본 게시판에서 최신 메뉴를 확인해 주세요. 텍스트에 오타가 있을 수 있으니 식단 이미지를 함께 확인해 주세요.</div>
+  <div class="notice">공개 카카오 채널과 공개 식단표 게시판을 기준으로 정리한 판교테크노밸리 구내식당 메뉴 모음입니다. 주간 식단표에서 오늘 점심만 골라 보여 줍니다. 텍스트에 오타가 있을 수 있으니 식단 이미지를 함께 확인해 주세요.</div>
   <section class="grid" id="restaurant-grid">{cards}
   </section>
   <section class="seo" aria-label="검색 정보">{escape(hidden_text)}</section>

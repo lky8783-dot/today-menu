@@ -7,12 +7,15 @@ from pathlib import Path
 from zoneinfo import ZoneInfo
 
 import pytesseract
-from PIL import Image, ImageFilter, ImageOps
+from PIL import Image
+
+import weekly_menu_table
 
 ROOT = Path(__file__).resolve().parents[1]
 MENU_DIR = ROOT / "pangyo-menu"
 DATA_PATH = MENU_DIR / "menu_today.json"
 LOG_PATH = MENU_DIR / "collection_log.json"
+TEXT_PATH = MENU_DIR / "weekly_text.json"
 OVERRIDES_PATH = MENU_DIR / "manual_menu_overrides.json"
 SEOUL = ZoneInfo("Asia/Seoul")
 WEEKDAYS = ["월요일", "화요일", "수요일", "목요일", "금요일", "토요일", "일요일"]
@@ -33,6 +36,43 @@ REPLACEMENTS = {
     "관장고주지": "간장고추지",
     "탄산올료": "탄산음료",
     "미슷가루": "미숫가루",
+    "숭등": "숭늉",
+    "숙늄": "숭늉",
+    "옥미밥": "흑미밥",
+    "폭미밥": "흑미밥",
+    "야재": "야채",
+    "북을": "볶음",
+    "전사채": "천사채",
+    "떡북이": "떡볶이",
+    "생션": "생선",
+    "너켓": "너겟",
+    "얄새우": "알새우",
+    "봇국": "뭇국",
+}
+PATTERNS = [
+    (r"(?:북|복|부|볶)[음읍]$", "볶음"),
+    (r"조립$", "조림"),
+    (r"(?:풀|즐)기", "줄기"),
+    (r"(?:쓸|셀|쌜)러드", "샐러드"),
+    (r"[각짝팍곽]두기", "깍두기"),
+    (r"혀미[밤밥]", "현미밥"),
+    (r"보리밤", "보리밥"),
+    (r"열갈이", "얼갈이"),
+    (r"케[잠참잡]$", "케찹"),
+    (r"(?<=[가-힣])(?:6:|8:|8;)\s*(?=[가-힣])", "&"),
+    (r"^전과류", "건과류"),
+    (r"[탱랑]공채", "탕평채"),
+    (r"같릭", "갈릭"),
+]
+CLOSED_WORDS = ("운영없음", "미운영", "단축운영", "코너운영", "CLOSE", "휴무")
+HOLIDAY_WORDS = ("새해", "기원", "신정", "성탄", "명절", "추석", "설날", "연휴", "휴무")
+MESSAGES = {
+    "no_menu_today": "이번 주 식단표에 오늘 점심 메뉴가 없습니다. 휴무일 수 있으니 식단 이미지를 확인해 주세요.",
+    "not_this_week": "이번 주 식단표가 아직 올라오지 않았습니다. 위 이미지는 다른 주의 식단표입니다.",
+    "not_listed": "식단표에 오늘 날짜가 없습니다.",
+    "no_table": "식단표를 읽지 못했습니다. 식단 이미지를 확인해 주세요.",
+    "date_unreadable": "식단표의 날짜를 읽지 못했습니다. 식단 이미지를 확인해 주세요.",
+    "image_missing": "식단표 이미지를 아직 가져오지 못했습니다.",
 }
 
 
@@ -58,6 +98,8 @@ def clean_line(value: str) -> str:
     value = re.sub(r"\s+[A-Z]{2,4}$", "", value)
     for source, target in REPLACEMENTS.items():
         value = value.replace(source, target)
+    for pattern, target in PATTERNS:
+        value = re.sub(pattern, target, value)
     return value
 
 
@@ -77,46 +119,32 @@ def is_menu_line(value: str, excluded_terms: list[str]) -> bool:
     return bool(re.search(r"[가-힣]", value))
 
 
-def ocr_lines(image_path: Path, excluded_terms: list[str]) -> tuple[list[str], str]:
-    image = Image.open(image_path).convert("RGB")
-    width, height = image.size
-    if width < 1400:
-        ratio = 1400 / width
-        image = image.resize((1400, int(height * ratio)))
-    gray = ImageOps.grayscale(image)
-    gray = ImageOps.autocontrast(gray).filter(ImageFilter.SHARPEN)
-    text = pytesseract.image_to_string(gray, lang="kor+eng", config="--psm 6")
+def menu_lines(raw_lines: list[str], excluded_terms: list[str]) -> list[str]:
+    # 쉬는 날 칸에는 메뉴 대신 인사말이나 휴무 안내가 들어갑니다.
+    if len(raw_lines) < 8 and any(word in "".join(raw_lines) for word in HOLIDAY_WORDS):
+        return []
     lines: list[str] = []
-    seen: set[str] = set()
-    for raw in text.splitlines():
+    for raw in raw_lines:
         line = clean_line(raw)
-        if is_menu_line(line, excluded_terms) and line not in seen:
-            seen.add(line)
+        if any(word in line.replace(" ", "") for word in CLOSED_WORDS):
+            continue
+        # 휴무 그림에서 읽힌 조각 글자를 거릅니다.
+        if len(re.findall(r"[가-힣]", line)) < max(2, len(line.replace(" ", "")) * 0.5):
+            continue
+        if is_menu_line(line, excluded_terms) and line not in lines:
             lines.append(line)
-    return lines[:18], text
-
-
-def has_today_marker(text: str, now: datetime) -> bool:
-    compact = re.sub(r"\s+", "", text)
-    markers = [
-        f"{now.month}월{now.day}일",
-        f"{now.month}/{now.day}",
-        WEEKDAYS[now.weekday()],
-    ]
-    return any(marker.replace(" ", "") in compact for marker in markers)
+    return lines[:30]
 
 
 def main() -> None:
     pytesseract.pytesseract.tesseract_cmd = find_tesseract()
     data = read_json(DATA_PATH)
     collection = (
-        {
-            entry.get("name", ""): entry
-            for entry in read_json(LOG_PATH).get("sources", [])
-        }
+        {entry.get("name", ""): entry for entry in read_json(LOG_PATH).get("sources", [])}
         if LOG_PATH.exists()
         else {}
     )
+    texts = read_json(TEXT_PATH) if TEXT_PATH.exists() else {}
     overrides = read_json(OVERRIDES_PATH) if OVERRIDES_PATH.exists() else {}
     now = datetime.now(SEOUL)
     logs: list[dict] = []
@@ -124,90 +152,32 @@ def main() -> None:
     data["date_label"] = f"{now.year}년 {now.month}월 {now.day}일 {WEEKDAYS[now.weekday()]}"
     for restaurant in data.get("restaurants", []):
         name = restaurant["name"]
-        source_type = restaurant.get("source_type", "kakao_channel")
         image_path = MENU_DIR / restaurant.get("preview_image", "").removeprefix("./")
-        source = collection.get(name, {})
-        existing_menu = list(restaurant.get("menu", []))
-
-        if source_type != "kakao_channel":
-            # 웹 게시판(주간 식단표 PDF/PNG, 슬래시페이지 등) 소스는 아직 자동 OCR
-            # 대상이 아닙니다. 기존 메뉴가 있으면 절대 지우지 않고 그대로 보존합니다.
-            if existing_menu:
-                restaurant["message"] = "오늘 메뉴를 새로 가져오지 못해 이전 기준 메뉴를 표시합니다."
-                logs.append(
-                    {
-                        "name": name,
-                        "items": len(existing_menu),
-                        "updated": False,
-                        "used_existing_fallback": True,
-                        "reason": f"web_board_source_not_auto_collected ({source_type})",
-                        "source_fetched_at": source.get("fetched_at", ""),
-                    }
-                )
-            else:
-                logs.append(
-                    {
-                        "name": name,
-                        "updated": False,
-                        "reason": f"web_board_source_not_auto_collected ({source_type})",
-                        "source_fetched_at": source.get("fetched_at", ""),
-                    }
-                )
-            continue
-
-        image_missing = not image_path.exists()
-        collection_failed = source.get("status") != "updated"
-        if image_missing or collection_failed:
-            if existing_menu:
-                # Keep the last valid menu when the image fetch failed; clearing
-                # it would erase the best available snapshot.
-                reason = "collection_failed_preserved_existing" if collection_failed else "image_missing_preserved_existing"
-                restaurant["message"] = "오늘 메뉴를 새로 가져오지 못해 이전 기준 메뉴를 표시합니다."
-                logs.append(
-                    {
-                        "name": name,
-                        "items": len(existing_menu),
-                        "updated": False,
-                        "used_existing_fallback": True,
-                        "reason": reason,
-                        "source_fetched_at": source.get("fetched_at", ""),
-                    }
-                )
-            else:
-                restaurant["menu"] = []
-                restaurant["message"] = "오늘 메뉴 이미지를 가져오지 못했습니다."
-                logs.append(
-                    {
-                        "name": name,
-                        "updated": False,
-                        "reason": "image_missing" if image_missing else "collection_failed",
-                    }
-                )
-            continue
-
-        lines, raw_text = ocr_lines(
-            image_path,
-            [name, restaurant.get("building", "")],
-        )
-        today_marker = has_today_marker(raw_text, now)
+        table = texts.get(name, {})
+        result: dict = {"state": "image_missing", "lines": []}
+        if image_path.exists():
+            result = weekly_menu_table.read_today(
+                Image.open(image_path), now.date(), table.get("words"), table.get("title", "")
+            )
+        lines = menu_lines(result["lines"], [name, restaurant.get("building", "")])
         manual = overrides.get(now.strftime("%Y-%m-%d"), {}).get(name)
         if manual:
-            lines = manual.get("menu", lines)
-            today_marker = True
+            lines, result["state"] = manual.get("menu", lines), "ok"
 
-        if len(lines) >= 4:
-            restaurant["menu"] = lines
-            restaurant["message"] = "" if today_marker else "최신 공개 식단 이미지의 텍스트입니다. 날짜는 원본 이미지를 확인해 주세요."
-        else:
-            restaurant["menu"] = []
-            restaurant["message"] = "공개 채널에서 최신 메뉴 이미지 제공 방식을 확인 중입니다."
+        state = result["state"]
+        if state == "ok" and len(lines) < 3:
+            state = "no_menu_today"
+        # 표의 날짜가 오늘과 맞을 때만 메뉴를 보여 줍니다. 지난 메뉴를 오늘 것으로 남기지 않습니다.
+        restaurant["menu"] = lines if state == "ok" else []
+        restaurant["message"] = "" if state == "ok" else MESSAGES[state]
         logs.append(
             {
                 "name": name,
-                "items": len(lines) if len(lines) >= 4 else 0,
-                "updated": len(lines) >= 4,
-                "today_marker": today_marker,
-                "source_fetched_at": source.get("fetched_at", ""),
+                "items": len(restaurant["menu"]),
+                "updated": state == "ok",
+                "state": state,
+                "week_start": result.get("monday", ""),
+                "source_fetched_at": collection.get(name, {}).get("fetched_at", ""),
             }
         )
 

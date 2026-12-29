@@ -47,8 +47,11 @@ def normalize_image_url(image_url: str) -> str:
     return re.sub(r"img_(?:m|l|xl)\.jpg$", "img.jpg", image_url)
 
 
-def download_image(image_url: str, output_path: Path) -> None:
+def download_image(image_url: str, output_path: Path, fallback_url: str = "") -> None:
     response = requests.get(image_url, headers=HEADERS, timeout=30)
+    if response.status_code == 404 and fallback_url:
+        # 원본 크기를 주지 않는 채널은 페이지가 알려 준 크기로 받습니다.
+        response = requests.get(fallback_url, headers=HEADERS, timeout=30)
     response.raise_for_status()
     image = Image.open(io.BytesIO(response.content)).convert("RGB")
     width, height = image.size
@@ -77,8 +80,9 @@ def main() -> None:
             image_url = extract_meta_image(page_url, response.text)
             if not image_url:
                 raise RuntimeError("menu_image_not_found")
+            listed_url = image_url
             image_url = normalize_image_url(image_url)
-            download_image(image_url, output)
+            download_image(image_url, output, listed_url)
             results.append(
                 {
                     "name": restaurant["name"],

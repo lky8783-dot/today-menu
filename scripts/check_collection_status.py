@@ -36,6 +36,7 @@ def escape_annotation(value: str) -> str:
 def main() -> int:
     total = 0
     updated = 0
+    core_updated = 0  # 새 지역이 성공해도 가산·구로가 모두 실패하면 알립니다.
     failed = 0
     area_lines: list[str] = []
     rows: list[str] = []
@@ -51,6 +52,7 @@ def main() -> int:
         area_failed = area_total - area_updated
         total += area_total
         updated += area_updated
+        core_updated += 0 if area in OPTIONAL_AREAS else area_updated
         failed += area_failed
         area_lines.append(f"- {area}: 성공 {area_updated} / 실패 {area_failed} (전체 {area_total})")
         if not sources:
@@ -91,9 +93,9 @@ def main() -> int:
         )
         print(f"::warning title=메뉴 수집 실패 {failed}건::{escape_annotation(message)}")
 
-    if total == 0 or updated == 0:
+    if total == 0 or core_updated == 0:
         message = (
-            f"모든 채널({total}곳)에서 오늘 메뉴를 가져오지 못했습니다. "
+            f"가산·구로 채널 전체에서 오늘 메뉴를 가져오지 못했습니다. "
             "pf.kakao.com 연결 상태와 실행 러너의 네트워크를 확인하세요."
         )
         print(f"::error title=메뉴 수집 전체 실패::{escape_annotation(message)}")
