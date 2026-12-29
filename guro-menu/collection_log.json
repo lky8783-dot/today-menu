@@ -3,10 +3,10 @@
     {
       "name": "한신IT타워 구내식당",
       "page_url": "https://pf.kakao.com/_QRALxb",
-      "image_url": "https://k.kakaocdn.net/dn/cpZ7Gn/dJMcajreufX/TuvdCtszjv9DL7KBGkWifk/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/eAAWKY/dJMb9993UN6/jNeeZ6oKwkDZDmwEwxnDh0/img.jpg",
       "output": "guro-menu/images/hanshin-it.png",
       "status": "updated",
-      "fetched_at": "2026-12-28 11:49:17"
+      "fetched_at": "2026-12-29 09:08:07"
     },
     {
       "name": "자연푸드 구내식당",
@@ -14,31 +14,31 @@
       "image_url": "https://k.kakaocdn.net/dn/XNgcf/btqEGa4N6HT/sS22Vmf3bkwhjdkaJ7xHX1/img.jpg",
       "output": "guro-menu/images/nature-food.png",
       "status": "updated",
-      "fetched_at": "2026-12-28 11:49:18"
+      "fetched_at": "2026-12-29 09:08:08"
     },
     {
       "name": "더이츠푸드",
       "page_url": "https://pf.kakao.com/_xeVwxnn",
-      "image_url": "https://k.kakaocdn.net/dn/bLU1Ol/dJMcag2mNoq/eHxTn4i3YCr00SPSC26Rj0/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/b71Z7J/dJMcabmHvLX/VNSeVmX6SIcFUxynFj40kk/img.jpg",
       "output": "guro-menu/images/the-eats-food.png",
       "status": "updated",
-      "fetched_at": "2026-12-28 11:49:20"
+      "fetched_at": "2026-12-29 09:08:10"
     },
     {
       "name": "벽산더이룸",
       "page_url": "https://pf.kakao.com/_xdLzxgG",
-      "image_url": "https://k.kakaocdn.net/dn/bJVKbQ/dJMcabtk0Fq/SkjnToihcvwLe6EYHjVK8K/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/WeJJ9/dJMcahG53k7/kTv3YiwUgWzdlVPskd2cTK/img.jpg",
       "output": "guro-menu/images/byucksan-theirum.png",
       "status": "updated",
-      "fetched_at": "2026-12-28 11:49:22"
+      "fetched_at": "2026-12-29 09:08:12"
     },
     {
       "name": "윤쉐프 코오롱",
       "page_url": "https://pf.kakao.com/_Xxhxkhs",
-      "image_url": "https://k.kakaocdn.net/dn/cInrar/dJMcaiTFYXz/3bektCAfIlsat9KJhAWxdK/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/cjAo0W/dJMcacFZJ4i/fUIlWmnvfOFXizF9On8pd0/img.jpg",
       "output": "guro-menu/images/yoon-chef-kolon.png",
       "status": "updated",
-      "fetched_at": "2026-12-28 11:49:24"
+      "fetched_at": "2026-12-29 09:08:14"
     },
     {
       "name": "행복한 한식뷔페",
@@ -46,15 +46,15 @@
       "image_url": "https://k.kakaocdn.net/dn/YnFPZ/dJMcahw8GDR/a8h87efK0p56DFDiluLY00/img.jpg",
       "output": "guro-menu/images/happy-hansik-buffet.png",
       "status": "updated",
-      "fetched_at": "2026-12-28 11:49:26"
+      "fetched_at": "2026-12-29 09:08:16"
     },
     {
       "name": "배부른하루",
       "page_url": "https://pf.kakao.com/_QJkxaX",
-      "image_url": "https://k.kakaocdn.net/dn/0kHlc/dJMcadra0ww/CkXQL5qNCjcMTKXJf9oOak/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/d3C4uZ/dJMcadEs4F1/Cjrv8KGR3rRNxbACSjHZ6K/img.jpg",
       "output": "guro-menu/images/full-day-buffet.png",
       "status": "updated",
-      "fetched_at": "2026-12-28 11:49:28"
+      "fetched_at": "2026-12-29 09:08:18"
     },
     {
       "name": "우림 더이룸푸드",
@@ -62,23 +62,23 @@
       "image_url": "https://k.kakaocdn.net/dn/I9y8I/dJMcagRx2Rj/LxaVlK14AamjWydwdTbWNk/img.jpg",
       "output": "guro-menu/images/woorim-the-irum.png",
       "status": "updated",
-      "fetched_at": "2026-12-28 11:49:33"
+      "fetched_at": "2026-12-29 09:08:22"
     },
     {
       "name": "런치테이블",
       "page_url": "https://pf.kakao.com/_LKteX",
-      "image_url": "https://k.kakaocdn.net/dn/bN2ZGp/dJMcadLoSNx/wQUZQ3iDI7SgbQBG4Sr0S0/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/bNFZ9o/dJMcaie9w0p/hZUvZEmTCWOmIvligT40K1/img.jpg",
       "output": "guro-menu/images/lunch-table.png",
       "status": "updated",
-      "fetched_at": "2026-12-28 11:49:35"
+      "fetched_at": "2026-12-29 09:08:24"
     },
     {
       "name": "한식부페 이서명가",
       "page_url": "https://pf.kakao.com/_XsENX",
-      "image_url": "https://k.kakaocdn.net/dn/3u9tt/dJMcafJtgxN/5up75eQ429BypIkolydNO1/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/bsWGKh/dJMcaiF8bos/jbZDcSkzTUN5MgOTtA9YOK/img.jpg",
       "output": "guro-menu/images/iseo-myeongga.png",
       "status": "updated",
-      "fetched_at": "2026-12-28 11:49:37"
+      "fetched_at": "2026-12-29 09:08:26"
     }
   ]
 }
