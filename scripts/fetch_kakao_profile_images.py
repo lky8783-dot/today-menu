@@ -26,7 +26,6 @@ HEADERS = {
 PROFILE_SOURCES = [
     {"name": "아이밀", "page_url": "https://pf.kakao.com/_vygYn", "output": ROOT / "menu-today" / "images" / "imeal.png", "strategy": "meta_image"},
     {"name": "다시 봄", "page_url": "https://pf.kakao.com/_xhNExmn", "output": ROOT / "menu-today" / "images" / "dasibom.png", "strategy": "meta_image"},
-    {"name": "밥(온) 구내식당", "page_url": "https://pf.kakao.com/_mYxfen", "output": ROOT / "menu-today" / "images" / "babon.png", "strategy": "meta_image"},
     {"name": "구내식당라온푸드", "page_url": "https://pf.kakao.com/_Rxkrxfn", "output": ROOT / "menu-today" / "images" / "raonfood.png", "strategy": "meta_image"},
     {"name": "마이푸드", "page_url": "https://pf.kakao.com/_xaAvxlG", "output": ROOT / "menu-today" / "images" / "myfood.png", "strategy": "meta_image"},
     {"name": "퍼블릭가산 구내식당", "page_url": "https://pf.kakao.com/_ECNfn", "output": ROOT / "menu-today" / "images" / "public-gasan.png", "strategy": "meta_image"},

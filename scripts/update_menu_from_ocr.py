@@ -24,7 +24,6 @@ PARTIAL_MENU_MIN_ITEMS = 1
 SOURCE_CONFIG = {
     "아이밀": {"image": ROOT / "menu-today" / "images" / "imeal.png", "min_items": 8, "max_items": 14},
     "다시 봄": {"image": ROOT / "menu-today" / "images" / "dasibom.png", "min_items": 6, "max_items": 12},
-    "밥(온) 구내식당": {"image": ROOT / "menu-today" / "images" / "babon.png", "min_items": 8, "max_items": 12},
     "구내식당라온푸드": {"image": ROOT / "menu-today" / "images" / "raonfood.png", "min_items": 8, "max_items": 12},
     "마이푸드": {"image": ROOT / "menu-today" / "images" / "myfood.png", "min_items": 8, "max_items": 12},
     "퍼블릭가산 구내식당": {"image": ROOT / "menu-today" / "images" / "public-gasan.png", "min_items": 3, "max_items": 4},
