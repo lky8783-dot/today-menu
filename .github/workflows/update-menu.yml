@@ -95,6 +95,11 @@ jobs:
       - name: Update menu json from OCR
         run: python scripts/update_menu_from_ocr.py
 
+      # A problem here must not hold back the restaurants collected above.
+      - name: Update added Gasan restaurants
+        continue-on-error: true
+        run: python scripts/update_gasan_extra_menu.py
+
       - name: Rebuild menu page
         run: python scripts/build_menu_page.py
 
