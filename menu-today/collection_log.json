@@ -7,7 +7,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bqk7At/dJMcaiMKkD3/KNufbyXt0KsMbM7LacCll0/img.jpg",
       "output": "menu-today/images/imeal.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:46:02"
+      "fetched_at": "2026-12-30 11:01:23"
     },
     {
       "name": "다시 봄",
@@ -16,7 +16,7 @@
       "image_url": "https://k.kakaocdn.net/dn/ZCLPr/dJMcacTaFng/k7xERC8sFSH5Gr1JYrF7uK/img.jpg",
       "output": "menu-today/images/dasibom.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:46:04"
+      "fetched_at": "2026-12-30 11:01:26"
     },
     {
       "name": "구내식당라온푸드",
@@ -25,16 +25,16 @@
       "image_url": "https://k.kakaocdn.net/dn/baNb8F/dJMcaizqvno/JtTqD5zJTYkfywFrBiVBcK/img.jpg",
       "output": "menu-today/images/raonfood.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:46:06"
+      "fetched_at": "2026-12-30 11:01:28"
     },
     {
       "name": "마이푸드",
       "page_url": "https://pf.kakao.com/_xaAvxlG",
       "detail_url": "https://pf.kakao.com/_xaAvxlG",
-      "image_url": "https://k.kakaocdn.net/dn/bJ110j/dJMcadLpFgX/Nrkmk5rCOn9MKlGwfWhsPk/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/tOTjg/dJMcagnTWEI/TFexZPeWYmniXbMIhgMGPk/img.jpg",
       "output": "menu-today/images/myfood.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:46:09"
+      "fetched_at": "2026-12-30 11:01:31"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -43,7 +43,7 @@
       "image_url": "https://k.kakaocdn.net/dn/dDhTal/dJMcahmZmiD/64E169350jY0DbKCM886GK/img.jpg",
       "output": "menu-today/images/public-gasan.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:46:11"
+      "fetched_at": "2026-12-30 11:01:34"
     },
     {
       "name": "담온(구)푸드스케치",
@@ -52,7 +52,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bukPXW/dJMcagIon3Q/z5KfdLZPQSR8mvgDKkTDw0/img.jpg",
       "output": "menu-today/images/thefoodsketch.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:46:14"
+      "fetched_at": "2026-12-30 11:01:37"
     },
     {
       "name": "스타밸리푸드포유",
@@ -61,7 +61,7 @@
       "image_url": "https://k.kakaocdn.net/dn/BlqH3/dJMcadLpWyA/IpcXuWXRgJzOkastkjEUx0/img_xl.jpg",
       "output": "menu-today/images/starvalley-food4u-post.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:46:26"
+      "fetched_at": "2026-12-30 11:01:50"
     },
     {
       "name": "디폴리스 구내식당",
@@ -70,7 +70,7 @@
       "image_url": "https://k.kakaocdn.net/dn/gRUAU/dJMcaag2vRg/9xSOcM4ZRBTWkLy4H5auH1/img.jpg",
       "output": "menu-today/images/dipolis.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:46:17"
+      "fetched_at": "2026-12-30 11:01:39"
     },
     {
       "name": "돈토",
@@ -79,7 +79,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bUdBlN/btrPybZ1blc/B1Aevq6s9dGBgGBRGFHqhK/img.jpg",
       "output": "menu-today/images/donto.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:46:18"
+      "fetched_at": "2026-12-30 11:01:41"
     },
     {
       "name": "윤스푸드",
@@ -88,7 +88,7 @@
       "image_url": "https://k.kakaocdn.net/dn/TAQph/btrdHl4knix/ckCLOvNCsqclTvCvUuqXYK/img.jpg",
       "output": "menu-today/images/yoons-food.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:46:20"
+      "fetched_at": "2026-12-30 11:01:43"
     },
     {
       "name": "더소울푸드",
@@ -97,7 +97,7 @@
       "image_url": "https://k.kakaocdn.net/dn/qGoRv/dJMcabtlWHD/3rOfHkP7JmiVWqV6PDEQBK/img.jpg",
       "output": "menu-today/images/thesoul-food.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:46:22"
+      "fetched_at": "2026-12-30 11:01:45"
     },
     {
       "name": "쿡플러스",
@@ -106,7 +106,7 @@
       "image_url": "https://k.kakaocdn.net/dn/zKAUn/dJMcadrbTgR/bmvmie1jNE61Ie7SH4qhL1/img.jpg",
       "output": "menu-today/images/cook-plus.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:46:25"
+      "fetched_at": "2026-12-30 11:01:48"
     },
     {
       "name": "런치투게더",
@@ -121,14 +121,14 @@
       "page_url": "https://pf.kakao.com/_BdxcvX",
       "output": "menu-today/images/babon.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:48:56"
+      "fetched_at": "2026-12-30 11:04:57"
     },
     {
       "name": "그래도 집밥",
       "page_url": "https://pf.kakao.com/_xgxlXKG",
       "output": "menu-today/images/jibbap.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:48:56",
+      "fetched_at": "2026-12-30 11:04:57",
       "image_url": "https://k.kakaocdn.net/dn/buOHl4/dJMcaa2gWzc/Y1PmsDXbWpcOhiivCswRQ1/img_xl.jpg"
     },
     {
@@ -136,7 +136,7 @@
       "page_url": "https://pf.kakao.com/_MnwHxj",
       "output": "menu-today/images/greenfood.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:48:56",
+      "fetched_at": "2026-12-30 11:04:57",
       "image_url": "https://k.kakaocdn.net/dn/cnwWzG/dJMcag9dX44/flksQC5to5U94xfjWbGga1/img_m.jpg"
     },
     {
@@ -144,7 +144,7 @@
       "page_url": "https://pf.kakao.com/_DWnxlxj",
       "output": "menu-today/images/miga-stx.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:48:56",
+      "fetched_at": "2026-12-30 11:04:57",
       "image_url": "https://k.kakaocdn.net/dn/c7zEZs/dJMcacF0fHu/ikZGx95ma92qHkUoudU3XK/img_m.jpg"
     },
     {
@@ -152,7 +152,7 @@
       "page_url": "https://pf.kakao.com/_bXxkxhb",
       "output": "menu-today/images/bareun.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:48:56",
+      "fetched_at": "2026-12-30 11:04:57",
       "image_url": "https://k.kakaocdn.net/dn/FvoOL/dJMcajyjxZL/oGYIDk6fjPxezWTGsBsvR0/img_m.jpg"
     },
     {
@@ -160,7 +160,7 @@
       "page_url": "https://pf.kakao.com/_VRhxon",
       "output": "menu-today/images/chef-lunchtime.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:48:56",
+      "fetched_at": "2026-12-30 11:04:57",
       "image_url": "https://k.kakaocdn.net/dn/bG3lns/dJMcadSa7d4/QWzkpZkx1mtzPOmaF8JVdK/img_xl.jpg"
     },
     {
@@ -168,7 +168,7 @@
       "page_url": "https://pf.kakao.com/_gdqxdn",
       "output": "menu-today/images/ssingssing.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:48:56",
+      "fetched_at": "2026-12-30 11:04:57",
       "image_url": "https://k.kakaocdn.net/dn/bNGXxG/dJMcaaH8JdN/GZ2f1RQsSj5LNZ4iQfrlc0/img_m.jpg"
     },
     {
@@ -176,7 +176,7 @@
       "page_url": "https://pf.kakao.com/_Hbden",
       "output": "menu-today/images/yamyam.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:48:56",
+      "fetched_at": "2026-12-30 11:04:57",
       "image_url": "https://k.kakaocdn.net/dn/wZsrX/dJMcahgd5Kr/TsKkhDp90NxRxhdDKiPTz1/img_xl.jpg"
     },
     {
@@ -184,7 +184,7 @@
       "page_url": "https://pf.kakao.com/_xnBzGn",
       "output": "menu-today/images/cooking-story.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 10:48:56",
+      "fetched_at": "2026-12-30 11:04:57",
       "image_url": "https://k.kakaocdn.net/dn/ynbTd/dJMcafCyMSh/zlCxrK68IrCijKquPVv6w1/img_xl.jpg"
     }
   ]
