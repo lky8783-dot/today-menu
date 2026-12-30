@@ -1,7 +1,7 @@
 {
   "title": "가산디지털단지 구내식당 메뉴정보",
   "date_label": "2026년 12월 30일 수요일",
-  "updated_at": "2026-12-30 10:15:22",
+  "updated_at": "2026-12-30 10:40:14",
   "notice": "공개 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -26,8 +26,8 @@
       ],
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-30 10:11:39",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:11:14"
+      "menu_recorded_at": "2026-12-30 10:36:21",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:35:43"
     },
     {
       "name": "다시 봄",
@@ -49,8 +49,8 @@
       "preview_image": "./images/dasibom.png",
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-30 10:11:39",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:11:15"
+      "menu_recorded_at": "2026-12-30 10:36:21",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:35:46"
     },
     {
       "name": "밥(온) 구내식당",
@@ -79,8 +79,8 @@
         "탄산음료"
       ],
       "message": "",
-      "menu_recorded_at": "2026-12-30 10:11:39",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:11:26",
+      "menu_recorded_at": "2026-12-30 10:36:21",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:36:00",
       "menu_recent_source_today": true,
       "menu_sections": [
         {
@@ -113,8 +113,8 @@
       ],
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-30 10:11:39",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:11:17"
+      "menu_recorded_at": "2026-12-30 10:36:21",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:35:48"
     },
     {
       "name": "마이푸드",
@@ -158,13 +158,13 @@
         "SS 햄부대볶음 =",
         "배추 / 양배추찜 / 우렁쌈장",
         "무나물 ie",
-        "가든샐러드 / 드레싱",
+        "가든샐러드 & 드레싱",
         "해. 배추겉절이 / 음료 ="
       ],
       "message": "",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-30 10:11:39",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:11:23"
+      "menu_recorded_at": "2026-12-30 10:36:21",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:35:57"
     },
     {
       "name": "스타밸리푸드포유",
@@ -184,8 +184,8 @@
       "message": "",
       "preview_image": "./images/starvalley-food4u-post.png",
       "menu_recent_source_today": true,
-      "menu_recorded_at": "2026-12-30 10:11:39",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:11:34"
+      "menu_recorded_at": "2026-12-30 10:36:21",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:36:12"
     },
     {
       "name": "윤스푸드",
@@ -217,8 +217,8 @@
         "처 단대 패소"
       ],
       "message": "",
-      "menu_recorded_at": "2026-12-30 10:11:39",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:11:30"
+      "menu_recorded_at": "2026-12-30 10:36:21",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:36:07"
     },
     {
       "name": "쿡플러스",
@@ -239,8 +239,8 @@
         "마인느"
       ],
       "message": "",
-      "menu_recorded_at": "2026-12-30 10:11:39",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:11:32"
+      "menu_recorded_at": "2026-12-30 10:36:21",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:36:10"
     },
     {
       "name": "런치투게더",
@@ -272,8 +272,8 @@
       "message": "",
       "map_query": "쉐프의 런치타임 백상스타타워1차",
       "preview_image": "./images/chef-lunchtime.png",
-      "menu_recorded_at": "2026-12-30 10:14:37",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:14:37"
+      "menu_recorded_at": "2026-12-30 10:39:19",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "그래도 집밥",
@@ -292,8 +292,8 @@
       "status": "ready",
       "preview_image": "./images/jibbap.png",
       "message": "",
-      "menu_recorded_at": "2026-12-30 10:14:37",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:14:37"
+      "menu_recorded_at": "2026-12-30 10:39:19",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "그린푸드 가산",
@@ -316,8 +316,8 @@
       "status": "ready",
       "preview_image": "./images/greenfood.png",
       "message": "",
-      "menu_recorded_at": "2026-12-30 10:14:37",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:14:37"
+      "menu_recorded_at": "2026-12-30 10:39:19",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "미가푸드빌 STX",
@@ -342,8 +342,8 @@
       "status": "ready",
       "preview_image": "./images/miga-stx.png",
       "message": "",
-      "menu_recorded_at": "2026-12-30 10:14:37",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:14:37"
+      "menu_recorded_at": "2026-12-30 10:39:19",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "바른식탁",
@@ -367,8 +367,8 @@
       "status": "ready",
       "preview_image": "./images/bareun.png",
       "message": "",
-      "menu_recorded_at": "2026-12-30 10:14:37",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:14:37"
+      "menu_recorded_at": "2026-12-30 10:39:19",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "씽씽푸드",
@@ -390,20 +390,36 @@
       "status": "ready",
       "preview_image": "./images/ssingssing.png",
       "message": "",
-      "menu_recorded_at": "2026-12-30 10:14:37",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:14:37"
+      "menu_recorded_at": "2026-12-30 10:39:19",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "얌얌 한식뷔페",
-      "menu": [],
+      "menu": [
+        "잡스테이크",
+        "대지고기김치찜",
+        "알리오올리오",
+        "메알어묵조림",
+        "고사리나물볶음",
+        "콩나물무침",
+        "알타리백김",
+        "미역국",
+        "오이피클",
+        "연근고림",
+        "도라지무침",
+        "샐러드",
+        "토스트",
+        "한강라면",
+        "탄산음료"
+      ],
       "building": "가산아스크타워",
       "address": "서울 금천구 디지털로10길 37 가산아스크타워 2층",
       "map_query": "얌얌 한식뷔페 가산아스크타워",
       "status": "ready",
       "preview_image": "./images/yamyam.png",
-      "message": "오늘 메뉴 미수집 상태입니다.",
-      "menu_recorded_at": "2026-12-29 21:32:59",
-      "menu_recorded_source_fetched_at": "2026-12-29 21:32:59"
+      "message": "",
+      "menu_recorded_at": "2026-12-30 10:39:19",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "쿠킹스토리",
@@ -427,8 +443,8 @@
       "status": "ready",
       "preview_image": "./images/cooking-story.png",
       "message": "",
-      "menu_recorded_at": "2026-12-30 10:14:37",
-      "menu_recorded_source_fetched_at": "2026-12-30 10:14:37"
+      "menu_recorded_at": "2026-12-30 10:39:19",
+      "menu_recorded_source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "돈토",
@@ -459,7 +475,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 3,
       "today_marker": true,
-      "source_fetched_at": "2026-12-30 10:11:14"
+      "source_fetched_at": "2026-12-30 10:35:43"
     },
     {
       "name": "다시 봄",
@@ -470,7 +486,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 3,
       "today_marker": true,
-      "source_fetched_at": "2026-12-30 10:11:15"
+      "source_fetched_at": "2026-12-30 10:35:46"
     },
     {
       "name": "디폴리스 구내식당",
@@ -479,7 +495,7 @@
       "used_existing_fallback": false,
       "ocr_rejected_items": 0,
       "today_marker": true,
-      "source_fetched_at": "2026-12-30 10:11:26"
+      "source_fetched_at": "2026-12-30 10:36:00"
     },
     {
       "name": "구내식당라온푸드",
@@ -490,7 +506,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 4,
       "today_marker": true,
-      "source_fetched_at": "2026-12-30 10:11:17"
+      "source_fetched_at": "2026-12-30 10:35:48"
     },
     {
       "name": "마이푸드",
@@ -498,7 +514,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-30 10:11:19"
+      "source_fetched_at": "2026-12-30 10:35:50"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -506,7 +522,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-30 10:11:21"
+      "source_fetched_at": "2026-12-30 10:35:54"
     },
     {
       "name": "담온(구)푸드스케치",
@@ -517,7 +533,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 2,
       "today_marker": true,
-      "source_fetched_at": "2026-12-30 10:11:23"
+      "source_fetched_at": "2026-12-30 10:35:57"
     },
     {
       "name": "스타밸리푸드포유",
@@ -528,7 +544,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 5,
       "today_marker": true,
-      "source_fetched_at": "2026-12-30 10:11:34"
+      "source_fetched_at": "2026-12-30 10:36:12"
     },
     {
       "name": "윤스푸드",
@@ -536,7 +552,7 @@
       "updated": false,
       "used_existing_fallback": true,
       "reason": "today_marker_not_found",
-      "source_fetched_at": "2026-12-30 10:11:28"
+      "source_fetched_at": "2026-12-30 10:36:05"
     },
     {
       "name": "더소울푸드",
@@ -547,7 +563,7 @@
       "reason": "",
       "ocr_rejected_items": 2,
       "today_marker": true,
-      "source_fetched_at": "2026-12-30 10:11:30"
+      "source_fetched_at": "2026-12-30 10:36:07"
     },
     {
       "name": "쿡플러스",
@@ -558,7 +574,7 @@
       "reason": "partial_ocr",
       "ocr_rejected_items": 3,
       "today_marker": true,
-      "source_fetched_at": "2026-12-30 10:11:32"
+      "source_fetched_at": "2026-12-30 10:36:10"
     },
     {
       "name": "런치투게더",
@@ -573,7 +589,7 @@
       "updated": false,
       "used_existing_fallback": false,
       "reason": "today_menu_not_found",
-      "source_fetched_at": "2026-12-30 10:14:37"
+      "source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "그래도 집밥",
@@ -581,7 +597,7 @@
       "updated": true,
       "used_existing_fallback": false,
       "reason": "",
-      "source_fetched_at": "2026-12-30 10:14:37"
+      "source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "그린푸드 가산",
@@ -589,7 +605,7 @@
       "updated": true,
       "used_existing_fallback": false,
       "reason": "",
-      "source_fetched_at": "2026-12-30 10:14:37"
+      "source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "미가푸드빌 STX",
@@ -597,7 +613,7 @@
       "updated": true,
       "used_existing_fallback": false,
       "reason": "",
-      "source_fetched_at": "2026-12-30 10:14:37"
+      "source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "바른식탁",
@@ -605,7 +621,7 @@
       "updated": true,
       "used_existing_fallback": false,
       "reason": "",
-      "source_fetched_at": "2026-12-30 10:14:37"
+      "source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "쉐프의 런치타임",
@@ -613,7 +629,7 @@
       "updated": true,
       "used_existing_fallback": false,
       "reason": "",
-      "source_fetched_at": "2026-12-30 10:14:37"
+      "source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "씽씽푸드",
@@ -621,15 +637,15 @@
       "updated": true,
       "used_existing_fallback": false,
       "reason": "",
-      "source_fetched_at": "2026-12-30 10:14:37"
+      "source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "얌얌 한식뷔페",
-      "items": 0,
-      "updated": false,
+      "items": 15,
+      "updated": true,
       "used_existing_fallback": false,
-      "reason": "today_menu_not_found",
-      "source_fetched_at": "2026-12-30 10:14:37"
+      "reason": "",
+      "source_fetched_at": "2026-12-30 10:39:19"
     },
     {
       "name": "쿠킹스토리",
@@ -637,7 +653,7 @@
       "updated": true,
       "used_existing_fallback": false,
       "reason": "",
-      "source_fetched_at": "2026-12-30 10:14:37"
+      "source_fetched_at": "2026-12-30 10:39:19"
     }
   ]
 }
