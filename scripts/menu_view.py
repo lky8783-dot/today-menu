@@ -38,6 +38,10 @@ VIEW_CSS = """
       html[data-cols="3"] .restaurant-card{padding:7px}
       html[data-cols="3"] .direction-icon{display:none}
     }
+    @media(max-width:339px){
+      .view-options button[data-cols="3"]{display:none}
+      .view-bar{justify-content:center}
+    }
 """
 
 VIEW_BAR = """
@@ -55,8 +59,8 @@ VIEW_BAR = """
       try { chosen = Number(localStorage.getItem(key)) || 0; } catch (error) { /* 저장을 막은 브라우저 */ }
       const apply = () => {
         const width = window.innerWidth;
-        const fallback = width >= 1000 ? 3 : 2;
-        const cols = Math.min(chosen || fallback, width < 700 ? 3 : 4);
+        const fallback = width >= 1000 ? 3 : width >= 340 ? 2 : 1;
+        const cols = Math.min(chosen || fallback, width < 340 ? 2 : width < 700 ? 3 : 4);
         document.documentElement.dataset.cols = cols;
         buttons.forEach((button) => button.setAttribute('aria-pressed', String(Number(button.dataset.cols) === cols)));
       };
@@ -73,7 +77,7 @@ VIEW_BAR = """
 
 # 주간 식단표는 여러 개씩 놓으면 읽기 어려워 한 줄에 1개, 큰 이미지가 기본입니다.
 # 다른 지역에서 고른 배열이 넘어오지 않도록 저장 이름도 따로 씁니다.
-WEEKLY_VIEW_BAR = VIEW_BAR.replace("'menu-columns'", "'menu-columns-weekly'").replace("width >= 1000 ? 3 : 2", "1")
+WEEKLY_VIEW_BAR = VIEW_BAR.replace("'menu-columns'", "'menu-columns-weekly'").replace("width >= 1000 ? 3 : width >= 340 ? 2 : 1", "1")
 WEEKLY_VIEW_CSS = VIEW_CSS + """
     html[data-cols="1"] .menu-image{max-height:none}
 """
