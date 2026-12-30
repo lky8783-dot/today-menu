@@ -194,6 +194,42 @@
         font-size: 15px;
       }
     }
+
+    .view-bar{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin:0 0 16px;color:var(--muted);font-size:14px;font-weight:700}
+    .view-options{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:13px;background:var(--surface)}
+    .view-options button{min-width:46px;height:38px;padding:0 10px;border:0;border-radius:9px;background:transparent;color:var(--muted);font:inherit;cursor:pointer}
+    .view-options button:hover{color:var(--accent)}
+    .view-options button[aria-pressed="true"]{background:var(--accent);color:#fff}
+    .view-options button:focus-visible,.ocr summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+    html[data-cols="1"] .grid{grid-template-columns:minmax(0,1fr)}
+    html[data-cols="2"] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    html[data-cols="3"] .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    html[data-cols="4"] .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+    html[data-cols="3"] .restaurant-card,html[data-cols="4"] .restaurant-card{padding:16px;border-radius:20px}
+    html[data-cols="3"] .restaurant-card h2{font-size:20px}
+    html[data-cols="4"] .restaurant-card h2{font-size:17px}
+    .grid:has(.ocr[open]){align-items:start}
+    .grid .restaurant-card{min-height:0}
+    .restaurant-card h2{word-break:keep-all;overflow-wrap:anywhere}
+    .ocr summary{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:12px;color:var(--accent);font-size:14px;font-weight:800;text-align:center;cursor:pointer;list-style:none}
+    .ocr summary::-webkit-details-marker{display:none}
+    .ocr summary:hover{border-color:var(--accent)}
+    .ocr summary::after{content:"OCR 보기"}
+    .ocr[open] summary::after{content:"OCR 접기"}
+    .ocr[open] summary{margin-bottom:12px}
+    @media(max-width:699px){
+      .view-options button[data-cols="4"]{display:none}
+      html:not([data-cols="1"]) .grid{gap:10px}
+      html:not([data-cols="1"]) .restaurant-card{padding:11px;border-radius:16px}
+      html[data-cols="2"] .restaurant-card h2{font-size:16px}
+      html[data-cols="3"] .restaurant-card h2{font-size:13px}
+      html:not([data-cols="1"]) .restaurant-card .address{display:none}
+      html:not([data-cols="1"]) .restaurant-card :is(.building,.sub,.info-note,.message){font-size:12px}
+      html:not([data-cols="1"]) .restaurant-card ul{padding-left:15px;font-size:13px;line-height:1.6}
+      html:not([data-cols="1"]) .ocr summary{padding:9px 4px;font-size:13px}
+      html[data-cols="3"] .restaurant-card{padding:7px}
+      html[data-cols="3"] .direction-icon{display:none}
+    }
   </style>
 </head>
 <body>
@@ -216,6 +252,35 @@
 
     <div class="usage-note">OCR로 읽어 오타가 있을 수 있습니다. 자동 갱신 시간은 평일 09:10, 09:40, 10:10, 10:40, 11:10, 11:40입니다.</div>
 
+
+  <div class="view-bar" role="group" aria-label="한 줄에 보일 식당 수">
+    <span>한 줄에</span>
+    <div class="view-options">
+      <button type="button" data-cols="1">1개</button><button type="button" data-cols="2">2개</button><button type="button" data-cols="3">3개</button><button type="button" data-cols="4">4개</button>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const buttons = [...document.querySelectorAll('.view-options button')];
+      const key = 'menu-columns';
+      let chosen = 0;
+      try { chosen = Number(localStorage.getItem(key)) || 0; } catch (error) { /* 저장을 막은 브라우저 */ }
+      const apply = () => {
+        const width = window.innerWidth;
+        const fallback = width >= 1000 ? 3 : 2;
+        const cols = Math.min(chosen || fallback, width < 700 ? 3 : 4);
+        document.documentElement.dataset.cols = cols;
+        buttons.forEach((button) => button.setAttribute('aria-pressed', String(Number(button.dataset.cols) === cols)));
+      };
+      buttons.forEach((button) => button.addEventListener('click', () => {
+        chosen = Number(button.dataset.cols);
+        try { localStorage.setItem(key, chosen); } catch (error) { /* 이번 화면에만 적용 */ }
+        apply();
+      }));
+      window.addEventListener('resize', apply);
+      apply();
+    })();
+  </script>
     <section class="grid" id="restaurant-grid">
 
       <article class="restaurant-card">
@@ -225,7 +290,7 @@
             <div class="sub">현대테라타워 가산DK</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/imeal.png" alt="아이밀 식단 이미지"></div><ul><li>감자계란국</li><li>우삼겹숙주볶음</li><li>브로컬리참깨두부무침</li><li>미나리무말랭이무침 / 피크닉사과주스</li><li>가든샐러드 &amp; 딸기D</li><li>포기김치</li><li>백미밥 / 흑미밥</li><li>크 카레라이스</li><li>우사겨수즈분으</li><li>가든샐러드 &amp; 딸기요거트</li><li>타사음료</li></ul>
+        <div class="menu-inline-image"><img src="./images/imeal.png" alt="아이밀 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>감자계란국</li><li>우삼겹숙주볶음</li><li>브로컬리참깨두부무침</li><li>미나리무말랭이무침 / 피크닉사과주스</li><li>가든샐러드 &amp; 딸기D</li><li>포기김치</li><li>백미밥 / 흑미밥</li><li>크 카레라이스</li><li>우사겨수즈분으</li><li>가든샐러드 &amp; 딸기요거트</li><li>타사음료</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -235,7 +300,7 @@
             <div class="sub">가산 어반워크</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/dasibom.png" alt="다시 봄 식단 이미지"></div><ul><li>베이컨갈릭볶음밥</li><li>불오징어볶음 [</li><li>치품돈까스</li><li>봉골레파스타 ;</li><li>철판꿀호떡구이 [</li><li>미역새콤무짐 [</li><li>직접담은겉절이 「</li><li>싱싱샐러드</li><li>베이컨마계</li></ul>
+        <div class="menu-inline-image"><img src="./images/dasibom.png" alt="다시 봄 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>베이컨갈릭볶음밥</li><li>불오징어볶음 [</li><li>치품돈까스</li><li>봉골레파스타 ;</li><li>철판꿀호떡구이 [</li><li>미역새콤무짐 [</li><li>직접담은겉절이 「</li><li>싱싱샐러드</li><li>베이컨마계</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -245,7 +310,7 @@
             <div class="sub">디폴리스지식산업센터</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/dipolis.png" alt="디폴리스 구내식당 식단 이미지"></div><div class="menu-section"><div class="menu-section-title">중식</div><ul><li>두부구이 양념 조림</li><li>국내산 포기김치</li><li>양배추 야채 샐러드</li><li>탄산음료</li></ul></div>
+        <div class="menu-inline-image"><img src="./images/dipolis.png" alt="디폴리스 구내식당 식단 이미지"></div><details class="ocr"><summary></summary><div class="menu-section"><div class="menu-section-title">중식</div><ul><li>두부구이 양념 조림</li><li>국내산 포기김치</li><li>양배추 야채 샐러드</li><li>탄산음료</li></ul></div></details>
       </article>
 
       <article class="restaurant-card">
@@ -255,7 +320,7 @@
             <div class="sub">가산비즈니스센터</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/raonfood.png" alt="구내식당라온푸드 식단 이미지"></div><ul><li>한입치킨까스 / 허니머스*</li><li>며떡햄어떡햄</li><li>소고 )짜잠라면</li><li>쪽파무침</li><li>양념단무지</li><li>비빔밥나물^고주잠</li><li>도 그츠자</li><li>찌개</li></ul>
+        <div class="menu-inline-image"><img src="./images/raonfood.png" alt="구내식당라온푸드 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>한입치킨까스 / 허니머스*</li><li>며떡햄어떡햄</li><li>소고 )짜잠라면</li><li>쪽파무침</li><li>양념단무지</li><li>비빔밥나물^고주잠</li><li>도 그츠자</li><li>찌개</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -265,7 +330,7 @@
             <div class="sub">벽산디지털밸리5차</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/myfood.png" alt="마이푸드 식단 이미지"></div><ul><li>Ly, 생선까스 &amp; 사우전소스 &lt;</li><li>CG 그린샐러드 &amp; 드레싱。』</li><li>야채준권튀김 &amp; 칠리소스</li><li>잡곡밥 . / .백미방</li></ul>
+        <div class="menu-inline-image"><img src="./images/myfood.png" alt="마이푸드 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>Ly, 생선까스 &amp; 사우전소스 &lt;</li><li>CG 그린샐러드 &amp; 드레싱。』</li><li>야채준권튀김 &amp; 칠리소스</li><li>잡곡밥 . / .백미방</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -275,7 +340,7 @@
             <div class="sub">에이스테크노타워10차</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/thefoodsketch.png" alt="담온(구)푸드스케치 식단 이미지"></div><ul><li>그 백미 / 혼합잡곡밥 &amp;</li><li>콩나물두부국</li><li>= 철판삼겹살구이 =</li><li>불닭로제미트볼</li><li>호박채전 / 양념장</li><li>SS 햄부대볶음 =</li><li>배추 / 양배추찜 / 우렁쌈장</li><li>무나물 ie</li><li>가든샐러드 / 드레싱</li><li>해. 배추겉절이 / 음료 =</li></ul>
+        <div class="menu-inline-image"><img src="./images/thefoodsketch.png" alt="담온(구)푸드스케치 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>그 백미 / 혼합잡곡밥 &amp;</li><li>콩나물두부국</li><li>= 철판삼겹살구이 =</li><li>불닭로제미트볼</li><li>호박채전 / 양념장</li><li>SS 햄부대볶음 =</li><li>배추 / 양배추찜 / 우렁쌈장</li><li>무나물 ie</li><li>가든샐러드 / 드레싱</li><li>해. 배추겉절이 / 음료 =</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -285,7 +350,7 @@
             <div class="sub">스타밸리</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/starvalley-food4u-post.png" alt="스타밸리푸드포유 식단 이미지"></div><ul><li>돼지국밥 &amp; 소면사리</li><li>해물까스*레몬마요소스</li><li>어복구주장부츠</li><li>알마들고주^ I</li><li>가든샐러드 &amp; 키위D</li><li>혹미밥 / 배미밥</li><li>주저 다&quot;-가너</li></ul>
+        <div class="menu-inline-image"><img src="./images/starvalley-food4u-post.png" alt="스타밸리푸드포유 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>돼지국밥 &amp; 소면사리</li><li>해물까스*레몬마요소스</li><li>어복구주장부츠</li><li>알마들고주^ I</li><li>가든샐러드 &amp; 키위D</li><li>혹미밥 / 배미밥</li><li>주저 다&quot;-가너</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -295,7 +360,7 @@
             <div class="sub">우림라이온스밸리</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/thesoul-food.png" alt="더소울푸드 식단 이미지"></div><ul><li>두부김지국</li><li>철판대패소금구이</li><li>후라이드 &amp; 양념반반치킨</li><li>구슬암박스테이크</li><li>부들계란찜 / 과일사라다</li><li>봄동 &amp; 양배주쌈*쌈장</li><li>= 오그라 가 으스</li><li>뱅미밥 / 잡곡밥</li><li>누우김지국</li><li>처 단대 패소</li></ul>
+        <div class="menu-inline-image"><img src="./images/thesoul-food.png" alt="더소울푸드 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>두부김지국</li><li>철판대패소금구이</li><li>후라이드 &amp; 양념반반치킨</li><li>구슬암박스테이크</li><li>부들계란찜 / 과일사라다</li><li>봄동 &amp; 양배주쌈*쌈장</li><li>= 오그라 가 으스</li><li>뱅미밥 / 잡곡밥</li><li>누우김지국</li><li>처 단대 패소</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -305,7 +370,7 @@
             <div class="sub">대륭포스트타워5차</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/cook-plus.png" alt="쿡플러스 식단 이미지"></div><ul><li>&gt; / = 하상차림 !</li><li>Wr 편스토랑김강우 무도리탕 &lt;</li><li>CN 생선 까스 &amp; 사우전소스스</li><li>가래떡면잡채</li><li>도라지오이무침</li><li>그린샐러드 &amp; 드레싱</li><li>싱싱 쌈채소 / / 잼 토스트</li><li>아이오</li><li>마인느</li></ul>
+        <div class="menu-inline-image"><img src="./images/cook-plus.png" alt="쿡플러스 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>&gt; / = 하상차림 !</li><li>Wr 편스토랑김강우 무도리탕 &lt;</li><li>CN 생선 까스 &amp; 사우전소스스</li><li>가래떡면잡채</li><li>도라지오이무침</li><li>그린샐러드 &amp; 드레싱</li><li>싱싱 쌈채소 / / 잼 토스트</li><li>아이오</li><li>마인느</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -315,7 +380,7 @@
             <div class="sub">백상스타타워1차</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/chef-lunchtime.png" alt="쉐프의 런치타임 식단 이미지"></div><ul><li>순두부김치국</li><li>잡곡밥밥/쌀밥</li><li>소불고기볶음</li><li>치킨가라아게</li><li>야채계란찜</li><li>비빔칼국수</li><li>콩나물무침</li><li>양배추샐러드</li><li>포기김치</li><li>양념껏잎지</li></ul>
+        <div class="menu-inline-image"><img src="./images/chef-lunchtime.png" alt="쉐프의 런치타임 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>순두부김치국</li><li>잡곡밥밥/쌀밥</li><li>소불고기볶음</li><li>치킨가라아게</li><li>야채계란찜</li><li>비빔칼국수</li><li>콩나물무침</li><li>양배추샐러드</li><li>포기김치</li><li>양념껏잎지</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -325,7 +390,7 @@
             <div class="sub">이앤씨드림타워7차</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/jibbap.png" alt="그래도 집밥 식단 이미지"></div><ul><li>봄동비빔밥&amp;콩나물국</li><li>봄동겉절이</li><li>우삼겹볶음</li><li>계란후라이</li><li>바삭새우까스</li><li>국내산배추김치</li><li>샐러드,과일,음료</li></ul>
+        <div class="menu-inline-image"><img src="./images/jibbap.png" alt="그래도 집밥 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>봄동비빔밥&amp;콩나물국</li><li>봄동겉절이</li><li>우삼겹볶음</li><li>계란후라이</li><li>바삭새우까스</li><li>국내산배추김치</li><li>샐러드,과일,음료</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -335,7 +400,7 @@
             <div class="sub">대륭테크노타운8차</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/greenfood.png" alt="그린푸드 가산 식단 이미지"></div><ul><li>잡곡밥/백미밥</li><li>사끌떡만듯국</li><li>숫불고추장구이/양빼추쌈</li><li>통살새우가츠*타르타르소스</li><li>스팸두부조림</li><li>청포묵김가루무침</li><li>새콤무생채</li><li>복숭아아이스티</li><li>그린샐러드*블루삐리드레싱</li><li>셀프한강라면볶음고추장</li><li>배추김치탄산음료/누룽지</li></ul>
+        <div class="menu-inline-image"><img src="./images/greenfood.png" alt="그린푸드 가산 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>잡곡밥/백미밥</li><li>사끌떡만듯국</li><li>숫불고추장구이/양빼추쌈</li><li>통살새우가츠*타르타르소스</li><li>스팸두부조림</li><li>청포묵김가루무침</li><li>새콤무생채</li><li>복숭아아이스티</li><li>그린샐러드*블루삐리드레싱</li><li>셀프한강라면볶음고추장</li><li>배추김치탄산음료/누룽지</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -345,7 +410,7 @@
             <div class="sub">STX V-TOWER</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/miga-stx.png" alt="미가푸드빌 STX 식단 이미지"></div><ul><li>짜장볶음밤/백미밥</li><li>사골얼갈이국</li><li>목살바메큐폭잡</li><li>반반치킨</li><li>계란후라이</li><li>베이컨콘치즈오븐구이</li><li>신전치즈떡볶이</li><li>어묵감자조림</li><li>배추김치</li><li>셀프한강라면/딸기썸토스트</li><li>풋고주/양배주쌈&amp;쌈장</li><li>가든샐러드&amp;참깨드레싱</li><li>숭등/탄산음료</li></ul>
+        <div class="menu-inline-image"><img src="./images/miga-stx.png" alt="미가푸드빌 STX 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>짜장볶음밤/백미밥</li><li>사골얼갈이국</li><li>목살바메큐폭잡</li><li>반반치킨</li><li>계란후라이</li><li>베이컨콘치즈오븐구이</li><li>신전치즈떡볶이</li><li>어묵감자조림</li><li>배추김치</li><li>셀프한강라면/딸기썸토스트</li><li>풋고주/양배주쌈&amp;쌈장</li><li>가든샐러드&amp;참깨드레싱</li><li>숭등/탄산음료</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -355,7 +420,7 @@
             <div class="sub">BYC하이시티</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/bareun.png" alt="바른식탁 식단 이미지"></div><ul><li>혼합잡곡밥/백미밥</li><li>소고기미역국</li><li>봉추찜닭</li><li>오징어해물까스*치폴레</li><li>체다치즈소세지볶음</li><li>케이준샐러드</li><li>간장김치</li><li>포기김치</li><li>그린샐권드&amp;드레싱</li><li>셀프한강라면*셀프토스트</li><li>쌈채소*풋고추*쌈장</li><li>누룽지*탄산음료*매실차</li></ul>
+        <div class="menu-inline-image"><img src="./images/bareun.png" alt="바른식탁 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>혼합잡곡밥/백미밥</li><li>소고기미역국</li><li>봉추찜닭</li><li>오징어해물까스*치폴레</li><li>체다치즈소세지볶음</li><li>케이준샐러드</li><li>간장김치</li><li>포기김치</li><li>그린샐권드&amp;드레싱</li><li>셀프한강라면*셀프토스트</li><li>쌈채소*풋고추*쌈장</li><li>누룽지*탄산음료*매실차</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -365,7 +430,7 @@
             <div class="sub">대륭테크노타운22차</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/ssingssing.png" alt="씽씽푸드 식단 이미지"></div><ul><li>훈제오리로스/머스타소스</li><li>베이컨로제파스타</li><li>감자빅핫도그/케참</li><li>맛살오멤볶음</li><li>유채나물</li><li>부대찌게</li><li>양배추/옥수수콘.건포도</li><li>상추.고추/젖갈류</li><li>즉석라면코너</li><li>료/매실차.야쿠르트</li></ul>
+        <div class="menu-inline-image"><img src="./images/ssingssing.png" alt="씽씽푸드 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>훈제오리로스/머스타소스</li><li>베이컨로제파스타</li><li>감자빅핫도그/케참</li><li>맛살오멤볶음</li><li>유채나물</li><li>부대찌게</li><li>양배추/옥수수콘.건포도</li><li>상추.고추/젖갈류</li><li>즉석라면코너</li><li>료/매실차.야쿠르트</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -375,7 +440,7 @@
             <div class="sub">가산아스크타워</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/yamyam.png" alt="얌얌 한식뷔페 식단 이미지"></div><ul><li>잡스테이크</li><li>대지고기김치찜</li><li>알리오올리오</li><li>메알어묵조림</li><li>고사리나물볶음</li><li>콩나물무침</li><li>알타리백김</li><li>미역국</li><li>오이피클</li><li>연근고림</li><li>도라지무침</li><li>샐러드</li><li>토스트</li><li>한강라면</li><li>탄산음료</li></ul>
+        <div class="menu-inline-image"><img src="./images/yamyam.png" alt="얌얌 한식뷔페 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>잡스테이크</li><li>대지고기김치찜</li><li>알리오올리오</li><li>메알어묵조림</li><li>고사리나물볶음</li><li>콩나물무침</li><li>알타리백김</li><li>미역국</li><li>오이피클</li><li>연근고림</li><li>도라지무침</li><li>샐러드</li><li>토스트</li><li>한강라면</li><li>탄산음료</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -385,7 +450,7 @@
             <div class="sub">대륭포스트타워5차</div>
           </div>
         </div>
-        <div class="menu-inline-image"><img src="./images/cooking-story.png" alt="쿠킹스토리 식단 이미지"></div><ul><li>감자계란국</li><li>오삼불고기</li><li>교촌닭윙.닭봉튀김</li><li>로제파스타</li><li>맹초왕동그랑맹전</li><li>치즈.콘샐러드</li><li>물미역.초장</li><li>참나물겉절이</li><li>배추김치</li><li>전주식비빔밥</li><li>팔단호박죽</li><li>계란후라이/그린샐러드/한강라면</li></ul>
+        <div class="menu-inline-image"><img src="./images/cooking-story.png" alt="쿠킹스토리 식단 이미지"></div><details class="ocr"><summary></summary><ul><li>감자계란국</li><li>오삼불고기</li><li>교촌닭윙.닭봉튀김</li><li>로제파스타</li><li>맹초왕동그랑맹전</li><li>치즈.콘샐러드</li><li>물미역.초장</li><li>참나물겉절이</li><li>배추김치</li><li>전주식비빔밥</li><li>팔단호박죽</li><li>계란후라이/그린샐러드/한강라면</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -484,12 +549,22 @@
       });
     };
 
+
+    const openMatchedMenu = (card, keyword) => {
+      const ocr = card.querySelector('.ocr');
+      if (!ocr) return;
+      const matched = keyword !== '' && [...ocr.querySelectorAll('li')].some((li) => li.textContent.toLowerCase().includes(keyword));
+      if (matched && !ocr.open) { ocr.open = true; ocr.dataset.auto = '1'; }
+      if (!matched && ocr.dataset.auto) { ocr.open = false; delete ocr.dataset.auto; }
+    };
+
     searchInput.addEventListener('input', () => {
       const keyword = searchInput.value.trim().toLowerCase();
       cards.forEach((card, index) => {
         const text = card.textContent.toLowerCase();
         card.classList.toggle('hidden-card', keyword !== '' && !text.includes(keyword));
         textNodes[index].forEach((node) => highlightNode(node, keyword));
+        openMatchedMenu(card, keyword);
       });
     });
   </script>
