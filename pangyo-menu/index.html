@@ -57,6 +57,10 @@
       html[data-cols="3"] .restaurant-card{padding:7px}
       html[data-cols="3"] .direction-icon{display:none}
     }
+    @media(max-width:339px){
+      .view-options button[data-cols="3"]{display:none}
+      .view-bar{justify-content:center}
+    }
 
     html[data-cols="1"] .menu-image{max-height:none}
   </style>
@@ -90,7 +94,7 @@
       const apply = () => {
         const width = window.innerWidth;
         const fallback = 1;
-        const cols = Math.min(chosen || fallback, width < 700 ? 3 : 4);
+        const cols = Math.min(chosen || fallback, width < 340 ? 2 : width < 700 ? 3 : 4);
         document.documentElement.dataset.cols = cols;
         buttons.forEach((button) => button.setAttribute('aria-pressed', String(Number(button.dataset.cols) === cols)));
       };
