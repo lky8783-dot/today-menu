@@ -2,7 +2,7 @@
   "title": "판교 구내식당 메뉴정보",
   "area_name": "판교테크노밸리",
   "date_label": "2026년 12월 30일 수요일",
-  "updated_at": "2026-12-30 11:07:08",
+  "updated_at": "2026-12-30 11:35:14",
   "notice": "공개 카카오 채널과 공개 식단표 게시판을 기준으로 판교테크노밸리·제2판교 구내식당 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -161,7 +161,7 @@
       "updated": true,
       "state": "ok",
       "week_start": "2026-12-28",
-      "source_fetched_at": "2026-12-30 11:06:43"
+      "source_fetched_at": "2026-12-30 11:34:48"
     },
     {
       "name": "스마일쿡",
@@ -169,7 +169,7 @@
       "updated": true,
       "state": "ok",
       "week_start": "2026-12-28",
-      "source_fetched_at": "2026-12-30 11:06:45"
+      "source_fetched_at": "2026-12-30 11:34:50"
     },
     {
       "name": "판교세븐벤처밸리 1단지 구내식당",
@@ -177,7 +177,7 @@
       "updated": true,
       "state": "ok",
       "week_start": "2026-12-28",
-      "source_fetched_at": "2026-12-30 11:06:49"
+      "source_fetched_at": "2026-12-30 11:34:55"
     },
     {
       "name": "글로벌R&D센터 구내식당",
@@ -185,7 +185,7 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2026-12-21",
-      "source_fetched_at": "2026-12-30 11:06:51"
+      "source_fetched_at": "2026-12-30 11:34:58"
     },
     {
       "name": "경기창조경제혁신센터 구내식당",
@@ -193,7 +193,7 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2026-12-21",
-      "source_fetched_at": "2026-12-30 11:06:52"
+      "source_fetched_at": "2026-12-30 11:34:59"
     },
     {
       "name": "스타트업캠퍼스 구내식당",
@@ -201,7 +201,7 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2026-12-21",
-      "source_fetched_at": "2026-12-30 11:06:54"
+      "source_fetched_at": "2026-12-30 11:35:00"
     },
     {
       "name": "기업지원허브 구내식당",
@@ -209,7 +209,7 @@
       "updated": true,
       "state": "ok",
       "week_start": "2026-12-28",
-      "source_fetched_at": "2026-12-30 11:06:56"
+      "source_fetched_at": "2026-12-30 11:35:03"
     }
   ]
 }
