@@ -8,6 +8,7 @@ from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 from menu_order import collected_first
+from menu_view import SEARCH_JS, VIEW_BAR, VIEW_CSS, ocr_block
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA_PATH = ROOT / 'menu-today' / 'menu_today.json'
@@ -165,7 +166,7 @@ def render_restaurant_card(item: dict) -> str:
                 f'</div>'
             )
         show_menu_items = bool(item.get('menu')) or bool(menu_sections)
-        menu_html = section_html if menu_sections else f'<ul>{menu_items}</ul>'
+        menu_html = ocr_block(section_html if menu_sections else f'<ul>{menu_items}</ul>', bool(preview_image))
         body = f'{inline_image_html}{note_html}{menu_html}' if show_menu_items else f'{inline_image_html}{note_html}'
         action_html = ''
         if not preview_image and show_menu_items:
@@ -403,7 +404,7 @@ def render_page(data: dict) -> str:
         font-size: 15px;
       }}
     }}
-  </style>
+{VIEW_CSS}  </style>
 </head>
 <body>
   <div class="wrap">
@@ -425,7 +426,7 @@ def render_page(data: dict) -> str:
 
     <div class="usage-note">OCR로 읽어 오타가 있을 수 있습니다. 자동 갱신 시간은 평일 09:10, 09:40, 10:10, 10:40, 11:10, 11:40입니다.</div>
 
-    <section class="grid" id="restaurant-grid">
+{VIEW_BAR}    <section class="grid" id="restaurant-grid">
 {cards}
     </section>
 
@@ -480,12 +481,14 @@ def render_page(data: dict) -> str:
       }});
     }};
 
+{SEARCH_JS}
     searchInput.addEventListener('input', () => {{
       const keyword = searchInput.value.trim().toLowerCase();
       cards.forEach((card, index) => {{
         const text = card.textContent.toLowerCase();
         card.classList.toggle('hidden-card', keyword !== '' && !text.includes(keyword));
         textNodes[index].forEach((node) => highlightNode(node, keyword));
+        openMatchedMenu(card, keyword);
       }});
     }});
   </script>

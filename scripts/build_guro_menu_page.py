@@ -9,6 +9,7 @@ from urllib.parse import quote
 from zoneinfo import ZoneInfo
 
 from menu_order import collected_first
+from menu_view import SEARCH_JS, VIEW_BAR, VIEW_CSS, ocr_block
 
 ROOT = Path(__file__).resolve().parents[1]
 MENU_DIR = ROOT / "guro-menu"
@@ -31,7 +32,7 @@ def render_card(item: dict) -> str:
     menu = "".join(f"<li>{escape(line)}</li>" for line in item.get("menu", []))
     message = escape(item.get("message", ""))
     message_html = f'<p class="message">{message}</p>' if message else ""
-    menu_html = f"<ul>{menu}</ul>" if menu else ""
+    menu_html = ocr_block(f"<ul>{menu}</ul>" if menu else "", image_path.is_file())
     image_html = (
         f'<img class="menu-image" src="{image}" alt="{name} 식단 이미지" loading="lazy">'
         if image_path.exists()
@@ -109,7 +110,7 @@ def render(data: dict) -> str:
     .restaurant-card{{padding:22px;border:1px solid var(--line);border-radius:24px;background:var(--surface);box-shadow:var(--shadow)}}.card-head{{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}}h2{{margin:0;font-size:23px}}h2 a{{color:inherit;text-decoration:none}}h2 a:hover{{color:var(--accent)}}.building{{margin:6px 0 2px;color:var(--accent);font-weight:800}}.address{{margin:0;color:var(--muted);font-size:13px;line-height:1.55}}
     .menu-image{{display:block;width:100%;max-height:500px;margin:16px 0 13px;object-fit:contain;border:1px solid var(--line);border-radius:14px;background:#fff}}.image-pending{{margin:16px 0 13px;padding:45px 16px;text-align:center;border:1px dashed #aac9bf;border-radius:14px;background:var(--soft);color:var(--accent);font-weight:800}}ul{{margin:0;padding-left:20px;line-height:1.8}}.message{{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.65}}.hidden{{display:none}}.seo{{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}}
     footer{{padding:28px 10px;text-align:center;color:var(--muted);font-size:13px}}@media(max-width:800px){{.grid{{grid-template-columns:1fr}}.meta{{grid-template-columns:1fr}}}}@media(max-width:520px){{.card-head{{display:block}}}}
-  </style>
+{VIEW_CSS}  </style>
 </head>
 <body>
 <main class="wrap">
@@ -124,7 +125,7 @@ def render(data: dict) -> str:
     <div><small>등록 식당</small><strong>{len(restaurants)}개</strong></div>
   </section>
   <div class="notice">공개 카카오 채널의 메뉴 이미지를 자동 수집하고 OCR로 정리합니다. 텍스트에 오타가 있을 수 있으니 식단 이미지를 함께 확인해 주세요.</div>
-  <section class="grid" id="restaurant-grid">{cards}
+{VIEW_BAR}  <section class="grid" id="restaurant-grid">{cards}
   </section>
   <section class="seo" aria-label="검색 정보">{escape(hidden_text)}</section>
 </main>
@@ -132,9 +133,12 @@ def render(data: dict) -> str:
 <script>
   const input=document.querySelector('#menu-search');
   const cards=[...document.querySelectorAll('.restaurant-card')];
-  input.addEventListener('input',()=>{{
+{SEARCH_JS}  input.addEventListener('input',()=>{{
     const q=input.value.trim().toLowerCase();
-    cards.forEach(card=>card.classList.toggle('hidden',q&&!card.textContent.toLowerCase().includes(q)));
+    cards.forEach(card=>{{
+      card.classList.toggle('hidden',q!==''&&!card.textContent.toLowerCase().includes(q));
+      openMatchedMenu(card,q);
+    }});
   }});
 </script>
 </body>
