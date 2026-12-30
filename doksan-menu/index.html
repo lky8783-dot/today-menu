@@ -21,6 +21,42 @@
     .restaurant-card{padding:22px;border:1px solid var(--line);border-radius:24px;background:var(--surface);box-shadow:var(--shadow)}.card-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}h2{margin:0;font-size:23px}h2 a{color:inherit;text-decoration:none}h2 a:hover{color:var(--accent)}.building{margin:6px 0 2px;color:var(--accent);font-weight:800}.address{margin:0;color:var(--muted);font-size:13px;line-height:1.55}
     .menu-image{display:block;width:100%;max-height:500px;margin:16px 0 13px;object-fit:contain;border:1px solid var(--line);border-radius:14px;background:#fff}.image-pending{margin:16px 0 13px;padding:45px 16px;text-align:center;border:1px dashed #aac9bf;border-radius:14px;background:var(--soft);color:var(--accent);font-weight:800}ul{margin:0;padding-left:20px;line-height:1.8}.message{margin:0 0 10px;color:var(--muted);font-size:14px;line-height:1.65}.hidden{display:none}.seo{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
     footer{padding:28px 10px;text-align:center;color:var(--muted);font-size:13px}@media(max-width:800px){.grid{grid-template-columns:1fr}.meta{grid-template-columns:1fr}}@media(max-width:520px){.card-head{display:block}}
+
+    .view-bar{display:flex;align-items:center;justify-content:flex-end;gap:10px;margin:0 0 16px;color:var(--muted);font-size:14px;font-weight:700}
+    .view-options{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:13px;background:var(--surface)}
+    .view-options button{min-width:46px;height:38px;padding:0 10px;border:0;border-radius:9px;background:transparent;color:var(--muted);font:inherit;cursor:pointer}
+    .view-options button:hover{color:var(--accent)}
+    .view-options button[aria-pressed="true"]{background:var(--accent);color:#fff}
+    .view-options button:focus-visible,.ocr summary:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+    html[data-cols="1"] .grid{grid-template-columns:minmax(0,1fr)}
+    html[data-cols="2"] .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+    html[data-cols="3"] .grid{grid-template-columns:repeat(3,minmax(0,1fr))}
+    html[data-cols="4"] .grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+    html[data-cols="3"] .restaurant-card,html[data-cols="4"] .restaurant-card{padding:16px;border-radius:20px}
+    html[data-cols="3"] .restaurant-card h2{font-size:20px}
+    html[data-cols="4"] .restaurant-card h2{font-size:17px}
+    .grid:has(.ocr[open]){align-items:start}
+    .grid .restaurant-card{min-height:0}
+    .restaurant-card h2{word-break:keep-all;overflow-wrap:anywhere}
+    .ocr summary{display:block;padding:10px 12px;border:1px solid var(--line);border-radius:12px;color:var(--accent);font-size:14px;font-weight:800;text-align:center;cursor:pointer;list-style:none}
+    .ocr summary::-webkit-details-marker{display:none}
+    .ocr summary:hover{border-color:var(--accent)}
+    .ocr summary::after{content:"OCR 보기"}
+    .ocr[open] summary::after{content:"OCR 접기"}
+    .ocr[open] summary{margin-bottom:12px}
+    @media(max-width:699px){
+      .view-options button[data-cols="4"]{display:none}
+      html:not([data-cols="1"]) .grid{gap:10px}
+      html:not([data-cols="1"]) .restaurant-card{padding:11px;border-radius:16px}
+      html[data-cols="2"] .restaurant-card h2{font-size:16px}
+      html[data-cols="3"] .restaurant-card h2{font-size:13px}
+      html:not([data-cols="1"]) .restaurant-card .address{display:none}
+      html:not([data-cols="1"]) .restaurant-card :is(.building,.sub,.info-note,.message){font-size:12px}
+      html:not([data-cols="1"]) .restaurant-card ul{padding-left:15px;font-size:13px;line-height:1.6}
+      html:not([data-cols="1"]) .ocr summary{padding:9px 4px;font-size:13px}
+      html[data-cols="3"] .restaurant-card{padding:7px}
+      html[data-cols="3"] .direction-icon{display:none}
+    }
   </style>
 </head>
 <body>
@@ -36,6 +72,35 @@
     <div><small>등록 식당</small><strong>7개</strong></div>
   </section>
   <div class="notice">공개 카카오 채널의 메뉴 이미지를 자동 수집하고 OCR로 정리합니다. 텍스트에 오타가 있을 수 있으니 식단 이미지를 함께 확인해 주세요.</div>
+
+  <div class="view-bar" role="group" aria-label="한 줄에 보일 식당 수">
+    <span>한 줄에</span>
+    <div class="view-options">
+      <button type="button" data-cols="1">1개</button><button type="button" data-cols="2">2개</button><button type="button" data-cols="3">3개</button><button type="button" data-cols="4">4개</button>
+    </div>
+  </div>
+  <script>
+    (() => {
+      const buttons = [...document.querySelectorAll('.view-options button')];
+      const key = 'menu-columns';
+      let chosen = 0;
+      try { chosen = Number(localStorage.getItem(key)) || 0; } catch (error) { /* 저장을 막은 브라우저 */ }
+      const apply = () => {
+        const width = window.innerWidth;
+        const fallback = width >= 1000 ? 3 : 2;
+        const cols = Math.min(chosen || fallback, width < 700 ? 3 : 4);
+        document.documentElement.dataset.cols = cols;
+        buttons.forEach((button) => button.setAttribute('aria-pressed', String(Number(button.dataset.cols) === cols)));
+      };
+      buttons.forEach((button) => button.addEventListener('click', () => {
+        chosen = Number(button.dataset.cols);
+        try { localStorage.setItem(key, chosen); } catch (error) { /* 이번 화면에만 적용 */ }
+        apply();
+      }));
+      window.addEventListener('resize', apply);
+      apply();
+    })();
+  </script>
   <section class="grid" id="restaurant-grid">
       <article class="restaurant-card">
         <div class="card-head">
@@ -47,7 +112,7 @@
         </div>
         <img class="menu-image" src="./images/the-good-table.png" alt="더좋은밥상 식단 이미지" loading="lazy">
         
-        <ul><li>햄쌀밥/흑미밥</li><li>모듬어묵국</li><li>제육볶음</li><li>허브함바그</li><li>계란찜</li><li>명란유자냉파스타</li><li>베이컨감자채볶음</li><li>봄동겉절이</li><li>건강야채샐러드&amp;드레싱</li><li>배추김치</li><li>골라먹는셀프편의점라면</li><li>석류차/속편한숭늉</li></ul>
+        <details class="ocr"><summary></summary><ul><li>햄쌀밥/흑미밥</li><li>모듬어묵국</li><li>제육볶음</li><li>허브함바그</li><li>계란찜</li><li>명란유자냉파스타</li><li>베이컨감자채볶음</li><li>봄동겉절이</li><li>건강야채샐러드&amp;드레싱</li><li>배추김치</li><li>골라먹는셀프편의점라면</li><li>석류차/속편한숭늉</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -60,7 +125,7 @@
         </div>
         <img class="menu-image" src="./images/hansaem-food.png" alt="한샘푸드_가산점 식단 이미지" loading="lazy">
         <p class="message">최신 공개 식단 이미지의 텍스트입니다. 날짜는 원본 이미지를 확인해 주세요.</p>
-        <ul><li>오들으</li><li>흰밥/나시고랭볶음밥</li><li>채소샤브국</li><li>수제깐풍치킨</li><li>사모사&amp;칠리</li><li>실곤약분짜</li><li>불콩나물어묵꼬치</li><li>호박나물</li><li>꼬들단무지</li><li>김치류</li><li>그린샐러드</li><li>셀프바:치킨무/설탕토마토6내</li></ul>
+        <details class="ocr"><summary></summary><ul><li>오들으</li><li>흰밥/나시고랭볶음밥</li><li>채소샤브국</li><li>수제깐풍치킨</li><li>사모사&amp;칠리</li><li>실곤약분짜</li><li>불콩나물어묵꼬치</li><li>호박나물</li><li>꼬들단무지</li><li>김치류</li><li>그린샐러드</li><li>셀프바:치킨무/설탕토마토6내</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -73,7 +138,7 @@
         </div>
         <img class="menu-image" src="./images/the-babsim.png" alt="더밥심 한식뷔페 식단 이미지" loading="lazy">
         
-        <ul><li>순살블랙알리오치킨</li><li>제육김치볶음</li><li>온메밀국수</li><li>온두부&amp;양념장</li><li>나비쥐포마늘쫑볶음</li><li>무나물무첨</li><li>꼬시래기콩나물무침</li><li>바지락살미역국</li><li>누룽지ㆍ아이스커피ㆍ한강라면</li></ul>
+        <details class="ocr"><summary></summary><ul><li>순살블랙알리오치킨</li><li>제육김치볶음</li><li>온메밀국수</li><li>온두부&amp;양념장</li><li>나비쥐포마늘쫑볶음</li><li>무나물무첨</li><li>꼬시래기콩나물무침</li><li>바지락살미역국</li><li>누룽지ㆍ아이스커피ㆍ한강라면</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -86,7 +151,7 @@
         </div>
         <img class="menu-image" src="./images/miga-daeryung19.png" alt="미가푸드빌 대륭19차 식단 이미지" loading="lazy">
         <p class="message">최신 공개 식단 이미지의 텍스트입니다. 날짜는 원본 이미지를 확인해 주세요.</p>
-        <ul><li>흑미밥/백미밥</li><li>또우거지된장국</li><li>보쌈수육</li><li>생선까스*해물까스</li><li>참치김치전</li><li>비빔막국수</li><li>무생채무침</li><li>일배기배추쌈*쌈장</li><li>한강라면</li><li>가든샐러드/포기김치</li></ul>
+        <details class="ocr"><summary></summary><ul><li>흑미밥/백미밥</li><li>또우거지된장국</li><li>보쌈수육</li><li>생선까스*해물까스</li><li>참치김치전</li><li>비빔막국수</li><li>무생채무침</li><li>일배기배추쌈*쌈장</li><li>한강라면</li><li>가든샐러드/포기김치</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -99,7 +164,7 @@
         </div>
         <img class="menu-image" src="./images/lunch-together.png" alt="런치투게더 식단 이미지" loading="lazy">
         <p class="message">최신 공개 식단 이미지의 텍스트입니다. 날짜는 원본 이미지를 확인해 주세요.</p>
-        <ul><li>잡곡밥&amp;백미</li><li>소고기무국</li><li>매운족발조림</li><li>치킨까스</li><li>볶음짜장&amp;면</li><li>부추산적구이</li><li>맛살미역줄기볶음느</li><li>단무지무침트</li><li>깅그린샐러드&amp;드레싱새</li><li>봄동겉절이</li></ul>
+        <details class="ocr"><summary></summary><ul><li>잡곡밥&amp;백미</li><li>소고기무국</li><li>매운족발조림</li><li>치킨까스</li><li>볶음짜장&amp;면</li><li>부추산적구이</li><li>맛살미역줄기볶음느</li><li>단무지무침트</li><li>깅그린샐러드&amp;드레싱새</li><li>봄동겉절이</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -112,7 +177,7 @@
         </div>
         <img class="menu-image" src="./images/miga-ace8.png" alt="미가푸드빌 에이스8차 식단 이미지" loading="lazy">
         
-        <ul><li>흑미밥/백미밥</li><li>민물새우매운탕</li><li>브솔트대패삼겹볶</li><li>클랙알리오순살지2</li><li>칠리미트볼소림</li><li>보들두부소림</li><li>애물볶음짜장면</li><li>짜사이재무침</li><li>한강라면</li><li>그린샐러드/배추김치</li><li>탄산음료/시원한차</li></ul>
+        <details class="ocr"><summary></summary><ul><li>흑미밥/백미밥</li><li>민물새우매운탕</li><li>브솔트대패삼겹볶</li><li>클랙알리오순살지2</li><li>칠리미트볼소림</li><li>보들두부소림</li><li>애물볶음짜장면</li><li>짜사이재무침</li><li>한강라면</li><li>그린샐러드/배추김치</li><li>탄산음료/시원한차</li></ul></details>
       </article>
 
       <article class="restaurant-card">
@@ -134,9 +199,20 @@
 <script>
   const input=document.querySelector('#menu-search');
   const cards=[...document.querySelectorAll('.restaurant-card')];
+
+    const openMatchedMenu = (card, keyword) => {
+      const ocr = card.querySelector('.ocr');
+      if (!ocr) return;
+      const matched = keyword !== '' && [...ocr.querySelectorAll('li')].some((li) => li.textContent.toLowerCase().includes(keyword));
+      if (matched && !ocr.open) { ocr.open = true; ocr.dataset.auto = '1'; }
+      if (!matched && ocr.dataset.auto) { ocr.open = false; delete ocr.dataset.auto; }
+    };
   input.addEventListener('input',()=>{
     const q=input.value.trim().toLowerCase();
-    cards.forEach(card=>card.classList.toggle('hidden',q&&!card.textContent.toLowerCase().includes(q)));
+    cards.forEach(card=>{
+      card.classList.toggle('hidden',q!==''&&!card.textContent.toLowerCase().includes(q));
+      openMatchedMenu(card,q);
+    });
   });
 </script>
 </body>
