@@ -2,7 +2,7 @@
   "title": "판교 구내식당 메뉴정보",
   "area_name": "판교테크노밸리",
   "date_label": "2026년 12월 31일 목요일",
-  "updated_at": "2026-12-31 09:51:44",
+  "updated_at": "2026-12-31 10:27:13",
   "notice": "공개 카카오 채널과 공개 식단표 게시판을 기준으로 판교테크노밸리·제2판교 구내식당 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -69,20 +69,8 @@
       "map_query": "판교세븐벤처밸리 1단지 구내식당",
       "status": "ready",
       "preview_image": "./images/seven-venture-1.png",
-      "menu": [
-        "소고기떡국",
-        "추가밥",
-        "파채너비아니",
-        "청포묵김무침",
-        "함박스테이크덮밥",
-        "팽이장국",
-        "바게트*멕시칸샐러드",
-        "단무지무침",
-        "깍두기/포기김치",
-        "그린샐러드*키위/오리엔탈D",
-        "셀프비빔밥"
-      ],
-      "message": ""
+      "menu": [],
+      "message": "이번 주 식단표가 아직 올라오지 않았습니다. 위 이미지는 다른 주의 식단표입니다."
     },
     {
       "name": "글로벌R&D센터 구내식당",
@@ -156,7 +144,7 @@
       "updated": true,
       "state": "ok",
       "week_start": "2026-12-28",
-      "source_fetched_at": "2026-12-31 09:51:21"
+      "source_fetched_at": "2026-12-31 10:26:46"
     },
     {
       "name": "스마일쿡",
@@ -164,15 +152,15 @@
       "updated": true,
       "state": "ok",
       "week_start": "2026-12-28",
-      "source_fetched_at": "2026-12-31 09:51:23"
+      "source_fetched_at": "2026-12-31 10:26:49"
     },
     {
       "name": "판교세븐벤처밸리 1단지 구내식당",
-      "items": 11,
-      "updated": true,
-      "state": "ok",
-      "week_start": "2026-12-28",
-      "source_fetched_at": "2026-12-31 09:51:27"
+      "items": 0,
+      "updated": false,
+      "state": "not_this_week",
+      "week_start": "2027-01-04",
+      "source_fetched_at": "2026-12-31 10:26:53"
     },
     {
       "name": "글로벌R&D센터 구내식당",
@@ -180,7 +168,7 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2026-12-21",
-      "source_fetched_at": "2026-12-31 09:51:29"
+      "source_fetched_at": "2026-12-31 10:26:55"
     },
     {
       "name": "경기창조경제혁신센터 구내식당",
@@ -188,7 +176,7 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2026-12-21",
-      "source_fetched_at": "2026-12-31 09:51:30"
+      "source_fetched_at": "2026-12-31 10:26:57"
     },
     {
       "name": "스타트업캠퍼스 구내식당",
@@ -196,7 +184,7 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2026-12-21",
-      "source_fetched_at": "2026-12-31 09:51:32"
+      "source_fetched_at": "2026-12-31 10:26:58"
     },
     {
       "name": "기업지원허브 구내식당",
@@ -204,7 +192,7 @@
       "updated": true,
       "state": "ok",
       "week_start": "2026-12-28",
-      "source_fetched_at": "2026-12-31 09:51:34"
+      "source_fetched_at": "2026-12-31 10:27:01"
     }
   ]
 }
