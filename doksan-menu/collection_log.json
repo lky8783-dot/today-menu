@@ -3,10 +3,10 @@
     {
       "name": "더좋은밥상",
       "page_url": "https://pf.kakao.com/_xfWxfCxj",
-      "image_url": "https://k.kakaocdn.net/dn/Z0lwM/dJMcai0aP1y/liPkIk3wifxDsPzx55iJE1/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/7Dhdn/dJMcabz30lw/VTF0bdXJcQL57GcB6ba0rK/img.jpg",
       "output": "doksan-menu/images/the-good-table.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 12:00:34"
+      "fetched_at": "2026-12-31 09:26:06"
     },
     {
       "name": "더(The)밥플러스",
@@ -14,23 +14,23 @@
       "image_url": "https://k.kakaocdn.net/dn/FpUK8/dJMb992kMJ5/vaKNxEfLtHBA3DtPCU6SS1/img.jpg",
       "output": "doksan-menu/images/the-bab-plus.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 12:00:36"
+      "fetched_at": "2026-12-31 09:26:07"
     },
     {
       "name": "한샘푸드_가산점",
       "page_url": "https://pf.kakao.com/_WvkmX",
-      "image_url": "https://k.kakaocdn.net/dn/b29Rcx/dJMcafihbCj/AMSdC3q4kmiu7F3J2HErA1/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/b2aQpn/dJMcacsr3Lk/BecBBNNpxT5hdLa9AbyEck/img.jpg",
       "output": "doksan-menu/images/hansaem-food.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 12:00:37"
+      "fetched_at": "2026-12-31 09:26:09"
     },
     {
       "name": "더밥심 한식뷔페",
       "page_url": "https://pf.kakao.com/_mHWxjX",
-      "image_url": "https://k.kakaocdn.net/dn/chSXi6/dJMcabmH37H/CT00PkWnMCDctKayIuWqs0/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/b212RT/dJMcahtL3mT/vQn8rE74I84DhaqyeYwv9k/img.jpg",
       "output": "doksan-menu/images/the-babsim.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 12:00:40"
+      "fetched_at": "2026-12-31 09:26:12"
     },
     {
       "name": "미가푸드빌 대륭19차",
@@ -38,23 +38,23 @@
       "image_url": "https://k.kakaocdn.net/dn/euJd2B/dJMcabz3znu/J2XXo95DuaQrQK3UWHTadK/img.jpg",
       "output": "doksan-menu/images/miga-daeryung19.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 12:00:41"
+      "fetched_at": "2026-12-31 09:26:14"
     },
     {
       "name": "런치투게더",
       "page_url": "https://pf.kakao.com/_swtYxl",
-      "image_url": "https://k.kakaocdn.net/dn/GuBHk/dJMb9994s42/kzqR44Kja3O4CNWwisDXx0/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/hD6ZC/dJMcadEui2Y/Q0sYvgZkxq7zzmq4VQ8Hm1/img.jpg",
       "output": "doksan-menu/images/lunch-together.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 12:00:43"
+      "fetched_at": "2026-12-31 09:26:16"
     },
     {
       "name": "미가푸드빌 에이스8차",
       "page_url": "https://pf.kakao.com/_icxfpxj",
-      "image_url": "https://k.kakaocdn.net/dn/bQBOcF/dJMcaf3wQ01/AgU219GARNNQOtjcIKiKD0/img.jpg",
+      "image_url": "https://k.kakaocdn.net/dn/VXSrV/dJMcac6Rfad/rRJ58kUkrEnHPqezC4ohY1/img.jpg",
       "output": "doksan-menu/images/miga-ace8.png",
       "status": "updated",
-      "fetched_at": "2026-12-30 12:00:46"
+      "fetched_at": "2026-12-31 09:26:18"
     }
   ]
 }
