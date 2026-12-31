@@ -6,7 +6,7 @@
       "image_url": "https://k.kakaocdn.net/dn/b99L0r/dJMcagIoTAj/tYa5Sl5lADK2NEgo52l360/img.jpg",
       "output": "guro-menu/images/hanshin-it.png",
       "status": "updated",
-      "fetched_at": "2026-12-31 09:36:05"
+      "fetched_at": "2026-12-31 09:50:30"
     },
     {
       "name": "자연푸드 구내식당",
@@ -14,7 +14,7 @@
       "image_url": "https://k.kakaocdn.net/dn/XNgcf/btqEGa4N6HT/sS22Vmf3bkwhjdkaJ7xHX1/img.jpg",
       "output": "guro-menu/images/nature-food.png",
       "status": "updated",
-      "fetched_at": "2026-12-31 09:36:06"
+      "fetched_at": "2026-12-31 09:50:32"
     },
     {
       "name": "더이츠푸드",
@@ -22,7 +22,7 @@
       "image_url": "https://k.kakaocdn.net/dn/mtHLB/dJMcajdRkax/KmvkIja8zzvJZVzKxk9jqK/img.jpg",
       "output": "guro-menu/images/the-eats-food.png",
       "status": "updated",
-      "fetched_at": "2026-12-31 09:36:08"
+      "fetched_at": "2026-12-31 09:50:34"
     },
     {
       "name": "벽산더이룸",
@@ -30,7 +30,7 @@
       "image_url": "https://k.kakaocdn.net/dn/7qITU/dJMcafpa4fe/RkXRxKa3E5hSRpuwHTJSb0/img.jpg",
       "output": "guro-menu/images/byucksan-theirum.png",
       "status": "updated",
-      "fetched_at": "2026-12-31 09:36:09"
+      "fetched_at": "2026-12-31 09:50:36"
     },
     {
       "name": "윤쉐프 코오롱",
@@ -38,7 +38,7 @@
       "image_url": "https://k.kakaocdn.net/dn/KNOmk/dJMcaaH9ebw/KKvxBUwFs6AZGGJuPBygsk/img.jpg",
       "output": "guro-menu/images/yoon-chef-kolon.png",
       "status": "updated",
-      "fetched_at": "2026-12-31 09:36:11"
+      "fetched_at": "2026-12-31 09:50:38"
     },
     {
       "name": "행복한 한식뷔페",
@@ -46,7 +46,7 @@
       "image_url": "https://k.kakaocdn.net/dn/YnFPZ/dJMcahw8GDR/a8h87efK0p56DFDiluLY00/img.jpg",
       "output": "guro-menu/images/happy-hansik-buffet.png",
       "status": "updated",
-      "fetched_at": "2026-12-31 09:36:12"
+      "fetched_at": "2026-12-31 09:50:40"
     },
     {
       "name": "배부른하루",
@@ -54,7 +54,7 @@
       "image_url": "https://k.kakaocdn.net/dn/9OsCC/dJMcagBtENk/PZodUwEQo1GRBZPhKtgJmk/img.jpg",
       "output": "guro-menu/images/full-day-buffet.png",
       "status": "updated",
-      "fetched_at": "2026-12-31 09:36:14"
+      "fetched_at": "2026-12-31 09:50:42"
     },
     {
       "name": "우림 더이룸푸드",
@@ -62,7 +62,7 @@
       "image_url": "https://k.kakaocdn.net/dn/I9y8I/dJMcagRx2Rj/LxaVlK14AamjWydwdTbWNk/img.jpg",
       "output": "guro-menu/images/woorim-the-irum.png",
       "status": "updated",
-      "fetched_at": "2026-12-31 09:36:17"
+      "fetched_at": "2026-12-31 09:50:46"
     },
     {
       "name": "런치테이블",
@@ -70,7 +70,7 @@
       "image_url": "https://k.kakaocdn.net/dn/6qJ4b/dJMcaceJEjP/jnKwJOauyXvxxdDY8c3sGK/img.jpg",
       "output": "guro-menu/images/lunch-table.png",
       "status": "updated",
-      "fetched_at": "2026-12-31 09:36:19"
+      "fetched_at": "2026-12-31 09:50:48"
     },
     {
       "name": "한식부페 이서명가",
@@ -78,7 +78,7 @@
       "image_url": "https://k.kakaocdn.net/dn/duIyMD/dJMcafpa2Pw/FiNkBSqQPiKD1mPMC9VpE0/img.jpg",
       "output": "guro-menu/images/iseo-myeongga.png",
       "status": "updated",
-      "fetched_at": "2026-12-31 09:36:20"
+      "fetched_at": "2026-12-31 09:50:51"
     }
   ]
 }
