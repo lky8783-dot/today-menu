@@ -1,8 +1,8 @@
 {
   "title": "판교 구내식당 메뉴정보",
   "area_name": "판교테크노밸리",
-  "date_label": "2026년 12월 31일 목요일",
-  "updated_at": "2026-12-31 11:54:37",
+  "date_label": "2027년 1월 1일 금요일",
+  "updated_at": "2027-01-01 09:07:42",
   "notice": "공개 카카오 채널과 공개 식단표 게시판을 기준으로 판교테크노밸리·제2판교 구내식당 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -15,26 +15,8 @@
       "map_query": "판교이노밸리 구내식당",
       "status": "ready",
       "preview_image": "./images/pangyo-innovalley.png",
-      "menu": [
-        "시래기나물밤&망념장",
-        "콩나울국",
-        "비엔나케잡볶음",
-        "멸치볶음",
-        "구운파래김",
-        "돌나물무침",
-        "깍두기",
-        "토마토해장파스타",
-        "크림스프",
-        "버터갈릭미트볼",
-        "새송이버섯볶음",
-        "모닝빵&잼",
-        "수제피클",
-        "포기김치",
-        "그린샐러드&드레싱2종",
-        "누룸지튀김",
-        "현미밥/보리밥/숫늄/매실차"
-      ],
-      "message": ""
+      "menu": [],
+      "message": "이번 주 식단표에 오늘 점심 메뉴가 없습니다. 휴무일 수 있으니 식단 이미지를 확인해 주세요."
     },
     {
       "name": "스마일쿡",
@@ -46,18 +28,8 @@
       "map_query": "H스퀘어 스마일쿡",
       "status": "ready",
       "preview_image": "./images/smilecook.png",
-      "menu": [
-        "돈간장불교기",
-        "에그스크랩블",
-        "모듬튀김",
-        "멸치볶음",
-        "콩나물무침",
-        "겉절이",
-        "그린샐러드",
-        "김치",
-        "순두부국"
-      ],
-      "message": ""
+      "menu": [],
+      "message": "이번 주 식단표에 오늘 점심 메뉴가 없습니다. 휴무일 수 있으니 식단 이미지를 확인해 주세요."
     },
     {
       "name": "판교세븐벤처밸리 1단지 구내식당",
@@ -121,38 +93,26 @@
       "map_query": "판교 기업지원허브 구내식당",
       "status": "ready",
       "preview_image": "./images/biz-hub.png",
-      "menu": [
-        "제육볶음",
-        "두부조림",
-        "흑미밥&백미밥",
-        "시금치된장국",
-        "미역줄기볶음",
-        "숙주나물",
-        "배추김치",
-        "그린샐러드&드레싱",
-        "쌈무&상추쌈",
-        "현미밥",
-        "숭늉&오미자차"
-      ],
-      "message": ""
+      "menu": [],
+      "message": "이번 주 식단표에 오늘 점심 메뉴가 없습니다. 휴무일 수 있으니 식단 이미지를 확인해 주세요."
     }
   ],
   "ocr_log": [
     {
       "name": "판교 이노밸리 구내식당",
-      "items": 17,
-      "updated": true,
-      "state": "ok",
+      "items": 0,
+      "updated": false,
+      "state": "no_menu_today",
       "week_start": "2026-12-28",
-      "source_fetched_at": "2026-12-31 11:54:09"
+      "source_fetched_at": "2027-01-01 09:07:21"
     },
     {
       "name": "스마일쿡",
-      "items": 9,
-      "updated": true,
-      "state": "ok",
+      "items": 0,
+      "updated": false,
+      "state": "no_menu_today",
       "week_start": "2026-12-28",
-      "source_fetched_at": "2026-12-31 11:54:12"
+      "source_fetched_at": "2027-01-01 09:07:24"
     },
     {
       "name": "판교세븐벤처밸리 1단지 구내식당",
@@ -160,7 +120,7 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2027-01-04",
-      "source_fetched_at": "2026-12-31 11:54:16"
+      "source_fetched_at": "2027-01-01 09:07:27"
     },
     {
       "name": "글로벌R&D센터 구내식당",
@@ -168,7 +128,7 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2026-12-21",
-      "source_fetched_at": "2026-12-31 11:54:18"
+      "source_fetched_at": "2027-01-01 09:07:29"
     },
     {
       "name": "경기창조경제혁신센터 구내식당",
@@ -176,7 +136,7 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2026-12-21",
-      "source_fetched_at": "2026-12-31 11:54:20"
+      "source_fetched_at": "2027-01-01 09:07:30"
     },
     {
       "name": "스타트업캠퍼스 구내식당",
@@ -184,15 +144,15 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2026-12-21",
-      "source_fetched_at": "2026-12-31 11:54:21"
+      "source_fetched_at": "2027-01-01 09:07:31"
     },
     {
       "name": "기업지원허브 구내식당",
-      "items": 11,
-      "updated": true,
-      "state": "ok",
+      "items": 0,
+      "updated": false,
+      "state": "no_menu_today",
       "week_start": "2026-12-28",
-      "source_fetched_at": "2026-12-31 11:54:24"
+      "source_fetched_at": "2027-01-01 09:07:34"
     }
   ]
 }

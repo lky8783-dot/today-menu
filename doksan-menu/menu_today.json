@@ -1,8 +1,8 @@
 {
   "title": "독산역 지산 구내식당 메뉴정보",
   "area_name": "독산역 지식산업센터",
-  "date_label": "2026년 12월 31일 목요일",
-  "updated_at": "2026-12-31 11:54:06",
+  "date_label": "2027년 1월 1일 금요일",
+  "updated_at": "2027-01-01 09:07:19",
   "notice": "공개 카카오 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -13,22 +13,8 @@
       "map_query": "대륭테크노타운17차 더좋은밥상",
       "status": "ready",
       "preview_image": "./images/the-good-table.png",
-      "menu": [
-        "단호박죽",
-        "햄쌀밥/흑미밥",
-        "스사드",
-        "순살들깨감자탕",
-        "훈제오리묵은지찜",
-        "칠리새우",
-        "고기손만두찜",
-        "맹초물파래전",
-        "칠게무침",
-        "부추겉절이",
-        "건강야채샐러드&드레싱",
-        "골라먹는셀프편의점라면",
-        "(9082)석류차/속편한숭늉"
-      ],
-      "message": "최신 공개 식단 이미지의 텍스트입니다. 날짜는 원본 이미지를 확인해 주세요."
+      "menu": [],
+      "message": "지금은 채널에 식단 이미지가 없습니다. 점심 무렵에 올라오면 자동으로 표시됩니다."
     },
     {
       "name": "더(The)밥플러스",
@@ -82,7 +68,7 @@
         "겉절이김치",
         "누룽지ㆍ아이스커피ㆍ한강라면"
       ],
-      "message": ""
+      "message": "12월 31일 식단입니다. 오늘 식단은 아직 올라오지 않았습니다."
     },
     {
       "name": "미가푸드빌 대륭19차",
@@ -92,20 +78,8 @@
       "map_query": "대륭테크노타운19차 미가푸드빌",
       "status": "ready",
       "preview_image": "./images/miga-daeryung19.png",
-      "menu": [
-        "흑미밥/백미밥",
-        "조랭이떡미역국",
-        "돼지김치찜",
-        "보틀넥후라이감자튀김",
-        "토마토미트볼조림",
-        "순대토핑떡볶이",
-        "제주감글",
-        "콤나물무침",
-        "한강라면",
-        "가든샐러드/포기김치",
-        "탄산음료/매실차/숭늉"
-      ],
-      "message": ""
+      "menu": [],
+      "message": "지금은 채널에 식단 이미지가 없습니다. 점심 무렵에 올라오면 자동으로 표시됩니다."
     },
     {
       "name": "런치투게더",
@@ -115,17 +89,8 @@
       "map_query": "에이스한솔타워 런치투게더",
       "status": "ready",
       "preview_image": "./images/lunch-together.png",
-      "menu": [
-        "잡곡밥&백미",
-        "황태해장국",
-        "중식고주잡채",
-        "새우감자고로케",
-        "닭고기로제마라떡볶이",
-        "볼어묵고추장조림",
-        "들기름조미김",
-        "포기김치"
-      ],
-      "message": ""
+      "menu": [],
+      "message": "지금은 채널에 식단 이미지가 없습니다. 점심 무렵에 올라오면 자동으로 표시됩니다."
     },
     {
       "name": "미가푸드빌 에이스8차",
@@ -135,70 +100,59 @@
       "map_query": "에이스하이엔드타워8차 미가푸드빌",
       "status": "ready",
       "preview_image": "./images/miga-ace8.png",
-      "menu": [
-        "돼지고기김치볶음밥",
-        "시금지된장국",
-        "안동고추찜27",
-        "듬만두튀김&양념",
-        "갈비양념산적구이",
-        "콤게맛살어묵볶음",
-        "감칠맛숙주나물무침",
-        "한강라면",
-        "그린샐러드/배추김치",
-        "탄산음료/시원한차"
-      ],
-      "message": ""
+      "menu": [],
+      "message": "지금은 채널에 식단 이미지가 없습니다. 점심 무렵에 올라오면 자동으로 표시됩니다."
     }
   ],
   "ocr_log": [
     {
       "name": "더좋은밥상",
-      "items": 13,
-      "updated": true,
+      "items": 0,
+      "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2026-12-31 11:53:52"
+      "source_fetched_at": "2027-01-01 09:07:07"
     },
     {
       "name": "더(The)밥플러스",
       "items": 0,
       "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2026-12-31 11:53:53"
+      "source_fetched_at": "2027-01-01 09:07:08"
     },
     {
       "name": "한샘푸드_가산점",
       "items": 9,
       "updated": true,
       "today_marker": false,
-      "source_fetched_at": "2026-12-31 11:53:54"
+      "source_fetched_at": "2027-01-01 09:07:10"
     },
     {
       "name": "더밥심 한식뷔페",
       "items": 10,
       "updated": true,
-      "today_marker": true,
-      "source_fetched_at": "2026-12-31 11:53:57"
+      "today_marker": false,
+      "source_fetched_at": "2027-01-01 09:07:12"
     },
     {
       "name": "미가푸드빌 대륭19차",
-      "items": 11,
-      "updated": true,
-      "today_marker": true,
-      "source_fetched_at": "2026-12-31 11:53:58"
+      "items": 0,
+      "updated": false,
+      "today_marker": false,
+      "source_fetched_at": "2027-01-01 09:07:13"
     },
     {
       "name": "런치투게더",
-      "items": 8,
-      "updated": true,
-      "today_marker": true,
-      "source_fetched_at": "2026-12-31 11:54:00"
+      "items": 0,
+      "updated": false,
+      "today_marker": false,
+      "source_fetched_at": "2027-01-01 09:07:15"
     },
     {
       "name": "미가푸드빌 에이스8차",
-      "items": 10,
-      "updated": true,
-      "today_marker": true,
-      "source_fetched_at": "2026-12-31 11:54:03"
+      "items": 0,
+      "updated": false,
+      "today_marker": false,
+      "source_fetched_at": "2027-01-01 09:07:17"
     }
   ]
 }
