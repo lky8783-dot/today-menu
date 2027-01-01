@@ -7,7 +7,7 @@
       "output": "pangyo-menu/images/pangyo-innovalley.png",
       "image_url": "https://k.kakaocdn.net/dn/0XCNp/dJMcadEsLoL/uWXjJUCK3p1eGs6PIGPQYK/img.jpg",
       "status": "updated",
-      "fetched_at": "2027-01-01 10:27:03"
+      "fetched_at": "2027-01-01 10:56:19"
     },
     {
       "name": "스마일쿡",
@@ -16,7 +16,7 @@
       "output": "pangyo-menu/images/smilecook.png",
       "image_url": "https://upload.cafenono.com/image/slashpagePost/20261228/101219_Y91JOV2fhWzFuLesR7?q=90&s=2000x2000&t=inside&f=jpeg",
       "status": "updated",
-      "fetched_at": "2027-01-01 10:27:05"
+      "fetched_at": "2027-01-01 10:56:21"
     },
     {
       "name": "판교세븐벤처밸리 1단지 구내식당",
@@ -25,7 +25,7 @@
       "output": "pangyo-menu/images/seven-venture-1.png",
       "image_url": "http://pvv.co.kr/bbs/download.php?bbsMode=fileDown&code=bbs_menu01&id=854&filename=%C6%C7%B1%B3%201%BF%F91%C1%D6%C2%F7%BD%C4%B4%DC%C7%A5%282%29.pdf",
       "status": "updated",
-      "fetched_at": "2027-01-01 10:27:10"
+      "fetched_at": "2027-01-01 10:56:25"
     },
     {
       "name": "글로벌R&D센터 구내식당",
@@ -34,7 +34,7 @@
       "output": "pangyo-menu/images/global-rnd.png",
       "image_url": "https://www.pangyotechnovalley.org/download/BASIC_ATTACH?storageNo=6382",
       "status": "updated",
-      "fetched_at": "2027-01-01 10:27:12"
+      "fetched_at": "2027-01-01 10:56:27"
     },
     {
       "name": "경기창조경제혁신센터 구내식당",
@@ -43,7 +43,7 @@
       "output": "pangyo-menu/images/ccei.png",
       "image_url": "https://www.pangyotechnovalley.org/download/BASIC_ATTACH?storageNo=6383",
       "status": "updated",
-      "fetched_at": "2027-01-01 10:27:13"
+      "fetched_at": "2027-01-01 10:56:28"
     },
     {
       "name": "스타트업캠퍼스 구내식당",
@@ -52,7 +52,7 @@
       "output": "pangyo-menu/images/startup-campus.png",
       "image_url": "https://www.pangyotechnovalley.org/download/BASIC_ATTACH?storageNo=6384",
       "status": "updated",
-      "fetched_at": "2027-01-01 10:27:15"
+      "fetched_at": "2027-01-01 10:56:30"
     },
     {
       "name": "기업지원허브 구내식당",
@@ -61,7 +61,7 @@
       "output": "pangyo-menu/images/biz-hub.png",
       "image_url": "https://k.kakaocdn.net/dn/bHCYmT/dJMcaaBipv4/BdA7JxFomPufGOTrvXs4EK/img.jpg",
       "status": "updated",
-      "fetched_at": "2027-01-01 10:27:18"
+      "fetched_at": "2027-01-01 10:56:32"
     }
   ]
 }
