@@ -2,7 +2,7 @@
   "title": "독산역 지산 구내식당 메뉴정보",
   "area_name": "독산역 지식산업센터",
   "date_label": "2027년 1월 1일 금요일",
-  "updated_at": "2027-01-01 11:39:47",
+  "updated_at": "2027-01-01 11:53:35",
   "notice": "공개 카카오 채널 기준으로 자동 수집한 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -110,49 +110,49 @@
       "items": 0,
       "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2027-01-01 11:39:35"
+      "source_fetched_at": "2027-01-01 11:53:19"
     },
     {
       "name": "더(The)밥플러스",
       "items": 0,
       "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2027-01-01 11:39:37"
+      "source_fetched_at": "2027-01-01 11:53:21"
     },
     {
       "name": "한샘푸드_가산점",
       "items": 9,
       "updated": true,
       "today_marker": false,
-      "source_fetched_at": "2027-01-01 11:39:38"
+      "source_fetched_at": "2027-01-01 11:53:23"
     },
     {
       "name": "더밥심 한식뷔페",
       "items": 10,
       "updated": true,
       "today_marker": false,
-      "source_fetched_at": "2027-01-01 11:39:40"
+      "source_fetched_at": "2027-01-01 11:53:25"
     },
     {
       "name": "미가푸드빌 대륭19차",
       "items": 0,
       "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2027-01-01 11:39:41"
+      "source_fetched_at": "2027-01-01 11:53:27"
     },
     {
       "name": "런치투게더",
       "items": 0,
       "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2027-01-01 11:39:43"
+      "source_fetched_at": "2027-01-01 11:53:30"
     },
     {
       "name": "미가푸드빌 에이스8차",
       "items": 0,
       "updated": false,
       "today_marker": false,
-      "source_fetched_at": "2027-01-01 11:39:45"
+      "source_fetched_at": "2027-01-01 11:53:33"
     }
   ]
 }
