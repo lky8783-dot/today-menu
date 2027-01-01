@@ -7,7 +7,7 @@
       "image_url": "https://k.kakaocdn.net/dn/NY5K4/dJMcafvNCD3/rGamzrA4jo3xhNhwnH5KE0/img.jpg",
       "output": "menu-today/images/imeal.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:11:32"
+      "fetched_at": "2027-01-01 11:20:31"
     },
     {
       "name": "다시 봄",
@@ -16,7 +16,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bRCEji/dJMcadEukMY/Ks1AkeoD7e8k98G8b6ziVk/img.jpg",
       "output": "menu-today/images/dasibom.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:11:34"
+      "fetched_at": "2027-01-01 11:20:34"
     },
     {
       "name": "구내식당라온푸드",
@@ -25,7 +25,7 @@
       "image_url": "https://k.kakaocdn.net/dn/d2NOJf/dJMcahm0Wd2/ugp8KxhPVLfyHnGIgh8Jt0/img.jpg",
       "output": "menu-today/images/raonfood.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:11:36"
+      "fetched_at": "2027-01-01 11:20:36"
     },
     {
       "name": "마이푸드",
@@ -34,7 +34,7 @@
       "image_url": "https://k.kakaocdn.net/dn/cGKvVd/dJMcabfEqgK/V3Lw8j35tylHDlZXO0Kdr1/img.jpg",
       "output": "menu-today/images/myfood.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:11:38"
+      "fetched_at": "2027-01-01 11:20:38"
     },
     {
       "name": "퍼블릭가산 구내식당",
@@ -43,7 +43,7 @@
       "image_url": "https://k.kakaocdn.net/dn/dDhTal/dJMcahmZmiD/64E169350jY0DbKCM886GK/img.jpg",
       "output": "menu-today/images/public-gasan.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:11:41"
+      "fetched_at": "2027-01-01 11:20:41"
     },
     {
       "name": "담온(구)푸드스케치",
@@ -52,7 +52,7 @@
       "image_url": "https://k.kakaocdn.net/dn/AMFUc/dJMcagnUyqK/IfTnjz9WJEMyWCKHk6awp1/img.jpg",
       "output": "menu-today/images/thefoodsketch.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:11:44"
+      "fetched_at": "2027-01-01 11:20:44"
     },
     {
       "name": "스타밸리푸드포유",
@@ -61,7 +61,7 @@
       "image_url": "https://k.kakaocdn.net/dn/dFDFn4/dJMcacTa5nE/CPokjUd4ENy1ZwbUvMin60/img_xl.jpg",
       "output": "menu-today/images/starvalley-food4u-post.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:11:58"
+      "fetched_at": "2027-01-01 11:20:59"
     },
     {
       "name": "디폴리스 구내식당",
@@ -70,7 +70,7 @@
       "image_url": "https://k.kakaocdn.net/dn/qjXwV/dJMcaf3xmq3/ESUjj0x7eKN2Lv15ZH7qvK/img.jpg",
       "output": "menu-today/images/dipolis.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:11:46"
+      "fetched_at": "2027-01-01 11:20:47"
     },
     {
       "name": "돈토",
@@ -79,7 +79,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bUdBlN/btrPybZ1blc/B1Aevq6s9dGBgGBRGFHqhK/img.jpg",
       "output": "menu-today/images/donto.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:11:48"
+      "fetched_at": "2027-01-01 11:20:48"
     },
     {
       "name": "윤스푸드",
@@ -88,7 +88,7 @@
       "image_url": "https://k.kakaocdn.net/dn/TAQph/btrdHl4knix/ckCLOvNCsqclTvCvUuqXYK/img.jpg",
       "output": "menu-today/images/yoons-food.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:11:50"
+      "fetched_at": "2027-01-01 11:20:50"
     },
     {
       "name": "더소울푸드",
@@ -97,7 +97,7 @@
       "image_url": "https://k.kakaocdn.net/dn/bQGe0t/dJMcahUxeCv/yYy8s50pCDxCZdbYW2q3JK/img.jpg",
       "output": "menu-today/images/thesoul-food.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:11:52"
+      "fetched_at": "2027-01-01 11:20:53"
     },
     {
       "name": "쿡플러스",
@@ -106,7 +106,7 @@
       "image_url": "https://k.kakaocdn.net/dn/khUNz/dJMcaa9ftgD/x8Psj1kcJB5ptvUztKJ900/img.jpg",
       "output": "menu-today/images/cook-plus.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:11:55"
+      "fetched_at": "2027-01-01 11:20:56"
     },
     {
       "name": "런치투게더",
@@ -115,63 +115,63 @@
       "image_url": "https://k.kakaocdn.net/dn/tRqhJ/dJMcah1nC4o/AUNkNZz57HvWpCGhk5MWsK/img.jpg",
       "output": "menu-today/images/lunch-together.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:11:57"
+      "fetched_at": "2027-01-01 11:20:58"
     },
     {
       "name": "밥(온) 구내식당",
       "page_url": "https://pf.kakao.com/_BdxcvX",
       "output": "menu-today/images/babon.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:16:32"
+      "fetched_at": "2027-01-01 11:26:16"
     },
     {
       "name": "그래도 집밥",
       "page_url": "https://pf.kakao.com/_xgxlXKG",
       "output": "menu-today/images/jibbap.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:16:32"
+      "fetched_at": "2027-01-01 11:26:16"
     },
     {
       "name": "그린푸드 가산",
       "page_url": "https://pf.kakao.com/_MnwHxj",
       "output": "menu-today/images/greenfood.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:16:32"
+      "fetched_at": "2027-01-01 11:26:16"
     },
     {
       "name": "미가푸드빌 STX",
       "page_url": "https://pf.kakao.com/_DWnxlxj",
       "output": "menu-today/images/miga-stx.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:16:32"
+      "fetched_at": "2027-01-01 11:26:16"
     },
     {
       "name": "바른식탁",
       "page_url": "https://pf.kakao.com/_bXxkxhb",
       "output": "menu-today/images/bareun.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:16:32"
+      "fetched_at": "2027-01-01 11:26:16"
     },
     {
       "name": "쉐프의 런치타임",
       "page_url": "https://pf.kakao.com/_VRhxon",
       "output": "menu-today/images/chef-lunchtime.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:16:32"
+      "fetched_at": "2027-01-01 11:26:16"
     },
     {
       "name": "씽씽푸드",
       "page_url": "https://pf.kakao.com/_gdqxdn",
       "output": "menu-today/images/ssingssing.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:16:32"
+      "fetched_at": "2027-01-01 11:26:16"
     },
     {
       "name": "얌얌 한식뷔페",
       "page_url": "https://pf.kakao.com/_Hbden",
       "output": "menu-today/images/yamyam.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:16:32",
+      "fetched_at": "2027-01-01 11:26:16",
       "image_url": "https://k.kakaocdn.net/dn/RRyJz/dJMcaag3ewN/HLmxL6N20bytyRc3blYKf0/img_xl.jpg"
     },
     {
@@ -179,7 +179,7 @@
       "page_url": "https://pf.kakao.com/_xnBzGn",
       "output": "menu-today/images/cooking-story.png",
       "status": "updated",
-      "fetched_at": "2027-01-01 11:16:32"
+      "fetched_at": "2027-01-01 11:26:16"
     }
   ]
 }
