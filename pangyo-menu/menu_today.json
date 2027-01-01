@@ -2,7 +2,7 @@
   "title": "판교 구내식당 메뉴정보",
   "area_name": "판교테크노밸리",
   "date_label": "2027년 1월 1일 금요일",
-  "updated_at": "2027-01-01 11:29:33",
+  "updated_at": "2027-01-01 11:40:15",
   "notice": "공개 카카오 채널과 공개 식단표 게시판을 기준으로 판교테크노밸리·제2판교 구내식당 메뉴 정보를 식당별로 정리한 화면입니다.",
   "restaurants": [
     {
@@ -104,7 +104,7 @@
       "updated": false,
       "state": "no_menu_today",
       "week_start": "2026-12-28",
-      "source_fetched_at": "2027-01-01 11:29:08"
+      "source_fetched_at": "2027-01-01 11:39:50"
     },
     {
       "name": "스마일쿡",
@@ -112,7 +112,7 @@
       "updated": false,
       "state": "no_menu_today",
       "week_start": "2026-12-28",
-      "source_fetched_at": "2027-01-01 11:29:11"
+      "source_fetched_at": "2027-01-01 11:39:52"
     },
     {
       "name": "판교세븐벤처밸리 1단지 구내식당",
@@ -120,7 +120,7 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2027-01-04",
-      "source_fetched_at": "2027-01-01 11:29:14"
+      "source_fetched_at": "2027-01-01 11:39:56"
     },
     {
       "name": "글로벌R&D센터 구내식당",
@@ -128,7 +128,7 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2026-12-21",
-      "source_fetched_at": "2027-01-01 11:29:16"
+      "source_fetched_at": "2027-01-01 11:39:58"
     },
     {
       "name": "경기창조경제혁신센터 구내식당",
@@ -136,7 +136,7 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2026-12-21",
-      "source_fetched_at": "2027-01-01 11:29:18"
+      "source_fetched_at": "2027-01-01 11:39:59"
     },
     {
       "name": "스타트업캠퍼스 구내식당",
@@ -144,7 +144,7 @@
       "updated": false,
       "state": "not_this_week",
       "week_start": "2026-12-21",
-      "source_fetched_at": "2027-01-01 11:29:19"
+      "source_fetched_at": "2027-01-01 11:40:00"
     },
     {
       "name": "기업지원허브 구내식당",
@@ -152,7 +152,7 @@
       "updated": false,
       "state": "no_menu_today",
       "week_start": "2026-12-28",
-      "source_fetched_at": "2027-01-01 11:29:22"
+      "source_fetched_at": "2027-01-01 11:40:02"
     }
   ]
 }
